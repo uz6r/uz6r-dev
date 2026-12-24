@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef } from "react";
 import dynamic from "next/dynamic";
-import { useToast } from "@repo/ui/toast";
 import { useActiveTimer } from "@/lib/useActiveTimer";
 
 // Shown only after 90 active seconds on a phone, so load it then.
@@ -13,7 +12,7 @@ const A2HSPrompt = dynamic(() => import("@/components/a2hs-prompt").then((m) => 
 const COOKIE_NAME = "a2hs";
 const MAX_NOT_NOW = 7;
 const COOKIE_MAX_AGE_DAYS = 365;
-const A2HS_TOAST_ACTIVE_SECONDS = 90;
+const A2HS_ACTIVE_SECONDS = 90;
 
 const getCookie = (name: string): string | null => {
     if (typeof document === "undefined") return null;
@@ -73,8 +72,7 @@ export const A2HSBanner = () => {
     const [visible, setVisible] = useState(false);
     const [isIOS, setIsIOS] = useState(false);
     const activeSeconds = useActiveTimer();
-    const { add } = useToast();
-    const toastShownRef = useRef(false);
+    const shownRef = useRef(false);
 
     useEffect(() => {
         if (!shouldShowBanner()) return;
@@ -86,22 +84,15 @@ export const A2HSBanner = () => {
     useEffect(() => {
         if (
             visible ||
-            toastShownRef.current ||
-            activeSeconds < A2HS_TOAST_ACTIVE_SECONDS ||
+            shownRef.current ||
+            activeSeconds < A2HS_ACTIVE_SECONDS ||
             !shouldShowBanner()
         ) {
             return;
         }
-        toastShownRef.current = true;
-        queueMicrotask(() => {
-            setVisible(true);
-            add({
-                title: "Add to Home Screen",
-                description: "Install this app for quick access from your home screen.",
-                type: "info",
-            });
-        });
-    }, [activeSeconds, add, visible]);
+        shownRef.current = true;
+        queueMicrotask(() => setVisible(true));
+    }, [activeSeconds, visible]);
 
     const handleNotNow = () => {
         const val = getCookie(COOKIE_NAME);

@@ -1,66 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@repo/ui/dialog";
-import { Drawer, DrawerContent, DrawerHeader, DrawerTitle } from "@repo/ui/drawer";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { EllipsisVertical, Share, SquarePlus, X } from "lucide-react";
 
-const DESKTOP_BREAKPOINT = "(min-width: 768px)";
+// Matches the card's leave animation in globals.css.
+const LEAVE_MS = 300;
 
-const useIsDesktop = () => {
-    const [isDesktop, setIsDesktop] = useState(false);
-    useEffect(() => {
-        const m = window.matchMedia(DESKTOP_BREAKPOINT);
-        const handler = () => setIsDesktop(m.matches);
-        queueMicrotask(() => handler());
-        m.addEventListener("change", handler);
-        return () => m.removeEventListener("change", handler);
-    }, []);
-    return isDesktop;
-};
+interface StepProps {
+    icon: ReactNode;
+    children: ReactNode;
+}
 
-const A2HSContent = ({
-    isIOS,
-    onNotNow,
-    onDoNotShowAgain,
-}: {
-    isIOS: boolean;
-    onNotNow: () => void;
-    onDoNotShowAgain: () => void;
-}) => {
-    return (
-        <>
-            <p className="text-muted-foreground text-sm leading-relaxed">
-                {isIOS ? (
-                    <>
-                        📲 Tap the <strong>Share</strong> button in Safari, then choose{" "}
-                        <strong>“Add to Home Screen”</strong> to install. Quick and easy!
-                    </>
-                ) : (
-                    <>
-                        📱 Use your browser’s <strong>“Add to Home Screen”</strong> or install
-                        prompt to get the app on your device.
-                    </>
-                )}
-            </p>
-            <div className="mt-4 flex flex-wrap items-center justify-end gap-3">
-                <button
-                    type="button"
-                    onClick={onNotNow}
-                    className="text-muted-foreground hover:text-foreground text-sm underline-offset-2 hover:underline"
-                >
-                    Not now
-                </button>
-                <button
-                    type="button"
-                    onClick={onDoNotShowAgain}
-                    className="text-muted-foreground hover:text-foreground text-sm underline-offset-2 hover:underline"
-                >
-                    Do not tell me again
-                </button>
-            </div>
-        </>
-    );
-};
+const Step = ({ icon, children }: StepProps) => (
+    <li className="flex items-center gap-3 px-3 py-2.5">
+        <span className="glass-fill grid size-9 shrink-0 place-items-center rounded-xl" aria-hidden>
+            {icon}
+        </span>
+        <span className="text-sm leading-snug">{children}</span>
+    </li>
+);
 
 interface A2HSPromptProps {
     isIOS: boolean;
@@ -68,40 +26,80 @@ interface A2HSPromptProps {
     onDoNotShowAgain: () => void;
 }
 
+/** A floating glass card. It leaves the page usable, so it never traps focus or scrolling. */
 export const A2HSPrompt = ({ isIOS, onNotNow, onDoNotShowAgain }: A2HSPromptProps) => {
-    const isDesktop = useIsDesktop();
+    const [leaving, setLeaving] = useState(false);
+    const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-    const handleOpenChange = (open: boolean) => {
-        if (!open) onNotNow();
+    useEffect(() => {
+        return () => {
+            if (timer.current) clearTimeout(timer.current);
+        };
+    }, []);
+
+    const leave = (onLeft: () => void) => {
+        if (timer.current) return;
+        setLeaving(true);
+        timer.current = setTimeout(onLeft, LEAVE_MS);
     };
 
-    const content = (
-        <A2HSContent isIOS={isIOS} onNotNow={onNotNow} onDoNotShowAgain={onDoNotShowAgain} />
-    );
-
-    if (isDesktop) {
-        return (
-            <Dialog open onOpenChange={handleOpenChange}>
-                <DialogContent className="max-w-sm" showCloseButton>
-                    <DialogHeader>
-                        <DialogTitle>📱 Add to Home Screen</DialogTitle>
-                    </DialogHeader>
-                    <div className="px-1">{content}</div>
-                </DialogContent>
-            </Dialog>
-        );
-    }
-
     return (
-        <Drawer open onOpenChange={handleOpenChange} direction="bottom">
-            <DrawerContent className="max-h-[85vh] border-t">
-                <div className="mx-auto w-full max-w-lg">
-                    <DrawerHeader>
-                        <DrawerTitle>📱 Add to Home Screen</DrawerTitle>
-                    </DrawerHeader>
-                    <div className="px-4 pb-6 pt-0">{content}</div>
+        <section
+            className="glass-card a2hs-card"
+            data-leaving={leaving}
+            aria-labelledby="a2hs-title"
+        >
+            <div className="flex items-center gap-3">
+                {/* eslint-disable-next-line @next/next/no-img-element -- a small static SVG */}
+                <img src="/icon.svg" alt="" className="size-12 shrink-0 dark:invert" />
+                <div className="min-w-0 flex-1">
+                    <h2 id="a2hs-title" className="font-semibold tracking-tight">
+                        Add to Home Screen
+                    </h2>
+                    <p className="text-muted-foreground text-sm">Open this site like an app</p>
                 </div>
-            </DrawerContent>
-        </Drawer>
+                <button
+                    type="button"
+                    onClick={() => leave(onNotNow)}
+                    className="glass-fill grid size-11 shrink-0 place-items-center self-start rounded-full"
+                    aria-label="Close"
+                >
+                    <X className="size-4" strokeWidth={2.2} aria-hidden />
+                </button>
+            </div>
+
+            <ol className="glass-fill divide-border/60 mt-4 divide-y rounded-2xl">
+                {isIOS ? (
+                    <Step icon={<Share className="size-[18px]" />}>
+                        Tap <strong>Share</strong> in Safari. It may be inside the{" "}
+                        <strong>•••</strong> menu.
+                    </Step>
+                ) : (
+                    <Step icon={<EllipsisVertical className="size-[18px]" />}>
+                        Open your browser’s <strong>menu</strong>
+                    </Step>
+                )}
+                <Step icon={<SquarePlus className="size-[18px]" />}>
+                    Choose <strong>Add to Home Screen</strong>
+                </Step>
+            </ol>
+
+            <div className="mt-4 flex gap-2.5 text-sm font-medium">
+                <button
+                    type="button"
+                    onClick={() => leave(onDoNotShowAgain)}
+                    className="glass-fill h-11 flex-1 rounded-full"
+                >
+                    Don’t show again
+                </button>
+                <button
+                    type="button"
+                    onClick={() => leave(onNotNow)}
+                    className="bg-foreground text-background h-11 flex-1 rounded-full"
+                >
+                    Not now
+                </button>
+            </div>
+        </section>
     );
 };

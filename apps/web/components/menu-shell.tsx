@@ -12,8 +12,8 @@ import {
 } from "react";
 import { MobileMenu } from "@/components/mobile-menu";
 
-// Matches the page's slide transition in globals.css.
-const SLIDE_MS = 500;
+// A little longer than the slide in globals.css, so the card shape goes away only once it has settled.
+const SLIDE_MS = 560;
 const SWIPE_DISTANCE = 40;
 const DESKTOP_QUERY = "(min-width: 48rem)";
 

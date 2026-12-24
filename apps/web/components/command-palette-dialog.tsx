@@ -39,7 +39,7 @@ export const CommandPaletteDialog = ({ open, onOpenChange }: CommandPaletteDialo
             open={open}
             onOpenChange={onOpenChange}
             title="Go to page"
-            className="page-command-palette border-0 shadow-none"
+            className="glass-card page-command-palette"
         >
             <CommandInput placeholder="Search pages…" />
             <CommandList>

@@ -56,7 +56,7 @@ export const Navbar = () => {
                 </Link>
 
                 {/* Desktop: horizontal nav + command palette */}
-                <nav className="hidden flex-1 items-center gap-4 text-sm md:flex lg:gap-6">
+                <nav className="hidden min-w-0 flex-1 items-center gap-4 text-sm md:flex lg:gap-5">
                     {navLinks.map(({ href, label }) => (
                         <Link
                             key={href}
