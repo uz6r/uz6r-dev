@@ -20,7 +20,7 @@ export const Experience = ({ items, title = "Experience" }: ExperienceProps) => 
                 >
                     {title}
                 </h2>
-                <Accordion className="w-full">
+                <Accordion className="w-full" defaultValue={items.slice(0, 1).map(({ id }) => id)}>
                     {items.map((item, i) => (
                         <AccordionItem
                             key={item.id}
@@ -45,7 +45,7 @@ export const Experience = ({ items, title = "Experience" }: ExperienceProps) => 
                                 {item.highlights?.length ? (
                                     <>
                                         {item.summary ? <Separator className="mb-3" /> : null}
-                                        <ul className="text-muted-foreground list-inside list-disc space-y-1 text-sm">
+                                        <ul className="text-muted-foreground list-disc space-y-1 pl-4 text-sm">
                                             {item.highlights.map((h, idx) => (
                                                 <li key={idx}>{h}</li>
                                             ))}

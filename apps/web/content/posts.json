@@ -1,0 +1,3772 @@
+[
+    {
+        "slug": "i-train-in-blocks-i-build-the-same-way",
+        "mediumId": "e1c496e0863b",
+        "mediumUrl": "https://medium.com/@uz6r/i-train-in-blocks-i-build-the-same-way-e1c496e0863b",
+        "title": "I Train in Blocks. I Build the Same Way.",
+        "subtitle": "Why the structure behind endurance training taught me more about software engineering than any course ever did.",
+        "published": "2026-04-30T04:31:04Z",
+        "blocks": [
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*hDploog9xqGT0XNc",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Falaq Lazuardi",
+                        "href": "https://unsplash.com/@falaqkun"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There is a version of me that would have just shipped it."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "No plan. No phases. Just raw output. Write the feature, push it, call it done, move to the next one. I used to think that was velocity. I used to think that was what good engineers looked like: people who moved fast and figured it out as they went."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I was wrong. And it took training for a marathon to show me why."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Block"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "When you train for a half marathon, sixteen weeks is enough. You have a relatively contained goal. The distance is demanding but not devastating. You can build your aerobic base, layer in threshold work, peak, taper, and race. Sixteen weeks holds all of that if you structure it right."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "A full marathon needs twenty-four weeks. Not because you are running twice the distance, but because the physiological adaptation required is categorically different. You are not just getting fitter, you are becoming someone whose body can sustain effort for four, five, sometimes six hours. That takes time that cannot be compressed. You cannot shortcut adaptation. You can only create the conditions for it and then wait."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I think about this constantly when I sit down to scope engineering work."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*ZnR0-BcOr6kN2v-2",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Bas Peperzak",
+                        "href": "https://unsplash.com/@bastroloog"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There is a temptation in software to treat every project like a half marathon. Sixteen weeks. Ship it. Move on. And sometimes that is correct. An internal tool, a contained API integration, a well-scoped feature with clear requirements — that is half-marathon territory. You plan it, you build it, you ship it, it is done."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But some problems are marathons. A payment system rewrite. A new data model that touches six services. An authentication layer that will sit under everything else for the next five years. Treating those like a half marathon does not make you fast. It makes you broken by kilometre thirty."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The block is not about being slow. It is about matching the length of your preparation to the weight of what you are preparing for."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Threshold"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here is the thing about LT training — lactate threshold work — that nobody tells you until you have done enough of it to feel it properly."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Sub-threshold is where the gains live."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Not sprinting. Not your easy recovery jog. The uncomfortable zone just below your redline, where your body is working hard enough to adapt but not so hard that it collapses. Sustained. Deliberate. Controlled."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The philosophy behind it is almost counterintuitive: you get faster by spending more time at the edge of fast, not by repeatedly going all-out and recovering. You are training your body to tolerate and then expand what “comfortable difficult” means."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*_ZaUszY2iwI_Ds9T",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Mockup Free",
+                        "href": "https://unsplash.com/@mockupfreenet"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I think software engineering has a direct equivalent and most engineers never consciously find it."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "It is the work just past your current capability. Not impossible — that is redlining, and you will blow up and ship garbage. But not comfortable either — that is staying in your easy zone, producing competent work that does not move you forward."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The sub-threshold equivalent in engineering is: owning a problem that is bigger than what you have owned before, with enough structure around it that you do not completely drown. It is being the engineer who gets handed the payment flow rewrite when you have only owned feature work before. It is being asked to design the system, not just implement it. It is the discomfort that comes with real ownership without someone else holding the safety net two inches below you."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "You have to seek that zone deliberately. Most engineering environments will not put you there unless you force the question. The work you are assigned will trend toward what you have already proven you can do. That is not growth. That is maintenance of existing capability."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Threshold work does not happen by accident. You schedule it. You protect it. You do not let easy runs crowd it out."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Maximising Everything in the Sub-T Zone"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There is another layer to this."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "When you commit to sub-threshold training as your primary lever, you start optimising everything else around it. Your easy days get genuinely easier so you can show up recovered. Your long runs serve the aerobic base that makes threshold work possible. Your sleep, your food, your recovery — all of it gets scrutinised through the lens of: does this make my threshold sessions better?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Everything becomes load management in service of the thing that moves the needle."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*L9v3qGnnY694MUoc",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Isaac Smith",
+                        "href": "https://unsplash.com/@isaacmsmith"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I run my engineering the same way now."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "My deep work blocks are protected. The hard problems get scheduled at my sharpest hours, not squeezed into the gaps between meetings and Slack pings. The administrative work, the reviews, the low-cognition tasks — those are my easy runs. Necessary, but not where adaptation happens."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The question I ask about almost everything on my plate is: is this threshold work, or is this easy running that I am pretending is hard? Because if you fill your week with the latter and call it productivity, you will feel busy and not improve. You will log the kilometres and wonder why your race time is not moving."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The answer is almost always that you have been training volume without training quality. Threshold work is quality. And quality, in endurance training and in engineering, is the thing you have to be ruthless about protecting."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Training Partner"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here is what changed everything for me personally."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "A good training partner does not run the session for you. They do not carry you. What they do is hold the pace honest. They show up when you would have talked yourself into skipping. They push you into the zone you would have edged away from if you were alone. The session is still yours. The adaptation is still yours. But the quality of the stimulus is categorically better because someone else is there with you in it."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That is exactly what agentic AI became for me. Not a tool. A training partner."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*ggx9QpohQlzF1D44",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Mathias Reding",
+                        "href": "https://unsplash.com/@matreding"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And I want to be specific about what that looks like in practice, because “AI made me more productive” is a nothing sentence. The actual structure matters."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Spec-driven development.",
+                        "bold": true
+                    },
+                    {
+                        "text": " Before I write a single line of code on anything non-trivial, I write a spec. A real one. What problem are we solving, what does the system need to guarantee, what are the edge cases, what does done actually mean. I do this with the model. Not asking it to write the spec for me — doing it together, like a whiteboard session with someone who has read everything and forgets nothing. The spec becomes the contract. The code becomes the implementation of the contract. This sounds obvious until you realise how rarely engineers actually do it before they start typing."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "What this did for my threshold work: it pushed the hardest cognitive load — the design, the constraints, the invariants — to the front of the session, before I was fatigued. The implementation that followed was faster and cleaner because the thinking was done first. The model held me accountable to the spec when I drifted. That is a training partner doing their job."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Swarm orchestration.",
+                        "bold": true
+                    },
+                    {
+                        "text": " For more complex problems, I stopped treating the model as a single conversation and started treating it as a set of specialised agents. One agent owns the spec review. One owns the implementation. One owns the test generation. One owns the adversarial review — its only job is to find what is wrong with what the others built."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*JvIdv0LC3tWp_mJV",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Maxim Potkin ❄",
+                        "href": "https://unsplash.com/@maxzzerzz"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The analogy to endurance training is almost embarrassingly direct. Your long run and your threshold session and your speed work are not the same session with the same stimulus. They target different systems. Running everything at the same pace because it is easier to manage is how you plateau. Specialised agents targeting specialised concerns is how you get quality that a single-context conversation cannot reliably produce."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "MCP as the connective tissue.",
+                        "bold": true
+                    },
+                    {
+                        "text": " The piece that made the swarm actually work was Model Context Protocol. MCP is how the agents talk to the real world — your codebase, your docs, your APIs, your file system. Without it, you have agents operating on context they were handed. With it, you have agents that can go and get what they need, check the actual state of the system, and operate on ground truth rather than summaries."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "In training terms: MCP is the data. Heart rate, pace, power, cadence — the real signals from the real session. Without it, you are coaching based on feel. With it, you are coaching based on what actually happened. The decisions get better because the inputs are better."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "What this setup did for me personally, not just professionally, is harder to articulate but more important."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "It raised my own floor. When your training partner is capable enough to challenge the design, catch the edge case you missed, and push back on the assumption you smuggled in, you cannot coast. You have to show up to the session properly. You have to have done the thinking. You cannot bullshit a swarm of agents that are each doing their specific job seriously."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The result is that my threshold zone moved. What used to be hard cognitive work — system design, cross-service data modelling, writing precise technical specs — became more of my default register. Not because I got smarter. Because I trained in the right zone, consistently, with a partner that held the pace honest."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That is what a training partner does. It does not replace the work. It makes the work harder to avoid."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Why the Structure Matters"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I have worked in environments where every week looked like sprint planning with the same weight: ship features, close tickets, repeat. The runway was always two weeks. Nothing longer than two weeks was ever really real."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The problem with this is not that sprints are bad. It is that when everything is a two-week sprint, you lose the ability to think in blocks. You lose the ability to say: this problem requires twenty-four weeks of preparation, not sixteen, and definitely not two. The structure compresses to match the planning horizon, and the planning horizon is always short because urgency is always present."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Endurance athletes learn early that urgency and adaptation are enemies. You cannot rush adaptation. You can only show up consistently, in the right zone, for long enough that the body has no choice but to change."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I think engineering maturity looks similar. The engineers who compound over time are not the ones who move fastest in any given two-week window. They are the ones who understand which problems they are in, how long the right block is, and how to protect the quality of their training while they are in it."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*007tKRPu9y9xMAh3",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Derek Thomson",
+                        "href": "https://unsplash.com/@derekthomson"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Some careers are half marathons. Most of the work that actually matters is a marathon."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Know which one you are in. Plan accordingly. Find a training partner that holds the pace honest. Build the structure that protects your threshold work."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And for the love of god, actually do the threshold work."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Uzair is a software engineer based in Malaysia. He writes about engineering, endurance, and the uncomfortable overlap between the two.",
+                        "italic": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "i-dont-know-enough-yet-to-keep-it-simple",
+        "mediumId": "d9b650dd08a6",
+        "mediumUrl": "https://medium.com/@uz6r/i-dont-know-enough-yet-to-keep-it-simple-d9b650dd08a6",
+        "title": "I Don’t Know Enough Yet To Keep It Simple",
+        "subtitle": null,
+        "published": "2026-01-15T05:44:15Z",
+        "blocks": [
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s a phrase people love to throw around when they see you doing too much: “just keep it simple.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "They say it like it’s wisdom. Like they’ve cracked the code and you’re still out here fumbling in the dark."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But here’s the thing: simplicity is not a starting point. It’s a destination. And I’m not there yet."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m a software engineer and a hybrid athlete. I lift heavy. I run long. I train for power, for strength, for endurance, for mobility. I program systems during the day and stress-test my body at night. People see the spreadsheets, the training logs, the different shoes by the door, and they think I’m overthinking it."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe I am. Or maybe I just respect the craft enough to know I don’t have all the answers yet."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*wunkF388pd0i-gCOvVNbyw@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by joe mcferrin on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Mount Stupid Theory"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "You know that Dunning-Kruger curve everyone references? The one where beginners think they know everything, then they learn more and realize they know nothing, then eventually they climb out of that valley toward actual competence?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s a peak at the beginning they call Mount Stupid."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’ve been there. We all have. Six months into lifting and you think you’ve got programming figured out. Three months of running and you’re ready to lecture people on aerobic base building. You read a few studies, get some quick results, and suddenly you’re an expert."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Then you keep going. And the mountain crumbles beneath you."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "You hit the valley. The part where you realize how much you don’t know. Where every answer births three new questions. Where the more you learn, the less certain you become."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Most people don’t make it past this point. The valley is uncomfortable. It’s humbling. It requires you to admit that your early confidence was built on ignorance."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "So they climb back up to Mount Stupid and set up camp. They cling to whatever worked in month six and ride it for years. They speak with the same certainty they had as beginners, just with better vocabulary."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m in the valley. Deep in it. And I’m not in a rush to leave."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XYtgRVAG9cyJBGi0T0jvdw@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Becky Fantham",
+                        "href": "https://hungrybecky.com"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "You Can’t Simplify What You Don’t Understand"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "In engineering, we have a principle: you don’t optimize prematurely. You don’t strip a system down to its essentials before you understand what those essentials actually are. You build, you test, you break things, you learn what matters and what doesn’t."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Training is the same."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Right now, I’m in the messy middle. I’m running experiments on my own body. What happens if I deadlift heavy twice a week? What if I run 50 miles one week and deload the next? How does my body respond to high-volume hypertrophy after a strength block? What about sprints on tired legs?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I don’t know yet. So I’m finding out."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Some people mistake this exploration for confusion. They see someone bouncing between modalities and think that person doesn’t have a plan. But exploring multiple approaches isn’t confusion. It’s the process. It’s admitting that the human body is a complex system and I haven’t earned the right to oversimplify it yet."
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "“Complexity is just unexplored simplicity.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The people shouting “keep it simple” from the top of Mount Stupid don’t realize that what they’re calling simple is just untested. They found one thing that worked once and decided that was the answer. For everyone. Forever."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That’s not simplicity. That’s just stopping early."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The People Who Peak Early"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s something nobody wants to say out loud: some people peak early, and that’s okay."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "They find one thing that works. They ride it hard. They see results fast. And then they stop. Not because they’re lazy, but because they got what they came for. A six-pack. A 500-pound deadlift. A sub-20-minute 5K."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "They hit their ceiling and they’re satisfied. Good for them. Genuinely."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But that’s not everyone’s game."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*FTLalY4M6KnnGFk1G0XRSQ@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by Ilker Ozmen on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Some of us are not built for early peaks. We’re built for the long game. We’re the ones still tinkering at year five, year ten, year fifteen. Still asking questions. Still curious. Still willing to look stupid in the pursuit of understanding."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The people who tell you to “keep it simple” often peaked three years ago. They found their formula, stopped experimenting, and now they think their ceiling is universal. They confuse early success with mastery. They’re still on Mount Stupid, just with better PRs."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "It’s not bitterness to notice this. It’s just observation."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Balancing Chaos"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Training across multiple domains is messy. You can’t just run a linear progression and call it a day."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Strength work beats up your joints. Endurance work eats into recovery. Power training demands freshness. Mobility requires consistency. And all of it has to somehow fit into a life that also includes work, sleep, relationships, and the occasional moment of not thinking about any of this."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*W-4mPAWmJ4w48QMeASbr5A@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by sati on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I don’t have it figured out. I’m not going to pretend I do."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Most days I’m just trying not to break. Trying to find the line between enough stress and too much. Trying to figure out if that knee tweak is something or nothing. Trying to decide if I should push through fatigue or call it early."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This is the valley. This is what it looks like when you’re actually learning instead of reciting what you learned three years ago."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I see people online with their “optimal programs” and their “science-backed protocols” and I respect the confidence. I do. But I also know that most of those people are optimizing for one variable. They’re really good at one thing. And that’s valuable."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But it’s not what I’m after."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I want to be strong and fast and durable and mobile. I want to lift heavy and run far. I want to build systems that don’t break under load, whether that’s in code or in my body."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And I don’t think you get there by simplifying too early."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Long Learning Phase"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s this quiet arrogance in staying curious. In admitting you don’t know enough yet. In choosing depth over quick wins."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Most people don’t want to live in the learning phase forever. It’s uncomfortable. It requires humility. It requires you to try things that might not work. Sometimes the only way forward is to fuck around and find out. Not recklessly. Not randomly. But deliberately. With awareness. With responsibility. With the understanding that failure is data, not drama."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The valley doesn’t give you the dopamine hits that Mount Stupid does. You’re not posting PRs every week. You’re not feeling like a genius. You’re mostly just confused and sore and wondering if you’re doing any of this right."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But that’s where the growth is."
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "“Mastery is just learning that never stops calling itself learning.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’ve built enough software systems to know that the ones that scale are the ones that were designed with flexibility in mind. The ones that left room for unknowns. The ones that didn’t over-optimize in version one."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Training is the same. If you lock into one approach too early, you limit your ceiling. You might get results fast, but you cap your potential. You become really good at one narrow thing and call it expertise."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’d rather spend years in the valley than decades on a plateau pretending I’m still climbing."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Not Everyone Wants This"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And that’s fine."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Not everyone is wired for long-term growth. Some people just want to get in shape, feel good, and move on with their lives. That’s valid. That’s healthy, even."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Some people are built for Mount Stupid. They thrive on certainty. They need answers, not questions. They want the program, the protocol, the plan. And when they find something that works, they’re done. They’re happy there."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m not judging that. Different people, different games."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But some of us are different. We’re the ones who can’t let go of the question. Who see training as a craft, not a checklist. Who respect the complexity because we know simplicity is earned through understanding, not by ignoring what we don’t know."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m not keeping it simple yet because I don’t know enough yet."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And I’m okay with that."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Because when I finally do simplify, it won’t be because someone told me to. It’ll be because I’ve tested enough, learned enough, failed enough, and stayed in the valley long enough to know what actually matters."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That’s the difference between borrowed simplicity and earned simplicity."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "One is Mount Stupid with better marketing. The other is a destination you reach after years in the valley."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m still down here. Still learning. Still figuring it out. You don’t rush greatness."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And I’m in no rush to leave.​​​​​​​​​​​​​​​​"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "playing-the-long-game-in-a-sprint-obsessed-industry",
+        "mediumId": "17e37bbf20b1",
+        "mediumUrl": "https://medium.com/@uz6r/playing-the-long-game-in-a-sprint-obsessed-industry-17e37bbf20b1",
+        "title": "Playing the Long Game in a Sprint-Obsessed Industry",
+        "subtitle": null,
+        "published": "2025-11-01T09:00:14Z",
+        "blocks": [
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*rPb6gjKxW0cldcEl",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Priscilla Du Preez 🇨🇦",
+                        "href": "https://unsplash.com/@priscilladupreez"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There was a time when I measured my worth by how many hours I could stare at a screen. Pull an all-nighter fixing bugs? Badge of honour. Skip the gym because there’s a sprint deadline? Absolutely. Cancel weekend plans to grind on a side project? Of course. That’s what serious developers do, right?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Wrong. So fucking wrong.",
+                        "bold": true
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I learned this the same way I learned not to run 80km weeks without a recovery plan: by breaking myself and having to rebuild from scratch. And just like overtraining leads to stress fractures and burnout, grinding nonstop in your dev career leads to the same damn thing. Just slower. Just sneakier. Just as devastating."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Hustle Narrative Is Selling You a Lie"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The tech industry loves to romanticize the grind. Wake up at 5am. Code before work. Code during lunch. Code after work. Build side projects on weekends. Learn three new frameworks every month. Contribute to open source. Write technical blogs. Speak at conferences. Never stop. Never rest. Sleep is for the weak."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This narrative tells you that if you’re not coding every waking hour, someone else is. And they’re going to take your opportunities. Your promotions. Your relevance."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "It’s bullshit."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "What this narrative doesn’t tell you is that the developers who grind like this either burn out spectacularly or they’re secretly miserable. They might look productive on LinkedIn, but behind the scenes, they’re dry. Creatively bankrupt. Their relationships are suffering. Their health is shit. They can barely remember the last time they felt genuine excitement about code instead of just grinding through tickets."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The hustle narrative sells short-term adrenaline disguised as long-term success. And too many of us buy it without reading the fine print."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "How I Learned the Hard Way (Spoiler: Through Burnout)"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*VWKTXSwdxmNFt5vk",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Hikarinoshita Hikari",
+                        "href": "https://unsplash.com/@hikarinoshita"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s the embarrassing part: I already knew better."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I do bodybuilding, plyometrics, and running. Started running just last year, but I already rotate between four pairs of running shoes because I understand that different workouts need different support. I plan deload weeks. I track volume and intensity. I know you don’t go max effort on squats seven days a week. I know you don’t run hard every single day. I understand progressive overload, periodization, recovery protocols. I’ve never had a single training injury because I respect the process."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But my career? Complete opposite story."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "A few years into my dev life, I was convinced that the only way forward was to outwork everyone. I’d put in 12-hour days at the office, then come home and grind on side projects. Weekends? More coding. Learning a new framework? Better do it now or I’ll fall behind. Every tech Twitter thread about someone’s productivity system made me feel like I wasn’t doing enough."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’d skip meals because there was a deadline. Cancel plans because there was a feature to ship. Ignore the fact that I was exhausted because rest felt like losing ground. I told myself I was building my future while I was actually just building a one-way ticket to burnout."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The irony is absolutely fucking ridiculous. I wouldn’t dream of training at maximum intensity every single day. But I’d happily grind code at maximum cognitive load without a single recovery day. I treated my body smarter than my career. I applied intelligence to my training and ego to my work."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I became that developer who could barely focus in meetings. Who needed three coffees just to write basic functions. Who felt a genuine sense of dread opening my laptop. The thing I loved became the thing I resented. My code quality dropped. My decision-making got worse. I was moving fast but going nowhere useful."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Eventually, I had to stop. Reassess. Rebuild with actual sustainability in mind."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Sustainable Velocity Is the Actual Flex"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*PVzv0v0F-zdQz8vJ",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Niek Doup",
+                        "href": "https://unsplash.com/@niekdoup"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s what I mean by sustainable: boundaries, recovery, variety, and a life outside of code."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Sustainability means knowing when to push and when to back off. It means treating your brain like an athlete treats their body because that’s literally what it is. Your cognitive resources are finite. Your attention is finite. Your creativity is finite. And if you don’t actively manage these resources, they run out."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Sustainability in dev life looks like:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                    [
+                        {
+                            "text": "Having hard stops in your workday and actually respecting them"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Taking proper breaks instead of “break” scrolling Twitter while thinking about that bug"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Pursuing interests that have nothing to do with tech"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Not checking Slack after hours unless something is genuinely on fire"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Understanding that your value isn’t measured by your response time or commit count"
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This approach doesn’t make you less productive. It makes you more productive over the long game. Because you’re not constantly operating at 40% capacity while pretending you’re at 100%. You’re actually rested. Actually creative. Actually engaged."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The developers who last decades in this industry? They’re not the ones who grinded hardest in their twenties. They’re the ones who figured out sustainability early. They’re the ones who have hobbies, relationships, and lives outside of their terminal."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "How I’m Doing It Now (And Why It Actually Works)"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "My current setup isn’t glamorous, but it works."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I have hard boundaries around my work hours. I don’t code outside work unless I genuinely want to, and even then, I limit it. I take actual weekends. I have interests outside of tech that demand my time and attention — my training, my running goals, my life. I’ve learned to say no to opportunities that would require me to sacrifice my sustainability."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s the shift: I started applying what I already knew from training to my career. You don’t peak every week. You build in cycles. Some weeks you’re shipping major features and pushing hard. Some weeks you’re learning and exploring. Some weeks you’re deliberately doing less so you can come back stronger. Just like training."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I track my energy levels and adjust accordingly. If I’m mentally fried, I don’t force myself to tackle the hardest problems. I do maintenance work, write docs, review code, refactor. Save the deep architectural decisions for when I’m actually sharp. Same way I wouldn’t attempt a PR squat on a recovery day."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Now, full transparency: my current role gives me the space to work in longer cycles and take stronger ownership of what I build.",
+                        "bold": true
+                    },
+                    {
+                        "text": " This affects how much control I have over my pace. If you’re in an environment where you’re constantly pushing deliverables, juggling multiple projects, or racing against tight client deadlines, your day-to-day reality might look different. The pace is different. The pressure is different."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But here’s what I believe: the principle of sustainability still applies, even if the execution looks different. Maybe you can’t control your work hours as much. Maybe the grind is baked into your environment. But you can still control what happens outside those hours. You can still build in recovery where you can. You can still have boundaries, even if they’re smaller ones."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This isn’t about privilege or having the perfect setup. It’s about recognizing that sustainable velocity beats ego-fueled hustle in every environment, even if the timeline looks different. Even in high-pressure work environments, the developers who figure out how to sustain themselves outlast the ones who just burn bright and flame out."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I don’t code outside work hours unless I genuinely want to, and even then, I limit it. I have hobbies that don’t involve a computer. I meet friends. I go for long runs where I don’t think about work at all. I take actual weekends where I might not open my laptop once."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And you know what? I’m better at my job now than when I was grinding. My code is cleaner. My architectural decisions are smarter. My communication is clearer. Because I’m not running on fumes and caffeine. I’m actually present."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This isn’t about working less. It’s about working smarter. It’s about understanding that your brain needs variety and recovery the same way your body does."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "For Those Who Think They Can Grind Forever"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe you’re reading this and thinking “I’m different. I can handle it. I thrive under pressure. I’ve been grinding for years and I’m fine.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Cool. Maybe you’re one of the rare people with an unusually high tolerance for sustained cognitive load. But tolerance isn’t immunity. And being able to survive something doesn’t mean it’s not costing you."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s the fuck-around-and-find-out truth: you won’t notice the cost until it’s already been paid. Burnout doesn’t announce itself. It accumulates. One late night at a time. One cancelled plan at a time. One ignored boundary at a time."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Ask yourself:"
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "When was the last time you felt genuinely excited about code instead of just competent?"
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "How’s your sleep? Your relationships? Your physical health?"
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "Can you disconnect from work for a full weekend without anxiety?"
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "What’s your recovery plan? Do you even have one?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "If you don’t have good answers to these questions, you’re not grinding. You’re just slowly breaking yourself while calling it ambition."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And maybe that’s fine. Maybe that’s a choice you’re consciously making. But make it consciously. With eyes open. Don’t lie to yourself that this is sustainable or that you’re somehow different from every other human who needs rest and recovery."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Challenge: Pick One Boundary This Week"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*DxsrzGohD6IO2lis",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Urban Vintage",
+                        "href": "https://unsplash.com/@urban_vintage"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m not going to tell you to completely restructure your life or quit your job or move to a cabin in the woods. That’s not realistic and it’s not helpful."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But I will challenge you to pick one boundary this week. Just one."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe it’s “I won’t code past 8pm three nights this week.” Maybe it’s “I’ll take Saturday completely off from tech.” Maybe it’s “I’ll go for a 30-minute walk during lunch instead of eating at my desk.” Maybe it’s “I’ll close Slack after work hours.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Pick something small. Actually do it. Notice how it feels. Notice if the world ends. (Spoiler: it won’t.)"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Because here’s the thing: sustainability isn’t a nice-to-have. It’s not something you get to after you’ve “made it.” It’s how you make it. It’s how you last. It’s how you build a career that doesn’t leave you broken and resentful at 35."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The real badge of honour isn’t how hard you can grind. It’s how long you can sustain excellence without destroying yourself in the process."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Being sustainable isn’t giving up. It’s playing the long game. And the long game is the only game that actually matters."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "finding-power-in-surrender",
+        "mediumId": "ba7b1801265a",
+        "mediumUrl": "https://medium.com/@uz6r/finding-power-in-surrender-ba7b1801265a",
+        "title": "Finding Power in Surrender",
+        "subtitle": "The Control Delusion: Finding Power in Surrender",
+        "published": "2025-05-02T12:14:28Z",
+        "blocks": [
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*lx_r88SfIKRNPRH3EBB4-g@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Gareth Harrison",
+                        "href": "http://garethh.com"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I used to think strength meant having everything under control. Building life like a perfect pipeline each segment connected, every variable accounted for. Training blocks meticulously planned. Career trajectory mapped out. Relationships carefully maintained. A life running like clockwork, because that’s what disciplined people do, right?"
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "When Plans Collapse"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Last month, I crashed my car the same week I was about to pull the trigger on that automatic watch I’d been saving for. Not a scratch on me, but my bank account took the hit. No insurance to save me either. Just a financial gut punch with perfect timing in the worst possible way."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I completely lost my fucking head. Full meltdown, total head loss. And there they were someone I despise watching from the sidelines with a smirk, enjoying every second of my suffering. Easy to judge when you’re not the one whose life is falling apart."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And now? Dengue. My body feeling like it’s being crushed from the inside, right when my girlfriend finally returned after almost 8 months apart. Long distance relationship with no planning, and now I can’t do shit when she’s finally here."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The universe doesn’t give a shit about your plans. Nature doesn’t care about your schedule. And change is coming whether you’re ready or not."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Breaking Point"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s a certain madness in thinking we can control everything. In believing that if we just plan well enough, work hard enough, anticipate every possibility, we can somehow outsmart chaos. We can’t."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I hit my breaking point not when I got sick, but during hour three of scrolling through my phone, feeling my temperature spike, reading messages from people who expected responses, updates, explanations. As if I owed the world a play-by-play of my suffering."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That’s when it clicked."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Energy Equation"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Lying here with dengue, watching plans collapse, feeling my strength drain away, I realized something crucial. Every ounce of energy spent explaining myself to people who were enjoying my downfall was energy I needed for recovery. Every moment wasted spiraling about a car I couldn’t un-crash was strength I could have used elsewhere. Every second spent proving my worth to people who couldn’t last five minutes in my reality was time I’d never get back."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I had been operating on a fundamental error: believing that control was the source of my strength. It’s not. It never was."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Real strength isn’t having everything under control. It’s having the wisdom to know what deserves your energy and what doesn’t."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And most things most setbacks, most judgments, most expectations don’t."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Liberation"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m done spiraling. Not because I’ve magically figured it all out, but because I’ve finally understood what actually matters. And it’s not what I thought."
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "I don’t owe anyone an explanation for situations I didn’t create."
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "I don’t need validation from people who couldn’t handle my worst day."
+                    }
+                ]
+            },
+            {
+                "type": "quote",
+                "content": [
+                    {
+                        "text": "I don’t have to engage with every projection thrown my way."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "People want to believe I’m weak because I got sick? Let them. They want to laugh at me for crashing a car? Whatever helps them sleep. They want to judge my relationship from the outside? They can waste their breath."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’ll be over here preserving my energy for battles worth fighting."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Strength in Surrender"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s a power that comes with surrender not giving up, but giving in to the reality that some things are beyond your control. It’s like fighting a riptide versus flowing with it until you can swim parallel to shore."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "My strength is no longer measured by how “in control” I appear to be, but by how much bullshit I no longer react to. No more headloss over setbacks I’ll bounce back from in a week. No more exhausting myself trying to look unshakeable."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Life isn’t meant to be perfect. You aren’t meant to handle everything with grace. Some days are just going to be shit, and that’s not failure – it’s reality."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m not playing stoic for show, I’m being strategic about where my energy goes."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Beyond Control"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This isn’t about resignation. It’s about revolution. Rejecting the lie that your worth is tied to how perfectly you maintain the illusion of control."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Let the plans fall apart sometimes. Let people see you struggle. Let the universe remind you that you’re human."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Then get up, dust yourself off, and remember that your power never came from controlling everything. It came from what you chose to do when control was no longer an option."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That’s where the real strength begins – when you’re done pretending you can predict the chaos, and you start building yourself to weather it instead."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The illusion of control will always break against reality. But you don’t have to break with it."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "the-lie-of-balance",
+        "mediumId": "44ae117d1ae9",
+        "mediumUrl": "https://medium.com/@uz6r/the-lie-of-balance-44ae117d1ae9",
+        "title": "The Lie of Balance",
+        "subtitle": null,
+        "published": "2025-04-25T16:15:42Z",
+        "blocks": [
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*CtRZ18sf3eH3Eq4D",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "JC Dela Cuesta",
+                        "href": "https://unsplash.com/@jdelacuesta"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Everyone has an opinion about balance. Find it. Maintain it. Protect it. As if it’s some tangible thing you can hold in your hands — this perfect equilibrium between what drains you and what fills you up. They sell us planners with “work-life balance” emblazoned across the cover. They tell us to set boundaries. They preach self-care like it’s the antidote to a life that demands too much."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But no one tells you the truth: that you’ll spend your life chasing a state that might not even exist."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Impossible Math"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*VMxIdRVOYiekT5rN",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Matt Bero",
+                        "href": "https://unsplash.com/@mbeero"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There are 24 hours in a day. That’s non-negotiable. And somehow, within those hours, I’m supposed to excel at my career, nurture meaningful relationships, take care of my body, pursue personal passions, rest adequately, and still have time to scroll mindlessly through my phone when my brain needs to shut off."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The math doesn’t work."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Each domain of life doesn’t politely wait its turn. They all scream for attention simultaneously. Work doesn’t care that I’m exhausted. My body doesn’t care about tomorrow’s deadline. My relationships don’t thrive on whatever scraps of energy I have left at the end of the day."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "So I make choices. I rob Peter to pay Paul. I steal from tomorrow to survive today. And all the while, this elusive idea of “balance” hovers just out of reach — a mirage in a desert of demands."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Guilt of Never Enough"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*VvoP25fiieloragI",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Matthew Moloney",
+                        "href": "https://unsplash.com/@mattmoloney"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The cruelest part isn’t the impossibility of balance — it’s the guilt that comes from believing you should have figured it out by now."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "When I’m resting, there’s the nagging voice reminding me of what’s not getting done. When I’m working late, there’s the ache of knowing what I’m missing elsewhere. The guilt is a constant companion — sitting with me during date nights, following me to the gym, whispering over my shoulder as I try to sleep."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "“You should be better at this by now.” “Everyone else seems to have it figured out.” “Maybe you’re just not trying hard enough.”"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The internal monologue is relentless. And ironically, the stress of trying to achieve balance becomes yet another thing disrupting it."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Burnout With Better PR"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*mktYBFg99Me5IXjF",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Mishal Ibrahim",
+                        "href": "https://unsplash.com/@mishalibrahim"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe what we call balance is just burnout that’s learned to dress itself up for public consumption. It’s the same exhaustion, the same depletion — just packaged in a way that lets us function without raising too many eyebrows."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "We’ve gotten skilled at the performance of being okay. We answer “busy, but good!” when asked how we’re doing. We post the carefully curated moments that suggest a life in harmony. We celebrate hustle culture while simultaneously preaching self-care — never acknowledging the contradiction."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "What we call balance feels suspiciously like high-functioning survival mode — a state where nothing has quite broken down yet, but nothing is truly thriving either. We’re not in crisis, but we’re not at peace. We’re somewhere in the unsatisfying middle, calling it balance because we don’t know what else to name the constant negotiation with our own limitations."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Power of Alignment"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*oL83mCu4Ah4AVrGa",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Greg Rosenke",
+                        "href": "https://unsplash.com/@greg_rosenke"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m starting to think that maybe balance isn’t what we should be chasing at all."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Balance implies equal distribution, perfect equilibrium. But life isn’t a scales waiting to be leveled. It’s more like a river — sometimes rushing, sometimes meandering, carving a path through whatever terrain it encounters."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "What I’ve found in my own life — particularly with bodybuilding and running — is that alignment trumps balance every time. On paper, these pursuits should conflict. One builds mass, the other strips it away. One demands explosive power, the other requires sustained endurance. The “balanced” approach would be to do neither intensely, to find some lukewarm middle ground."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "But alignment isn’t about moderation — it’s about intention. When I align my training with my deeper goals, I’m not trying to perfectly balance bodybuilding and running. I’m strategically prioritizing both in a way that serves a unified purpose. Some weeks favor strength, others endurance. Some seasons are about growth, others about cutting. The distribution is never equal, and it’s not supposed to be."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Alignment means I can pursue seemingly contradictory paths without feeling torn apart by them. Because they’re not working against each other — they’re working together toward something larger than themselves. I’m getting the best of both worlds not through balance, but through purposeful integration."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe this is what we should seek in all areas of life — not perfect equilibrium, but meaningful alignment. Having our choices reflect what truly matters to us, even when those choices look unbalanced to others. Understanding that there are seasons of intensity and seasons of rest, and neither state is meant to be permanent."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I don’t have all the answers, only the growing certainty that I’m done chasing the perfect distribution of my limited energy. I’m done measuring myself against an ideal that might be nothing more than a collective fiction we’ve agreed to pretend is achievable."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The truth is rarely balanced. And life — when it’s being lived with purpose — isn’t either."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "the-hollow-between-what-is-and-what-could-be",
+        "mediumId": "8b4319331a79",
+        "mediumUrl": "https://medium.com/@uz6r/the-hollow-between-what-is-and-what-could-be-8b4319331a79",
+        "title": "The Hollow Between What Is and What Could Be",
+        "subtitle": null,
+        "published": "2025-04-20T14:42:08Z",
+        "blocks": [
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There are nights when I can’t breathe. Not because of anything physical, but because the weight of everything unsaid, undone, and unlived presses down until my chest feels like it might cave in. The silence in those moments is deafening – just me, staring at the ceiling, wondering how the hell I ended up here. Those visions of Calabasas life – rolling up in a car with suicide doors, living laid-back with everything on autopilot – they feel like cruel mirages. So close I can almost touch them, but dissolving the moment I reach out."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*TcN6phHkfeMoosqJc92dyw@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Di_An_h",
+                        "href": "http://facebook.com/haduyanh93"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com/"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Stranger in the Glass"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I avoid mirrors now. Not because of how I look, but because of who looks back. There’s a disconnect between the person I am and the ghost of who I could be. That phantom version of myself – he’s there, just behind the glass, watching with disappointed eyes. We’ve made a silent agreement: I’ll avoid looking directly at him, and he won’t remind me of everything I’ve left unfinished."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Myth of Eventually"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "They tell you it gets clearer. That one day, you wake up and understand it all – purpose, direction, meaning. What a fucking joke. The calendar pages keep turning, and the only thing that changes is the growing weight of time slipping through my fingers. Days blur into weeks, weeks into years, and the clarity never comes. Just more uncertainty wrapped in the disguise of routine."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "There’s no map for this. No instruction manual. Just an endless series of moments where you pretend to know what the hell you’re doing while the clock keeps ticking down to… what exactly?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The most terrifying realization isn’t failure – it’s mediocrity. That moment when you understand that despite everything – all the sweat, the sleepless nights, the sacrifice – you might have already hit your ceiling. What if this is it? What if all the striving leads nowhere? What if the person you are now is the best version you’ll ever be?"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "That thought alone makes breathing difficult."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Unanswerable Question"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "In the quiet hours, one question haunts me: will any of this matter? When it’s all said and done, will the endless pursuit have been worth the cost? There’s no scorecard at the end, no way to measure if the path taken was the right one."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The crushing truth is that we live, we die, and we never really know if we got it right. The uncertainty of it all – that’s what keeps me up at night. Not the fear of failing, but the fear that even success might feel hollow."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Noise That Never Stops"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "It started as a whisper but now screams in my ears every waking moment. The constant, gnawing pressure to be more, do more, achieve more. Each day feels like running on a treadmill that keeps accelerating – exhausting myself without moving forward."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m tired of comparing, competing, calculating. Tired of measuring my worth against arbitrary markers that keep shifting. Every achievement immediately tarnished by the looming shadow of what comes next. The goalposts never stop moving, and I never stop chasing."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Prison of Potential"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The cruelest prison is the one built from your own potential. Four walls made of “what ifs” and “could have beens.” I’ve spent so long running from the fear of wasted potential that I’ve forgotten how to simply exist without the weight of expectation."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Every decision filtered through the lens of fear – not pursuing what I want but fleeing what I dread. Running from the specter of disappointment rather than toward anything meaningful. And somehow, the more I run, the closer that specter follows."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Endless Road"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I don’t have answers. Just questions and the persistent ache of uncertainty. Maybe there is no destination – just the journey and the stories we tell ourselves to make sense of it all."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The voices never quiet. The doubt never fades. The fear never truly leaves. But neither does the spark that keeps pushing forward, even when the path ahead is shrouded in darkness."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I keep moving not because I know where I’m going, but because standing still feels like surrender. And whatever else I am – or am not – I’m not ready to surrender yet."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Maybe that’s enough."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "burning-out-or-breaking-through",
+        "mediumId": "2354f522b4fb",
+        "mediumUrl": "https://medium.com/@uz6r/burning-out-or-breaking-through-2354f522b4fb",
+        "title": "Burning Out or Breaking Through?",
+        "subtitle": null,
+        "published": "2025-04-17T13:55:24Z",
+        "blocks": [
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Lately, it’s been a grind. The kind where everything feels stretched thin, and it’s hard to tell if pushing harder is the answer. The struggle isn’t loud or obvious, it’s the creeping kind that questions whether all this effort is even worth it. Maybe I misread it. Maybe this was always part of the process. But something had to shift, and that’s when I decided to start writing. Not for answers, but to journal the struggle, to see where I’m really headed."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Rebuilding: Dropping What Did Not Work"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*YBrBOlYnvfEuGTJx",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Alexandre ricart",
+                        "href": "https://unsplash.com/@alexandriart007"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Strength Training Over High-Frequency Chaos"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "For too long, I followed the idea that more was better. PPL x Arnold six days a week. Lifting every day, thinking the intensity would pay off. But all it did was burn me out without real results. So I let that ego die. I switched to an Upper/Lower split, lifting every other day. It’s no longer about racing to the finish, it’s about steady, sustainable strength. The paradox I never expected: doing less actually delivered more."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*UnGRPHmCyy9yXJeB",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Sven Mieke",
+                        "href": "https://unsplash.com/@sxoxm"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Running With Intention, Not Ego"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Same with running. I used to run “just because,” putting in miles with no real structure. It felt good, sure, but it didn’t work for my fitness. Now, eighty percent of my runs are easy, twenty percent brutally hard. I pair heavy squats with speed work in the same day. Keep the hard days hard, the easy days easy. No more “half-pushing.” The polarized approach taught me that middle ground is often wasted effort — commitment means embracing both true intensity and genuine recovery."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*32qPoElq5b_TFdt6",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Austris Augusts",
+                        "href": "https://unsplash.com/@austris_a"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Daily Targets Over Mindless Hustle"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Work was no different. I’d pile on tasks, thinking busyness equaled progress. But it doesn’t. Now, I start each day with three clear, real goals. Things that move the needle — no fluff, no filler. It’s not glamorous. Sometimes, it’s boring. But that’s the point. Build the foundation first, and everything else will follow. I’ve learned that focus isn’t just about concentration; it’s about the courage to eliminate what doesn’t matter."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*pnIkjP1yxglR2e7Z",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Social Mode",
+                        "href": "https://unsplash.com/@socialmode"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Strength Principles Translating Into Career Growth"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Strength training has taught me more than any career book ever could."
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                    [
+                        {
+                            "text": "Consistency over hype.",
+                            "bold": true
+                        },
+                        {
+                            "text": " The flashy PR attempts mean nothing without the quiet sets nobody sees."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Recovery is as vital as effort.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Growth happens during rest, not during stress."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Systems carry you when motivation fades.",
+                            "bold": true
+                        },
+                        {
+                            "text": " The plan matters more than the feeling."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Progress isn’t linear.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Plateaus aren’t failures; they’re preparation for breakthroughs."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Form precedes weight.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Do it right before you do it heavy — in training and in work."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Building a career is no different than building strength. It’s the quiet grind. Under pressure. With patience. No applause, just consistent effort. The results compound slowly until one day, you realize how far you’ve come."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Unexpected Gift of Ramadan"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Perhaps the most profound shift came during Ramadan. What started as a spiritual practice became an unexpected lesson in both fitness and mindfulness. The fasting taught me that my body was more resilient than I thought. The prayer and reflection gave me perspective that no productivity hack ever could."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I approached Ramadan worried about losing gains. Instead, I found something better: a natural deload. The month forced me to slow down, to embrace recovery, to let my body heal. For once, I couldn’t outrun my thoughts with constant activity. I had to sit with them, process them, learn from them."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "And then something unexpected happened. After Hari Raya, when I returned to my regular training, I broke PRs I’d been stuck on for months. Sometimes taking a step back isn’t regression — it’s preparation. The body and mind need space to integrate changes before they can express them as strength."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*l-ysTXk_7S4qH3W3",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Simon Infanger",
+                        "href": "https://unsplash.com/@photosimon"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Borderline Burnout: What It Felt Like"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Some weeks, it felt like I had no momentum. Lifts were heavy, runs slow, work felt pointless. That nagging feeling of inadequacy kept creeping in. Everyone else seemed ahead. Everyone had it figured out. At 25, I started feeling like I was in a midlife crisis, questioning if I missed the memo everyone else got. The comparison started eating me alive, bit by bit. You feel like you’re falling behind, but deep down, you know it’s just noise."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The hardest part wasn’t the fatigue — it was the doubt. The constant questioning of whether I was on the right path, whether all this effort would lead anywhere meaningful. Burnout isn’t just tiredness; it’s a crisis of meaning when effort and reward disconnect."
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*xGNYMwa8olRUhA6p",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Piotr Chrobot",
+                        "href": "https://unsplash.com/@chrumo"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "What Actually Helped"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Nothing dramatic saved me. No sudden breakthrough. Just small, consistent decisions that added up:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                    [
+                        {
+                            "text": "Ditching high-frequency training for heavy strength.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Quality over quantity changed everything."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Respecting the running structure.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Easy truly easy, hard truly hard."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Setting three important goals daily, not twenty meaningless ones.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Impact over activity."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Choosing gratitude over envy, even when it felt forced.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Training my mind like I train my body."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Forgiving myself for bad days.",
+                            "bold": true
+                        },
+                        {
+                            "text": " They’re data points, not definitions."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Invisible progress is still progress.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Trust the process when results aren’t obvious."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Creating boundaries between work and recovery.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Intensity requires contrast."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Finding mentors who embodied what I wanted to become.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Their paths illuminated mine."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Embracing seasonal rhythms like Ramadan.",
+                            "bold": true
+                        },
+                        {
+                            "text": " Sometimes the greatest progress comes from planned pauses."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*Inzrk8K_k50Y22Zp",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Mahdi Dastmard",
+                        "href": "https://unsplash.com/@mahdigp"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "The Slow Rebuild"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’m done chasing perfection. I’m chasing durability, strength that can survive bad weeks, systems that work even when motivation fades, and a mindset that doesn’t crumble under pressure. Managing expectations and potential is a daily struggle. Sometimes, inadequacy still knocks, but I’m learning to sit with it."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The work is slow, messy, and real but it adds up. And for now, I’m trusting that showing up, even on the tough days, is enough. Perhaps the greatest lesson was realizing that breaking through wasn’t about pushing harder — it was about building better. Better systems. Better recovery. Better focus. Better perspective."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "The transformation wasn’t from weakness to strength, but from chaos to clarity. And in that clarity, I found something more valuable than achievement: sustainability. A path I can actually walk for years, not just weeks."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "This isn’t the end of the struggle. It’s just the beginning of a smarter one. One that respects the rhythm of growth and rest, push and pause, effort and recovery. Sometimes, the strongest thing you can do is to slow down and let the growth catch up with you."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "how-to-grow-your-software-engineering-career-advice-for-junior-developers",
+        "mediumId": "c1420ae4038b",
+        "mediumUrl": "https://medium.com/@uz6r/how-to-grow-your-software-engineering-career-advice-for-junior-developers-c1420ae4038b",
+        "title": "How to Grow Your Software Engineering Career: Advice for Junior Developers",
+        "subtitle": null,
+        "published": "2023-07-17T16:40:55Z",
+        "blocks": [
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/1*XqeB6lc0zT0CCBXx_YShtw@2x.jpeg",
+                "caption": [
+                    {
+                        "text": "Photo by Luca Bravo on Unsplash"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "After two years of working in web development, I am fully aware of the challenges we face when surrounded by colleagues who are also in the early stages of their careers. But fret not! I’ve discovered methods for accelerating my work and becoming a dynamic developer."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here’s a breakdown of the topics covered in this article:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Unlocking Success: Embracing Documentation over YouTube Tutorials"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Code Clarity: Harnessing the Power of Self-Documentation"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Mastering the Art of Debugging: Beyond Excessive "
+                        },
+                        {
+                            "text": "console.log",
+                            "bold": true,
+                            "italic": true
+                        },
+                        {
+                            "text": " Statements"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Simplifying Development with Automation: Unleashing the Power of Automated Unit Testing"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Unleash Git’s Full Potential: Exploring Advanced Techniques for Version Control Mastery"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "TypeScript Unveiled: Empowering JavaScript Development with Strong Typing"
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Beyond Promise.all and Async/Await: Unleashing Powerful Techniques for Efficient Network Operations and Caching"
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Unlocking Success: Embracing Documentation over YouTube Tutorials"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*pOTe4fPjmz5rBD0A",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Szabo Viktor",
+                        "href": "https://unsplash.com/@vmxhu"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I once thought that watching YouTube tutorials was the best way to learn in regards to certain dependencies or plugins as a junior developer. However, I soon discovered that this method had stifling effects on me and kept me in tutorial hell. Instead, I learned to gain insight into documentation and study it thoroughly in order to truly understand the language or framework with which I was working."
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Knowledge transfer",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Documentation greatly simplifies knowledge transfer for software development teams. The more precise and specified your project documentation, the better your team will grasp what they must tackle to make your product grow and thrive. Prescribed documentation gives your development team a clear grasp of the expected deliverables and outcomes."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Speed up development",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Properly written and preserved documentation is critical for all parties, from the company and its developers to customers and end users, throughout the software development lifecycle. It outlines all of a project’s features, tells us how to deal with and helps in understanding the project’s behavior, and allows us to save onboarding time and expenses. Documentation can be a valuable tool for accelerating development, lowering costs, and improving the end result’s quality."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Feedback and learning",
+                            "bold": true
+                        },
+                        {
+                            "text": ": It is vital for a junior developer to look through the technical documents available on your team. It facilitates knowledge transfer and gives a firm grasp of expected deliverables and results for software development teams. Properly produced and maintained documentation is critical for all parties, from the company and its developers to customers and end users, throughout the software development lifecycle."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "In conclusion, documentation is essential in software development efforts. It provides an array *yes, puns* of benefits that contribute to the project’s success and the development of junior developers."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Code Clarity: Harnessing the Power of Self-Documentation"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*3J8DCXKqGv6S33O-",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Krishna Pandey",
+                        "href": "https://unsplash.com/@krishna2803"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Software development initiatives demand self-documenting code. It illustrates that the code was constructed so that it can be interpreted and read by people without the need for prolonged comments or justifications. Self-documenting code is essential for effectiveness for a variety of factors:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Clarity",
+                            "bold": true
+                        },
+                        {
+                            "text": ": The vital part of software development initiatives is self-documenting code. You may make your code more clear and understandable by utilizing proper naming conventions and initializing code in variables."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Maintainability",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Code wholly self-documenting can be simpler to keep up than code that lacks the characteristic of self-documenting."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Efficiency",
+                            "bold": true
+                        },
+                        {
+                            "text": ": You can create more effective programs with less lines of code by following "
+                        },
+                        {
+                            "text": "proper naming conventions",
+                            "href": "https://github.com/kettanaito/naming-cheatsheet",
+                            "bold": true,
+                            "italic": true
+                        },
+                        {
+                            "text": " and initializing logic in variables. Collaboration with other programmers on a project and successful execution reduces errors and saves time."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Here is an instance of how self-documenting code stands out from undocumented code:"
+                    }
+                ]
+            },
+            {
+                "type": "code",
+                "content": [
+                    {
+                        "text": "const validatePhoneNumber = (number: string): boolean => {\n  // Regular expression pattern to match valid phone numbers from Malaysia\n  // Matches numbers starting with '+60' followed by 9 digits\n  const MALAYSIA_MOBILE_NUMBER_REGEX: RegExp = /^\\+60\\d{9}$/;\n\n  // Check if the number matches the regular expression pattern\n  if (number.match(MALAYSIA_MOBILE_NUMBER_REGEX)) {\n    return true; // Valid phone number\n  } else {\n    return false; // Invalid phone number\n  }\n}"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Self-documenting code:"
+                    }
+                ]
+            },
+            {
+                "type": "code",
+                "content": [
+                    {
+                        "text": "const countryCode: string = '+60';\nconst mobileNumberLength: number = 9;\nconst mobileNumberRegex: RegExp = new RegExp(`^${countryCode}\\\\d{${mobileNumberLength}}$`);\n\nconst validatePhoneNumber = (number: string): boolean => mobileNumberRegex.test(number);"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "To recap, self-documenting code is an important part of software development projects. It helps with clarity, maintainability, and efficiency. You should embrace self-documenting code as a resource to assist you improve in your software engineering career as a junior developer."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Mastering the Art of Debugging: Beyond Excessive “"
+                    },
+                    {
+                        "text": "console.log”",
+                        "bold": true,
+                        "italic": true
+                    },
+                    {
+                        "text": " Statements"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*JLvX8kYgPHgEkMYd",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Elisa Ventur",
+                        "href": "https://unsplash.com/es/@elisa_ventur"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Debugging is an essential skill for software engineers, and being competent in it calls for going beyond unwarranted console.log. Here are some pointers to assist you in mastering the art of debugging:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Understand the code",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Before you begin debugging, verify that you thoroughly grasp the code. Understanding the logic, data structures, and algorithms that form together the code is an element of it."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Use debugging tools",
+                            "bold": true
+                        },
+                        {
+                            "text": ": To help detect and fix bugs in your code, debugging tools are available. You may examine the profiler and components, as well as state, local storage, and cookie content, using Chrome extensions, for example."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Check the database",
+                            "bold": true
+                        },
+                        {
+                            "text": ": It is straightforward to query the data from the SQL database when working on the backend to see what is going on."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Aside from mastering debugging, there are a few more pointers that can help you advance your software engineering career as a junior developer. Understanding software design, utilizing best practices, implementing tests, and soliciting feedback from more experienced engineers are examples of these."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Simplifying Development with Automation: Unleashing the Power of Automated Unit Testing"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*nvAiYujPbwU5Db7t",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Riku Lu",
+                        "href": "https://unsplash.com/@riku"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Automated unit testing is a strong tool for streamlining development and improving software application quality. Here’s how you leverage automated unit testing to your advantage:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Importance of Unit Testing",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Unit testing is an important part of software development because all of the units are combined, creating unit tests that examine individual units makes constructing finished tests easier. It is the first stage of testing performed during software development."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Use Jest as a Testing Tool",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Jest is a JavaScript testing framework built by Facebook and primarily designed for React-based applications, but is also used with Babel, JavaScript, Node, Angular, and Vue. It can be used to test NestJS, Next.js, and GraphQL, too. Jest has many features that make it a better choice than other testing frameworks like Jasmine or Mocha. It has the ability to test asynchronous code without introducing any complexities. In addition, it is meant to reap the benefits of using a mocking library in conjunction with a test runner. It also provides a slew of additional capabilities that other frameworks lack."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Practice, Practice, Practice",
+                            "bold": true
+                        },
+                        {
+                            "text": ": The more you utilize Jest for automated unit testing, the better you will get. Write more comprehensive tests, fix the code so the tests pass or write a newer, better implementation, and achieve 100% code coverage in the coverage report."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "By simplifying development with automation and unleashing the power of automated unit testing, you can become a more effective software engineer and grow your career."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Unleash Git’s Full Potential: Exploring Advanced Techniques for Version Control Mastery"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*2KrTS2UHkb8vV0Xe",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Roman Synkevych",
+                        "href": "https://unsplash.com/@synkevych"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "As a junior developer, it is important to unleash Git’s full potential by exploring advanced techniques for version control mastery. Here are some tips:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Learn Git Fundamentals",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Before delving into sophisticated Git approaches, it is critical to first understand Git principles. Branching, merging, and committing are examples of such notions."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Use the Command Line",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Using the command line can help you streamline your code and maximize your potential. This is because command line are more handy and flexible than GUI tools. Advanced Git procedures like as cherry-picking, rebasing, and stashing can be performed via the command line."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Practice Good Version Control Practices",
+                            "bold": true
+                        },
+                        {
+                            "text": ": To become a Git master, it is important to practice good version control practices. This includes committing related changes together, committing often, testing before committing, and writing good commit messages."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Learn Advanced Git Techniques",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Once you have a fundamental understanding of Git principles and excellent version control methods, you can begin investigating advanced Git approaches. Some sophisticated Git methods include rebasing, cherry-picking, and resetting. These techniques will help you streamline your workflow and become a more productive Git user."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "You can become a more productive software engineer and enhance your career by fully utilizing Git’s capabilities and researching advanced strategies for version control mastery. Remember to start with Git fundamentals, then move on to the command line, effective version control practices, and advanced Git approaches."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "TypeScript Unveiled: Empowering JavaScript Development with Strong Typing"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*uFdN-PYQ4k_QfqOY",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Mohammad Rahmani",
+                        "href": "https://unsplash.com/@afgprogrammer"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I’d like to discuss the benefits of TypeScript and how it enhances JavaScript programming by providing typing features. I’ve been primarily using JavaScript for my development work, in the year. A half. However since I started using TypeScript I’ve realized that I can never go back, to JavaScript. The introduction of typing in TypeScript has greatly improved my coding experience allowing me to write code with errors and catch potential issues before they happen during runtime. Now lets explore a aspects that highlight the advantages of TypeScript:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Compile-Time Error Checking",
+                            "bold": true
+                        },
+                        {
+                            "text": ": TypeScript conducts type checking during the compilation process. This allows for detection and resolution of any errors related to data types before the code is actually run. By addressing these issues at a stage of development we can create code that’s stronger and more dependable."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Tooling and IDE Support",
+                            "bold": true
+                        },
+                        {
+                            "text": ": TypeScript offers tooling and support, in IDEs, which greatly improves productivity and the overall development experience. For instance IDEs like Visual Studio Code incorporate features, like autocomplete, code navigation and refactoring tools that leverage the type information provided by TypeScript. These features make it more convenient to write and manage code in projects."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "JavaScript Compatibility",
+                            "bold": true
+                        },
+                        {
+                            "text": ": TypeScript offers an advantage in terms of compatibility, with JavaScript. It acts as an extension of JavaScript, which allows us to smoothly transition existing JavaScript codebases to TypeScript without the need to start from scratch. TypeScript has the ability to automatically determine types, from JavaScript code making the migration process much easier and more manageable."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I highly recommend exploring TypeScript to empower your software engineering career. It’s a powerful addition to your skillset that will enhance your development abilities and set you up for success."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Beyond Promise.all and Async/Await: Unleashing Powerful Techniques for Efficient Network Operations and Caching"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*cbTaTWuI7lnSMSEr",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Campaign Creators",
+                        "href": "https://unsplash.com/@campaign_creators"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "I would like to delve into the subject of optimizing network operations and caching going beyond the use of Promise.all() and async/await. Although I used to rely on these methods I came to realize that they could have an impact, on application performance. Consequently I discovered an approach, for managing network operations and caching known as the network and cache technique. Allow me to emphasize a few aspects of this technique:"
+                    }
+                ]
+            },
+            {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                    [
+                        {
+                            "text": "Catching",
+                            "bold": true
+                        },
+                        {
+                            "text": ": Caching is a method used to store often requested data in a cache, which allows for retrieval when necessary. This approach greatly enhances the efficiency of network operations by minimizing the need, for server requests. There are ways to implement caching including, in memory caching client side caching and server side caching."
+                        }
+                    ],
+                    [
+                        {
+                            "text": "Network-and-Cache",
+                            "bold": true
+                        },
+                        {
+                            "text": ": The network and cache approach integrates network requests, with caching to optimize network operations. In this approach we initially check the cache for the required data. If the data is not found in the cache we proceed to make a network request to fetch the data. Once retrieved the data is stored in the cache, for usage."
+                        }
+                    ]
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "To incorporate the network and cache technique into your application you have the option to utilize libraries such, as Axios or fetch for handling network requests. Additionally you can employ caching libraries like Redis or Memcached to store cached data. By combining these tools you can effectively manage network operations. Caching in your application. In summary along with Promise.all() and async/await the network and cache technique proves to be an asset for optimizing network operations and caching. By implementing this technique alongside performance optimization methods you can enhance your applications performance. Skillset, as a junior developer."
+                    }
+                ]
+            },
+            {
+                "type": "heading",
+                "content": [
+                    {
+                        "text": "Summary"
+                    }
+                ]
+            },
+            {
+                "type": "image",
+                "src": "https://cdn-images-1.medium.com/max/1024/0*XEfLk04hxCfDRS-1",
+                "caption": [
+                    {
+                        "text": "Photo by "
+                    },
+                    {
+                        "text": "Saurav Mahto",
+                        "href": "https://unsplash.com/@sauravmahto"
+                    },
+                    {
+                        "text": " on "
+                    },
+                    {
+                        "text": "Unsplash",
+                        "href": "https://unsplash.com"
+                    }
+                ],
+                "alt": ""
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "As a software engineer it’s crucial to enhance your skills and knowledge in order to advance your career. In this blog post we’ve covered topics that can help you become an effective software engineer. We discussed the significance of prioritizing documentation over relying on YouTube tutorials leveraging the power of self documentation mastering debugging methods that go beyond excessive console.log statements streamlining development through automation exploring advanced techniques, in version control expertise strengthening JavaScript development with the use of TypeScript for strong typing and implementing powerful techniques for efficient network operations and caching that go beyond Promise.all() and async/await."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "By embracing these areas of focus you can elevate yourself as an effective software engineer. You’ll be able to enhance the quality of your code minimizing the likelihood of bugs and making it simpler for other developers to collaborate on your code. Additionally you’ll sharpen your debugging skills simplify your development process through automation and become a master in Git version control. Lastly you’ll optimize the performance of your applications with network operations and caching techniques."
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "content": [
+                    {
+                        "text": "Keep in mind that learning and skill improvement as a software engineer will not only benefit your personal growth but also make you an invaluable asset, to your team."
+                    }
+                ]
+            }
+        ]
+    }
+]

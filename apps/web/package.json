@@ -8,7 +8,8 @@
         "start": "next start",
         "lint": "eslint .",
         "typecheck": "tsc --noEmit",
-        "clean": "rm -rf .next"
+        "clean": "rm -rf .next",
+        "resume": "node --no-warnings scripts/build-resume.mjs"
     },
     "dependencies": {
         "@ducanh2912/next-pwa": "^10.2.9",

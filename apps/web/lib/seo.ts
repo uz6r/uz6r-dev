@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/data/site";
+import type { Post } from "@/types/post";
 
 interface PageMetadata {
     path: string;
@@ -68,3 +69,20 @@ export const profileJsonLd = (path: string) => ({
         website,
     ],
 });
+
+export const postJsonLd = (post: Post, description: string) => {
+    const url = new URL(`/blog/${post.slug}`, site.url).href;
+
+    return {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": url,
+        url,
+        mainEntityOfPage: url,
+        headline: post.title,
+        description,
+        datePublished: post.published,
+        author: { "@type": "Person", "@id": person["@id"], name: site.name, url: site.url },
+        sameAs: post.mediumUrl,
+    };
+};

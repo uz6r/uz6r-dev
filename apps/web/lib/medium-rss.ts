@@ -6,6 +6,8 @@ const MEDIUM_FEED_URL = "https://medium.com/feed/@uz6r";
 export interface MediumPost {
     title: string;
     link: string;
+    /** ISO date. */
+    published: string;
     pubDate: string;
     snippet: string;
     imageUrl?: string;
@@ -52,6 +54,7 @@ export const getMediumPosts = async (limit = 10): Promise<MediumPost[]> => {
             return {
                 title: item.title ?? "",
                 link: item.link ?? "",
+                published: item.isoDate ?? "",
                 pubDate: fmtLocalDt(item.pubDate ?? item.isoDate ?? ""),
                 snippet: stripHtml(snippetSource, 160),
                 imageUrl: firstImageUrl(rawContent),

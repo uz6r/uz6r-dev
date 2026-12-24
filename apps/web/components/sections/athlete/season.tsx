@@ -1,5 +1,5 @@
-import { StatGrid } from "@/components/sections/athlete/stat-grid";
-import { Body, ItemTitle, Quote } from "@/components/sections/athlete/typography";
+import { StatGrid } from "@/components/content/stat-grid";
+import { Body, ItemTitle, Quote } from "@/components/content/typography";
 import { athlete } from "@/data/athlete";
 
 export const Season = () => {

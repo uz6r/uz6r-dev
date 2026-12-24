@@ -1,4 +1,4 @@
-import { Body, ItemTitle } from "@/components/sections/athlete/typography";
+import { Body, ItemTitle } from "@/components/content/typography";
 
 interface Row {
     title: string;

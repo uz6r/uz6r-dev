@@ -1,5 +1,5 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@repo/ui/accordion";
-import { Body } from "@/components/sections/athlete/typography";
+import { Body } from "@/components/content/typography";
 import { athlete } from "@/data/athlete";
 
 export const Story = () => {

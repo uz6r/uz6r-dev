@@ -4,6 +4,7 @@ export const entries: Entry[] = [
     {
         id: "tracepace",
         type: "project",
+        slug: "tracepace",
         title: "TracePace",
         description:
             "High-performance race data visualizer that transforms fitness activity files (.fit and .gpx) into minimalist, gallery-quality race posters.",

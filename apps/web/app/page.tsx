@@ -9,12 +9,12 @@ import { experience } from "@/data/experience";
 import { pageMetadata, profileJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { site } from "@/data/site";
-import { getMediumPosts } from "@/lib/medium-rss";
+import { getPostPreviews } from "@/lib/posts";
 
 export const metadata = pageMetadata({ path: "/", description: site.description });
 
 const HomePage = async () => {
-    const latestPosts = await getMediumPosts(2);
+    const latestPosts = await getPostPreviews(2);
 
     return (
         <>

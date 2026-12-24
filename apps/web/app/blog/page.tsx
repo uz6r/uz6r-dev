@@ -3,7 +3,7 @@ import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { BlogSection } from "@/components/sections/blog-section";
 import { pageMetadata } from "@/lib/seo";
-import { getMediumPosts } from "@/lib/medium-rss";
+import { getPostPreviews } from "@/lib/posts";
 
 export const metadata = pageMetadata({
     path: "/blog",
@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
 });
 
 const BlogPage = async () => {
-    const posts = await getMediumPosts(20);
+    const posts = await getPostPreviews();
 
     return (
         <>
@@ -22,8 +22,7 @@ const BlogPage = async () => {
                     <Container>
                         <h1 className="text-2xl font-semibold tracking-tight">Blog</h1>
                         <p className="text-muted-foreground mt-2 max-w-xl text-sm leading-relaxed">
-                            Essays and notes from Medium — on software, sustainability, and the long
-                            game.
+                            Essays and notes on software, sustainability, and the long game.
                         </p>
                     </Container>
                 </Section>

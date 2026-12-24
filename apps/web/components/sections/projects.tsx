@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
@@ -25,17 +26,27 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
                         {entry.description}
                     </p>
                 )}
-                {entry.url && (
-                    <a
-                        href={entry.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-7 inline-flex items-center gap-1.5 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background transition-opacity hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                    >
-                        Visit {new URL(entry.url).hostname}
-                        <ArrowUpRight className="size-4" aria-hidden />
-                    </a>
-                )}
+                <div className="mt-7 flex flex-wrap justify-center gap-3">
+                    {entry.slug && (
+                        <Link
+                            href={`/projects/${entry.slug}`}
+                            className="inline-flex items-center rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background transition-opacity hover:opacity-85"
+                        >
+                            Read the case study
+                        </Link>
+                    )}
+                    {entry.url && (
+                        <a
+                            href={entry.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-md border px-4 py-2 text-sm font-medium transition-colors hover:bg-accent"
+                        >
+                            Visit {new URL(entry.url).hostname}
+                            <ArrowUpRight className="size-4" aria-hidden />
+                        </a>
+                    )}
+                </div>
                 {stack.length > 0 && (
                     <p className="mt-6 text-xs text-muted-foreground">{stack.join(" · ")}</p>
                 )}

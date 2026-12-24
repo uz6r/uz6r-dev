@@ -2,13 +2,13 @@ import type { ReactNode } from "react";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 
-interface AthleteSectionProps {
+interface TitledSectionProps {
     title: string;
     children: ReactNode;
 }
 
 // Same heading treatment as the home page sections.
-export const AthleteSection = ({ title, children }: AthleteSectionProps) => {
+export const TitledSection = ({ title, children }: TitledSectionProps) => {
     return (
         <Section className="py-8 md:py-10">
             <Container>

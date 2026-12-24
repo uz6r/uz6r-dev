@@ -1,30 +1,18 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
-import { BookOpen, FolderOpen, Home, Mail, Medal, User } from "lucide-react";
-import {
-    CommandDialog,
-    CommandInput,
-    CommandList,
-    CommandGroup,
-    CommandItem,
-    CommandEmpty,
-} from "@repo/ui/command";
+import { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
 import { useCommandPalette } from "@/components/command-palette-context";
 
-const PAGE_LINKS = [
-    { href: "/", label: "Home", icon: Home },
-    { href: "/projects", label: "Projects", icon: FolderOpen },
-    { href: "/athlete", label: "Athlete", icon: Medal },
-    { href: "/blog", label: "Blog", icon: BookOpen },
-    { href: "/about", label: "About", icon: User },
-    { href: "/contact", label: "Contact", icon: Mail },
-] as const;
+// Loaded on first open, so pages do not ship the search dialog up front.
+const CommandPaletteDialog = dynamic(
+    () => import("@/components/command-palette-dialog").then((m) => m.CommandPaletteDialog),
+    { ssr: false }
+);
 
 export const PageCommandPalette = () => {
     const ctx = useCommandPalette();
-    const router = useRouter();
+    const [loaded, setLoaded] = useState(false);
 
     useEffect(() => {
         if (!ctx) return;
@@ -38,32 +26,10 @@ export const PageCommandPalette = () => {
         return () => document.removeEventListener("keydown", down);
     }, [ctx]);
 
-    if (!ctx) return null;
+    // Stay mounted after the first open so closing can animate.
+    if (ctx?.open && !loaded) setLoaded(true);
 
-    const run = (href: string) => {
-        router.push(href);
-        ctx.setOpen(false);
-    };
+    if (!ctx || !loaded) return null;
 
-    return (
-        <CommandDialog
-            open={ctx.open}
-            onOpenChange={ctx.setOpen}
-            title="Go to page"
-            className="page-command-palette border-0 shadow-none"
-        >
-            <CommandInput placeholder="Search pages…" />
-            <CommandList>
-                <CommandEmpty>No page found.</CommandEmpty>
-                <CommandGroup heading="Pages">
-                    {PAGE_LINKS.map(({ href, label, icon: Icon }) => (
-                        <CommandItem key={href} value={label} onSelect={() => run(href)}>
-                            <Icon className="size-4" aria-hidden />
-                            {label}
-                        </CommandItem>
-                    ))}
-                </CommandGroup>
-            </CommandList>
-        </CommandDialog>
-    );
+    return <CommandPaletteDialog open={ctx.open} onOpenChange={ctx.setOpen} />;
 };

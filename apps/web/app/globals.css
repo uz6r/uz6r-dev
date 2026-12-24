@@ -207,6 +207,20 @@
     border-radius: 0;
 }
 
+/* Content starts at opacity 0 and fades in, so finish animations at once instead of removing them. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-delay: 0ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
 /* Toast entrance: fade in */
 @keyframes toast-in {
     from {

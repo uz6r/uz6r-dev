@@ -1,18 +1,19 @@
-import { Card, CardContent } from "@repo/ui/card";
-import { Body, ItemTitle, Label, Quote } from "@/components/sections/athlete/typography";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@repo/ui/accordion";
+import { Body, ItemTitle, Label, Quote } from "@/components/content/typography";
 import { athlete } from "@/data/athlete";
 
 export const Research = () => {
-    const { intro, references, closing } = athlete.research;
+    const { title, intro, references, closing } = athlete.research;
 
     return (
         <div className="space-y-6">
+            <ItemTitle>{title}</ItemTitle>
             <Body>{intro}</Body>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <Accordion className="w-full">
                 {references.map(({ name, knownFor, took }) => (
-                    <Card key={name} className="h-full">
-                        <CardContent className="space-y-4">
-                            <ItemTitle>{name}</ItemTitle>
+                    <AccordionItem key={name} value={name}>
+                        <AccordionTrigger>{name}</AccordionTrigger>
+                        <AccordionContent keepMounted className="space-y-4">
                             <div className="space-y-1">
                                 <Label>Known for</Label>
                                 <Body>{knownFor}</Body>
@@ -21,10 +22,10 @@ export const Research = () => {
                                 <Label>What I took</Label>
                                 <Body>{took}</Body>
                             </div>
-                        </CardContent>
-                    </Card>
+                        </AccordionContent>
+                    </AccordionItem>
                 ))}
-            </div>
+            </Accordion>
             <Quote>{closing}</Quote>
         </div>
     );

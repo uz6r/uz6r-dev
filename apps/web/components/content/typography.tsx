@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-// The athlete page's type scale. Use these rather than setting text sizes per section.
+// Shared type scale for the athlete and project pages. Use these rather than setting text sizes per section.
 
 interface TextProps {
     children: ReactNode;

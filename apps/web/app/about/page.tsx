@@ -38,17 +38,29 @@ const AboutPage = () => {
                                 <p className="text-muted-foreground text-sm leading-relaxed">
                                     {aboutData.role}
                                 </p>
-                                <div className="flex flex-wrap gap-1.5">
-                                    {aboutData.stack.map((tech) => (
-                                        <Badge
-                                            key={tech}
-                                            variant="secondary"
-                                            className="text-xs font-normal"
+                                <dl className="space-y-3">
+                                    {aboutData.stack.map(({ group, items }) => (
+                                        <div
+                                            key={group}
+                                            className="space-y-1.5 sm:flex sm:items-baseline sm:gap-4 sm:space-y-0"
                                         >
-                                            {tech}
-                                        </Badge>
+                                            <dt className="text-muted-foreground shrink-0 text-xs sm:w-20">
+                                                {group}
+                                            </dt>
+                                            <dd className="flex flex-wrap gap-1.5">
+                                                {items.map((tech) => (
+                                                    <Badge
+                                                        key={tech}
+                                                        variant="secondary"
+                                                        className="text-xs font-normal"
+                                                    >
+                                                        {tech}
+                                                    </Badge>
+                                                ))}
+                                            </dd>
+                                        </div>
                                     ))}
-                                </div>
+                                </dl>
                                 <div className="space-y-2 pt-2">
                                     <span className="text-muted-foreground text-xs font-medium uppercase tracking-wider">
                                         Personal
