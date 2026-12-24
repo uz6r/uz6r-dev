@@ -2,11 +2,15 @@ import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Projects } from "@/components/sections/projects";
 import { Navbar } from "@/components/navbar";
+import { pageMetadata } from "@/lib/seo";
 import { entries } from "@/data/entries";
 
-export const metadata = {
+export const metadata = pageMetadata({
+    path: "/projects",
     title: "Projects",
-};
+    description:
+        "Projects by Uzair Zahari, including TracePace, which turns .fit and .gpx run files into race posters.",
+});
 
 const ProjectsPage = () => {
     return (

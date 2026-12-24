@@ -2,7 +2,14 @@ import { Navbar } from "@/components/navbar";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { BlogSection } from "@/components/sections/blog-section";
+import { pageMetadata } from "@/lib/seo";
 import { getMediumPosts } from "@/lib/medium-rss";
+
+export const metadata = pageMetadata({
+    path: "/blog",
+    title: "Blog",
+    description: "Essays and notes by Uzair Zahari on software, sustainability, and the long game.",
+});
 
 const BlogPage = async () => {
     const posts = await getMediumPosts(20);

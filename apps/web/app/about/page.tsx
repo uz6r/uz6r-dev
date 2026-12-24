@@ -1,25 +1,35 @@
 import Link from "next/link";
-import { Card, CardContent, CardHeader, CardTitle } from "@repo/ui/card";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/card";
 import { Badge } from "@repo/ui/badge";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Navbar } from "@/components/navbar";
+import { pageMetadata, profileJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/json-ld";
+import { site } from "@/data/site";
 import { aboutData } from "@/data/about";
 
-export const metadata = {
+export const metadata = pageMetadata({
+    path: "/about",
     title: "About",
-};
+    description:
+        "About Uzair Zahari, full name Al Uzair bin Ahmad Zahari: full stack engineer and marathoner based in Petaling Jaya, Malaysia.",
+});
 
 const AboutPage = () => {
     return (
         <>
+            <JsonLd data={profileJsonLd("/about")} />
             <Navbar />
             <main>
                 <Section>
                     <Container>
                         <Card>
                             <CardHeader>
-                                <CardTitle className="text-lg">About</CardTitle>
+                                <CardTitle className="text-lg">
+                                    <h1>About</h1>
+                                </CardTitle>
+                                <CardDescription>{site.fullName}</CardDescription>
                             </CardHeader>
                             <CardContent className="space-y-4">
                                 <p className="text-muted-foreground text-sm leading-relaxed">

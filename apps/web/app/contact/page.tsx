@@ -1,11 +1,14 @@
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Navbar } from "@/components/navbar";
+import { pageMetadata } from "@/lib/seo";
 import { ContactForm } from "@/components/contact-form";
 
-export const metadata = {
+export const metadata = pageMetadata({
+    path: "/contact",
     title: "Contact",
-};
+    description: "Get in touch with Uzair Zahari, software engineer based in Malaysia.",
+});
 
 // Always read env at request time so CONTACT_TO_EMAIL is current (e.g. after GitHub Actions sync).
 export const dynamic = "force-dynamic";

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Separator } from "@repo/ui/separator";
+import { site } from "@/data/site";
 import { Container } from "@/components/layout/container";
 import {
     GithubIcon,
@@ -15,11 +16,11 @@ import {
 const BUY_ME_A_COFFEE_URL = "https://buymeacoffee.com/uzer";
 
 const SOCIAL_LINKS = [
-    { href: "https://github.com/uz6r", label: "GitHub", icon: GithubIcon },
-    { href: "https://www.instagram.com/uzairzahari/", label: "Instagram", icon: InstagramIcon },
-    { href: "https://x.com/uzairzahari", label: "X (Twitter)", icon: TwitterIcon },
-    { href: "https://www.linkedin.com/in/uzairzahari/", label: "LinkedIn", icon: LinkedinIcon },
-    { href: "https://www.tiktok.com/@uzair.zahari", label: "TikTok", icon: TikTokIcon },
+    { href: site.profiles.github, label: "GitHub", icon: GithubIcon },
+    { href: site.profiles.instagram, label: "Instagram", icon: InstagramIcon },
+    { href: site.profiles.x, label: "X (Twitter)", icon: TwitterIcon },
+    { href: site.profiles.linkedin, label: "LinkedIn", icon: LinkedinIcon },
+    { href: site.profiles.tiktok, label: "TikTok", icon: TikTokIcon },
 ] as const;
 
 export const Footer = () => {

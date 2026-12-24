@@ -6,20 +6,14 @@ import { ToastProvider } from "@repo/ui/toast";
 import { Footer } from "@/components/layout/footer";
 import { A2HSBanner } from "@/components/a2hs-banner";
 import { PageCommandPalette } from "@/components/page-command-palette";
+import { site } from "@/data/site";
 import "./globals.css";
 
-// Metadata is written for technical positioning.
-// Focus is on backend systems, workflows, and server-side architecture,
-// not generic frontend portfolio phrasing.
+// Fallbacks only (such as the 404 page). Each page sets its own through pageMetadata.
 export const metadata: Metadata = {
-    // template automatically prefixes page titles.
-    // keeps metadata consistent across routes.
-    title: {
-        default: "Uzair Zahari",
-        template: "%s | Uzair Zahari",
-    },
-    description:
-        "Backend-focused software engineer: APIs, services, and server-side systems. Portfolio of production systems, workflows, and architecture work.",
+    metadataBase: new URL(site.url),
+    title: site.name,
+    description: site.description,
     manifest: "/manifest.json",
     icons: {
         icon: [{ url: "/icon.svg", type: "image/svg+xml" }],

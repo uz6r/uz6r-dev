@@ -10,18 +10,23 @@ import { Season } from "@/components/sections/athlete/season";
 import { StatGrid } from "@/components/sections/athlete/stat-grid";
 import { Story } from "@/components/sections/athlete/story";
 import { Body, ItemTitle, Label, Quote } from "@/components/sections/athlete/typography";
+import { pageMetadata, profileJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/json-ld";
 import { athlete } from "@/data/athlete";
 
-export const metadata = {
-    title: "Athlete",
-    description: athlete.tagline,
-};
+export const metadata = pageMetadata({
+    path: "/athlete",
+    title: "Hybrid Athlete",
+    description:
+        "Uzair Zahari (Al Uzair bin Ahmad Zahari), self-taught hybrid athlete in Malaysia: running personal bests, race timeline, strength numbers and training.",
+});
 
 const AthletePage = () => {
     const { strength, philosophy } = athlete;
 
     return (
         <>
+            <JsonLd data={profileJsonLd("/athlete")} />
             <Navbar />
             <main>
                 <AthleteHero />
