@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
 import withPWAInit from "@ducanh2912/next-pwa";
-import { withSentryConfig } from "@sentry/nextjs";
+import { withSentryConfig } from "@sentry/nextjs/config";
 
 const withPWA = withPWAInit({
     dest: "public",
