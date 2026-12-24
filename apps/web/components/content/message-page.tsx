@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import type { ReactNode } from "react";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
@@ -15,7 +16,9 @@ export const MessagePage = ({ title, text, children }: MessagePageProps) => (
         <Section>
             <Container className="space-y-6">
                 <div className="space-y-2">
-                    <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">{title}</h1>
+                    <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">
+                        <T>{title}</T>
+                    </h1>
                     <Body>{text}</Body>
                 </div>
                 <div className="flex flex-wrap gap-3">{children}</div>

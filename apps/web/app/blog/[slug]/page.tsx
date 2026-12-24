@@ -40,7 +40,7 @@ const PostPage = async ({ params }: PostPageProps) => {
             <main>
                 <Section>
                     <Container>
-                        <article>
+                        <article lang="en">
                             <Link
                                 href="/blog"
                                 className="text-muted-foreground hover:text-foreground mb-6 inline-flex items-center gap-1.5 text-sm transition-colors"

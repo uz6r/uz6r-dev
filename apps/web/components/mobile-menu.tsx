@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -39,6 +40,7 @@ interface MobileMenuProps {
 
 export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
     const pathname = usePathname();
+    const { t } = useTranslate();
     const palette = useCommandPalette();
     const { isDark, setTheme } = useTheme();
 
@@ -59,7 +61,7 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
         <div
             id="mobile-menu"
             role="dialog"
-            aria-label="Menu"
+            aria-label={t("Menu")}
             tabIndex={-1}
             className="menu-panel"
             data-open={open}
@@ -69,7 +71,7 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
                 Uzair Zahari
             </p>
             <nav
-                aria-label="Main"
+                aria-label={t("Main")}
                 className="-mx-1 flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto overscroll-contain px-1 py-3"
             >
                 {navLinks.map(({ href, label, hint }) => {
@@ -87,9 +89,11 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
                                 <Icon className="size-5" strokeWidth={1.8} aria-hidden />
                             </span>
                             <span className="min-w-0">
-                                <span className="block font-semibold tracking-tight">{label}</span>
+                                <span className="block font-semibold tracking-tight">
+                                    {t(label)}
+                                </span>
                                 <span className="text-muted-foreground block truncate text-xs">
-                                    {hint}
+                                    {t(hint)}
                                 </span>
                             </span>
                         </Link>
@@ -103,13 +107,13 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
                     className="menu-fill text-muted-foreground flex h-12 flex-1 items-center gap-2.5 rounded-full px-4 text-sm"
                 >
                     <Search className="size-5" strokeWidth={1.8} aria-hidden />
-                    Search
+                    {t("Search")}
                 </button>
                 <button
                     type="button"
                     onClick={() => setTheme(!isDark)}
                     className="menu-fill grid size-12 place-items-center rounded-full"
-                    aria-label={isDark ? "Use light mode" : "Use dark mode"}
+                    aria-label={t(isDark ? "Use light mode" : "Use dark mode")}
                 >
                     {isDark ? (
                         <Sun className="size-5" strokeWidth={1.8} aria-hidden />

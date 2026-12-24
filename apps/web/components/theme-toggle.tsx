@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import { useState, useEffect, useCallback } from "react";
 import { Moon, Sun } from "lucide-react";
 import { Switch } from "@repo/ui/switch";
@@ -48,6 +49,7 @@ export const useTheme = () => {
 
 export const ThemeToggle = () => {
     const { ready, isDark, setTheme } = useTheme();
+    const { t } = useTranslate();
 
     if (!ready) return null;
 
@@ -63,7 +65,7 @@ export const ThemeToggle = () => {
                 checked={isDark}
                 onCheckedChange={setTheme}
                 className="data-unchecked:bg-amber-400/90 data-unchecked:border-amber-500/60 data-unchecked:hover:bg-amber-400 data-checked:bg-secondary data-checked:border-secondary transition-colors duration-200"
-                aria-label="Dark mode"
+                aria-label={t("Dark mode")}
             />
             <span
                 className={`transition-all duration-200 ease-out ${isDark ? "scale-110 opacity-100" : "scale-95 opacity-40"}`}

@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import { Download } from "lucide-react";
 import { RowList } from "@/components/content/row-list";
 import { TitledSection } from "@/components/content/titled-section";
@@ -28,7 +29,9 @@ const ResumePage = () => {
         <main>
             <Section className="border-b">
                 <Container>
-                    <h1 className="text-2xl font-semibold tracking-tight">Resume</h1>
+                    <h1 className="text-2xl font-semibold tracking-tight">
+                        <T>Resume</T>
+                    </h1>
                     <div className="mt-2 max-w-xl">
                         <Body>{resume.summary}</Body>
                     </div>
@@ -41,7 +44,7 @@ const ResumePage = () => {
                                 className="hover:bg-accent inline-flex items-center gap-2 rounded-md border px-4 py-2 text-sm font-medium transition-colors"
                             >
                                 <Download className="size-4" aria-hidden />
-                                {label}
+                                <T>{label}</T>
                             </a>
                         ))}
                     </div>

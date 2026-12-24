@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
@@ -24,7 +25,7 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                     className="animate-fade-in-up text-muted-foreground mb-8 text-sm font-medium uppercase tracking-wider opacity-0"
                     style={{ animationDelay: "100ms" }}
                 >
-                    {title}
+                    <T>{title}</T>
                 </h2>
                 <div className="grid gap-4 sm:grid-cols-2">
                     {posts.map((post, i) => (
@@ -56,7 +57,7 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                                 )}
                                 <CardHeader className="pb-1 pr-10">
                                     <CardTitle className="text-base leading-snug">
-                                        <h3>{post.title}</h3>
+                                        <h3 lang="en">{post.title}</h3>
                                     </CardTitle>
                                     {post.pubDate && (
                                         <span className="text-muted-foreground mt-1 block text-xs">
@@ -66,12 +67,15 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                                 </CardHeader>
                                 <CardContent className="pt-0">
                                     {post.snippet ? (
-                                        <p className="text-muted-foreground line-clamp-3 text-sm leading-relaxed">
+                                        <p
+                                            lang="en"
+                                            className="text-muted-foreground line-clamp-3 text-sm leading-relaxed"
+                                        >
                                             {post.snippet}
                                         </p>
                                     ) : null}
                                     <span className="text-muted-foreground mt-2 inline-block text-xs">
-                                        {post.external ? "Read on Medium" : "Read"}{" "}
+                                        <T>{post.external ? "Read on Medium" : "Read"}</T>{" "}
                                         <span aria-hidden>→</span>
                                         {post.external && <NewTabHint />}
                                     </span>
@@ -86,7 +90,7 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                             href={showAllLink.href}
                             className="text-muted-foreground hover:text-foreground inline-flex items-center gap-2 text-sm font-medium transition-colors"
                         >
-                            {showAllLink.label}
+                            <T>{showAllLink.label}</T>
                             <ArrowRight className="size-4" aria-hidden />
                         </Link>
                     </div>

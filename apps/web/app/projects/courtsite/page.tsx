@@ -17,7 +17,7 @@ export const metadata = pageMetadata({
 
 const CourtsitePage = () => {
     return (
-        <main>
+        <main lang="en">
             <Section className="border-b">
                 <Container>
                     <Link

@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { BlogSection } from "@/components/sections/blog-section";
@@ -17,9 +18,11 @@ const BlogPage = async () => {
         <main>
             <Section className="border-b">
                 <Container>
-                    <h1 className="text-2xl font-semibold tracking-tight">Blog</h1>
+                    <h1 className="text-2xl font-semibold tracking-tight">
+                        <T>Blog</T>
+                    </h1>
                     <p className="text-muted-foreground mt-2 max-w-xl text-sm leading-relaxed">
-                        Essays and notes on software, sustainability, and the long game.
+                        <T>Essays and notes on software, sustainability, and the long game.</T>
                     </p>
                 </Container>
             </Section>

@@ -1,3 +1,4 @@
+import { LanguageSwitch } from "@/components/language/language-switch";
 import Link from "next/link";
 import { Separator } from "@repo/ui/separator";
 import { site } from "@/data/site";
@@ -29,7 +30,11 @@ export const Footer = () => {
         <footer className="py-6">
             <Separator className="mb-6" />
             <Container className="flex flex-col items-center gap-4 text-center text-sm text-muted-foreground sm:flex-row sm:justify-between sm:text-left">
-                <span>Uzair Zahari 2026</span>
+                <span className="flex items-center gap-2">
+                    Uzair Zahari 2026
+                    <span aria-hidden>·</span>
+                    <LanguageSwitch />
+                </span>
                 <div className="flex items-center gap-4">
                     {SOCIAL_LINKS.map(({ href, label, icon: Icon }) => (
                         <Link

@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import { useEffect, useState } from "react";
 
 // Rotating roles highlight multidisciplinary identity.
@@ -23,6 +24,7 @@ const FIRST_ROLE = ROLES[0] ?? "";
 type Phase = "typing" | "pausing" | "deleting";
 
 export const RotatingRoles = ({ className }: { className?: string }) => {
+    const { t } = useTranslate();
     const [mounted, setMounted] = useState(false);
     const [roleIndex, setRoleIndex] = useState(0);
     const [charIndex, setCharIndex] = useState(FIRST_ROLE.length);
@@ -44,7 +46,8 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
         return () => mq.removeEventListener("change", listener);
     }, [mounted]);
 
-    const role = ROLES[roleIndex] ?? FIRST_ROLE;
+    const role = t(ROLES[roleIndex] ?? FIRST_ROLE);
+    const allRoles = ROLES.map((name) => t(name)).join(", ");
 
     // Typewriter: type → pause → delete → next role
     useEffect(() => {
@@ -104,7 +107,7 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
     if (prefersReducedMotion) {
         return (
             <span className={className}>
-                <span className="sr-only">{ROLES.join(", ")}</span>
+                <span className="sr-only">{allRoles}</span>
                 <span aria-hidden>{text}</span>
             </span>
         );
@@ -116,7 +119,7 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
             <button
                 type="button"
                 onClick={() => setPaused((current) => !current)}
-                aria-label={`${ROLES.join(", ")}. Pause animation`}
+                aria-label={`${allRoles}. ${t("Pause animation")}`}
                 aria-pressed={paused}
                 className="rounded-sm text-left"
             >

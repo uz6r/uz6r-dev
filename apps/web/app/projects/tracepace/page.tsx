@@ -23,7 +23,7 @@ const TracePacePage = () => {
     const { decision } = tracepace;
 
     return (
-        <main>
+        <main lang="en">
             <Section className="border-b">
                 <Container>
                     <Link

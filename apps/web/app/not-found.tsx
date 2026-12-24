@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/content/button-link";
 import { MessagePage } from "@/components/content/message-page";
@@ -10,9 +11,11 @@ const NotFoundPage = () => (
         title="Page not found"
         text="This page may have moved, or the link may be wrong. Here are two good places to start."
     >
-        <ButtonLink href="/">Go to the home page</ButtonLink>
+        <ButtonLink href="/">
+            <T>Go to the home page</T>
+        </ButtonLink>
         <ButtonLink href="/blog" variant="outline">
-            Read the blog
+            <T>Read the blog</T>
         </ButtonLink>
     </MessagePage>
 );

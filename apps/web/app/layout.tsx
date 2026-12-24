@@ -1,3 +1,4 @@
+import { LanguageLoader } from "@/components/language/language-loader";
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
@@ -59,6 +60,7 @@ const RootLayout = ({
                         </MenuShell>
                         <PageCommandPalette />
                         <A2HSBanner />
+                        <LanguageLoader />
                         <Analytics />
                     </ToastProvider>
                 </CommandPaletteProvider>

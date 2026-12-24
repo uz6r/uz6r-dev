@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import {
     createContext,
     useCallback,
@@ -34,6 +35,7 @@ export const useMenu = () => {
 
 /** Holds the page and the mobile menu behind it. Opening the menu slides the page aside. */
 export const MenuShell = ({ children }: { children: ReactNode }) => {
+    const { t } = useTranslate();
     const [state, setState] = useState<MenuState>("closed");
     const pageRef = useRef<HTMLDivElement>(null);
     const swipeStart = useRef<number | null>(null);
@@ -102,7 +104,7 @@ export const MenuShell = ({ children }: { children: ReactNode }) => {
     return (
         <MenuContext.Provider value={{ isOpen, openMenu }}>
             <a href="#content" className="skip-link" inert={isOpen}>
-                Skip to content
+                {t("Skip to content")}
             </a>
             <MobileMenu open={isOpen} onClose={closeMenu} closeDelay={SLIDE_MS} />
             <div
@@ -117,7 +119,7 @@ export const MenuShell = ({ children }: { children: ReactNode }) => {
                 <button
                     type="button"
                     className="menu-dismiss"
-                    aria-label="Close menu"
+                    aria-label={t("Close menu")}
                     onClick={closeMenu}
                     onPointerDown={(event) => {
                         event.currentTarget.setPointerCapture(event.pointerId);

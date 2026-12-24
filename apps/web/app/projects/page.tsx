@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { CaseStudyLink } from "@/components/sections/case-study-link";
@@ -17,9 +18,11 @@ const ProjectsPage = () => {
         <main>
             <Section className="border-b">
                 <Container>
-                    <h1 className="text-2xl font-semibold tracking-tight">Projects</h1>
+                    <h1 className="text-2xl font-semibold tracking-tight">
+                        <T>Projects</T>
+                    </h1>
                     <p className="text-muted-foreground mt-1 text-sm">
-                        Selected work and side projects.
+                        <T>Selected work and side projects.</T>
                     </p>
                 </Container>
             </Section>

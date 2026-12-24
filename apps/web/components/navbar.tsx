@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Container } from "@/components/layout/container";
@@ -14,6 +15,7 @@ import { useEffect, useState } from "react";
 const SCROLL_THRESHOLD = 8;
 
 export const Navbar = () => {
+    const { t } = useTranslate();
     const pathname = usePathname();
     const { isOpen, openMenu } = useMenu();
     const [scrolled, setScrolled] = useState(false);
@@ -38,7 +40,7 @@ export const Navbar = () => {
                     type="button"
                     onClick={openMenu}
                     className="menu-button -ml-2"
-                    aria-label="Open menu"
+                    aria-label={t("Open menu")}
                     aria-expanded={isOpen}
                     aria-controls="mobile-menu"
                 >
@@ -51,14 +53,14 @@ export const Navbar = () => {
                     href="/"
                     onClick={() => scrollToTopIfCurrent("/")}
                     className="text-foreground md:hidden shrink-0 text-lg font-semibold tracking-tight transition-colors hover:opacity-80"
-                    aria-label="Uzair Zahari, home"
+                    aria-label={t("Uzair Zahari, home")}
                 >
                     Uzair Zahari
                 </Link>
 
                 {/* Desktop: horizontal nav + command palette */}
                 <nav
-                    aria-label="Main"
+                    aria-label={t("Main")}
                     className="hidden min-w-0 flex-1 items-center gap-4 text-sm md:flex lg:gap-5"
                 >
                     {navLinks.map(({ href, label }) => (
@@ -67,9 +69,9 @@ export const Navbar = () => {
                             href={href}
                             onClick={() => scrollToTopIfCurrent(href)}
                             aria-current={isActiveLink(href, pathname) ? "page" : undefined}
-                            className="text-muted-foreground transition-colors duration-200 hover:text-foreground"
+                            className="text-muted-foreground whitespace-nowrap transition-colors duration-200 hover:text-foreground"
                         >
-                            {label}
+                            {t(label)}
                         </Link>
                     ))}
                     <div className="flex-1" />

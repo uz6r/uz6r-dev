@@ -1,7 +1,7 @@
 "use server";
 
 import { Resend } from "resend";
-import { contactFormSchema, SEND_FAILED } from "@/app/contact/schema";
+import { createContactFormSchema, SEND_FAILED } from "@/app/contact/schema";
 import { captureMessage } from "@/lib/sentry";
 
 // Contact form intentionally lightweight.
@@ -19,7 +19,7 @@ export const submitContactForm = async (
     _prevState: SubmitState | null,
     formData: FormData
 ): Promise<SubmitState> => {
-    const parsed = contactFormSchema.safeParse(Object.fromEntries(formData));
+    const parsed = createContactFormSchema().safeParse(Object.fromEntries(formData));
     if (!parsed.success) {
         return { ok: false, error: parsed.error.issues[0]?.message ?? "Please check the form." };
     }

@@ -1,10 +1,12 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import { Search } from "lucide-react";
 import { useCommandPalette } from "@/components/command-palette-context";
 
 export const CommandPaletteTrigger = () => {
     const ctx = useCommandPalette();
+    const { t } = useTranslate();
     if (!ctx) return null;
 
     return (
@@ -18,7 +20,7 @@ export const CommandPaletteTrigger = () => {
             <span className="shrink-0 opacity-60" aria-hidden>
                 <Search className="size-3.5" aria-hidden />
             </span>
-            <span className="truncate">Search</span>
+            <span className="truncate">{t("Search")}</span>
             <kbd
                 aria-hidden
                 className="text-muted-foreground ml-auto hidden shrink-0 text-[10px] sm:inline"

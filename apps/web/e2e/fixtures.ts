@@ -17,8 +17,9 @@ export const isDeployed = Boolean(process.env.E2E_BASE_URL);
 
 const PIXEL = Buffer.from("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", "base64");
 
-// Analytics only exist on Vercel, so their files are missing everywhere else.
-const isExpected = (text: string) => /_vercel\/|status of 404.*\/nope/.test(text);
+// Analytics are not part of the site: missing outside Vercel, and blocked in tests.
+const isExpected = (text: string) =>
+    /_vercel\/|cloudflareinsights|status of 404.*\/nope/.test(text);
 
 interface Fixtures {
     /** Errors the page reported. Every test fails if any are left at the end. */
@@ -39,6 +40,14 @@ export const test = base.extend<Fixtures>({
             await page.route(/\/_next\/image\?url=https/, (route) =>
                 route.fulfill({ contentType: "image/gif", body: PIXEL })
             );
+            // Cloudflare adds its own analytics to the deployed site.
+            await page.route("https://static.cloudflareinsights.com/**", (route) => route.abort());
+            // Second safety net: nothing may reach the form on the real site.
+            if (isDeployed) {
+                await page.route("**/contact", (route) =>
+                    route.request().method() === "POST" ? route.abort() : route.fallback()
+                );
+            }
             // The offline cache would answer requests before a test can fake them.
             await page.addInitScript(() => {
                 Reflect.deleteProperty(Navigator.prototype, "serviceWorker");

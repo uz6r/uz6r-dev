@@ -1,3 +1,5 @@
+import { LastUpdated } from "@/components/language/last-updated";
+import { T } from "@/components/language/translate";
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/card";
 import { TagList } from "@/components/content/tag-list";
@@ -28,16 +30,18 @@ const AboutPage = () => {
                         <Card>
                             <CardHeader>
                                 <CardTitle className="text-lg">
-                                    <h1>About</h1>
+                                    <h1>
+                                        <T>About</T>
+                                    </h1>
                                 </CardTitle>
                                 <CardDescription>{site.fullName}</CardDescription>
                             </CardHeader>
                             <CardContent className="space-y-4">
                                 <p className="text-muted-foreground text-sm leading-relaxed">
-                                    {aboutData.intro}
+                                    <T>{aboutData.intro}</T>
                                 </p>
                                 <p className="text-muted-foreground text-sm leading-relaxed">
-                                    {aboutData.role}
+                                    <T>{aboutData.role}</T>
                                 </p>
                                 <dl className="space-y-3">
                                     {aboutData.stack.map(({ group, items }) => (
@@ -46,7 +50,7 @@ const AboutPage = () => {
                                             className="space-y-1.5 sm:flex sm:items-baseline sm:gap-4 sm:space-y-0"
                                         >
                                             <dt className="text-muted-foreground shrink-0 text-xs sm:w-20">
-                                                {group}
+                                                <T>{group}</T>
                                             </dt>
                                             <dd>
                                                 <TagList tags={items} />
@@ -56,15 +60,15 @@ const AboutPage = () => {
                                 </dl>
                                 <div className="space-y-2 pt-2">
                                     <h2 className="inline text-muted-foreground text-xs font-medium uppercase tracking-wider">
-                                        Personal
+                                        <T>Personal</T>
                                     </h2>
                                     <p className="text-muted-foreground text-sm leading-relaxed">
-                                        {aboutData.personal.athletics}{" "}
-                                        {aboutData.personal.interests}
+                                        <T>{aboutData.personal.athletics}</T>{" "}
+                                        <T>{aboutData.personal.interests}</T>
                                     </p>
                                 </div>
                                 <p className="text-muted-foreground text-sm leading-relaxed">
-                                    {aboutData.philosophy}
+                                    <T>{aboutData.philosophy}</T>
                                 </p>
                                 {/* Internal link encourages conversation while keeping navigation within the portfolio. */}
                                 <p className="text-muted-foreground pt-2 text-sm leading-relaxed">
@@ -72,7 +76,7 @@ const AboutPage = () => {
                                         href="/contact"
                                         className="text-foreground underline decoration-muted-foreground/50 underline-offset-2 transition-colors hover:decoration-foreground"
                                     >
-                                        I&apos;m always happy to talk.
+                                        <T>{"I'm always happy to talk."}</T>
                                     </Link>
                                 </p>
                             </CardContent>
@@ -82,7 +86,9 @@ const AboutPage = () => {
                 <TitledSection title="Now">
                     <div className="space-y-6">
                         <RowList rows={aboutData.now.items} />
-                        <Body>Last updated {aboutData.now.updated}.</Body>
+                        <Body>
+                            <LastUpdated date={aboutData.now.updated} />
+                        </Body>
                     </div>
                 </TitledSection>
             </main>

@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -21,10 +22,14 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
         <article className="overflow-hidden rounded-2xl border bg-card text-card-foreground shadow-sm">
             <div className="flex flex-col items-center px-6 pt-12 text-center sm:px-12 sm:pt-16">
                 <h3 className="text-4xl font-semibold tracking-tight sm:text-6xl">{entry.title}</h3>
-                {tagline && <p className="mt-3 text-lg sm:text-xl">{tagline}</p>}
+                {tagline && (
+                    <p className="mt-3 text-lg sm:text-xl">
+                        <T>{tagline}</T>
+                    </p>
+                )}
                 {entry.description && (
                     <p className="mt-4 max-w-md text-sm leading-relaxed text-balance text-muted-foreground">
-                        {entry.description}
+                        <T>{entry.description}</T>
                     </p>
                 )}
                 <div className="mt-7 flex flex-wrap justify-center gap-3">
@@ -33,7 +38,7 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
                             href={`/projects/${entry.slug}`}
                             className="inline-flex items-center rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background transition-opacity hover:opacity-85"
                         >
-                            Read the case study
+                            <T>Read the case study</T>
                         </Link>
                     )}
                     {entry.url && (
@@ -43,7 +48,7 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1.5 rounded-md border px-4 py-2 text-sm font-medium transition-colors hover:bg-accent"
                         >
-                            Visit {new URL(entry.url).hostname}
+                            <T values={{ site: new URL(entry.url).hostname }}>{"Visit {{site}}"}</T>
                             <ArrowUpRight className="size-4" aria-hidden />
                             <NewTabHint />
                         </a>
@@ -78,7 +83,7 @@ export const Projects = ({ entries, title = "Projects" }: ProjectsProps) => {
                         className="animate-fade-in-up text-muted-foreground mb-8 text-sm font-medium uppercase tracking-wider opacity-0"
                         style={{ animationDelay: "100ms" }}
                     >
-                        {title}
+                        <T>{title}</T>
                     </h2>
                 )}
                 <div className="space-y-8">

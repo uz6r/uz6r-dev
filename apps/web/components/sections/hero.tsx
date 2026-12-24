@@ -1,5 +1,6 @@
 "use client";
 
+import { T } from "@/components/language/translate";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { RotatingRoles } from "@/components/rotating-roles";
@@ -19,19 +20,19 @@ export const Hero = ({ title, bio }: HeroProps) => {
                         style={{ animationDelay: "100ms" }}
                     >
                         <span aria-hidden>👋</span>
-                        {title}
+                        <T>{title}</T>
                     </h1>
                     <p
                         className="animate-fade-in-up text-muted-foreground text-lg opacity-0"
                         style={{ animationDelay: "200ms" }}
                     >
-                        I am a <RotatingRoles />
+                        <T>I am a</T> <RotatingRoles />
                     </p>
                     <p
                         className="animate-fade-in-up text-muted-foreground mt-2 max-w-xl text-sm leading-relaxed opacity-0"
                         style={{ animationDelay: "300ms" }}
                     >
-                        {bio}
+                        <T>{bio}</T>
                     </p>
                 </div>
             </Container>

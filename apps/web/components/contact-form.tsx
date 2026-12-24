@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import { useRef, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { useForm } from "react-hook-form";
@@ -9,19 +10,20 @@ import { Textarea } from "@repo/ui/textarea";
 import { Button } from "@repo/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@repo/ui/form";
 import { useToast } from "@repo/ui/toast";
-import { contactFormSchema, SEND_FAILED, type ContactFormValues } from "@/app/contact/schema";
+import { createContactFormSchema, SEND_FAILED, type ContactFormValues } from "@/app/contact/schema";
 import { cn } from "@repo/ui/utils";
 import { submitContactForm } from "@/app/contact/actions";
 import { captureError } from "@/lib/sentry";
 
 export const ContactForm = () => {
+    const { t } = useTranslate();
     const [loading, setLoading] = useState(false);
     // Changes at once, unlike state, so a quick double press cannot send twice.
     const sending = useRef(false);
     const { add } = useToast();
 
     const form = useForm<ContactFormValues>({
-        resolver: zodResolver(contactFormSchema),
+        resolver: zodResolver(createContactFormSchema(t)),
         defaultValues: { name: "", email: "", message: "" },
         // Errors appear once a field is left, not while it is still being typed.
         mode: "onTouched",
@@ -31,7 +33,7 @@ export const ContactForm = () => {
 
     // Stays until it is closed, so nobody misses that their message did not go out.
     const showError = (title: string) =>
-        add({ title, type: "error", priority: "high", timeout: 0 });
+        add({ title: t(title), type: "error", priority: "high", timeout: 0 });
 
     async function onSubmit(data: ContactFormValues) {
         if (sending.current) return;
@@ -51,7 +53,7 @@ export const ContactForm = () => {
                 return;
             }
 
-            add({ title: "Message sent successfully.", type: "primary" });
+            add({ title: t("Message sent successfully."), type: "primary" });
             form.reset();
         } catch (e) {
             captureError(e instanceof Error ? e : new Error(String(e)));
@@ -74,10 +76,10 @@ export const ContactForm = () => {
                     name="name"
                     render={({ field }) => (
                         <FormItem>
-                            <FormLabel>Name</FormLabel>
+                            <FormLabel>{t("Name")}</FormLabel>
                             <FormControl>
                                 <Input
-                                    placeholder="Your name"
+                                    placeholder={t("Your name")}
                                     autoComplete="name"
                                     aria-required
                                     {...field}
@@ -92,7 +94,7 @@ export const ContactForm = () => {
                     name="email"
                     render={({ field }) => (
                         <FormItem>
-                            <FormLabel>Email</FormLabel>
+                            <FormLabel>{t("Email")}</FormLabel>
                             <FormControl>
                                 <Input
                                     type="email"
@@ -111,10 +113,10 @@ export const ContactForm = () => {
                     name="message"
                     render={({ field }) => (
                         <FormItem>
-                            <FormLabel>Message</FormLabel>
+                            <FormLabel>{t("Message")}</FormLabel>
                             <FormControl>
                                 <Textarea
-                                    placeholder="Your message"
+                                    placeholder={t("Your message")}
                                     rows={4}
                                     aria-required
                                     {...field}
@@ -136,10 +138,10 @@ export const ContactForm = () => {
                         {loading ? (
                             <>
                                 <Loader2 className="size-4 animate-spin" aria-hidden />
-                                <span className="sr-only">Sending</span>
+                                <span className="sr-only">{t("Sending")}</span>
                             </>
                         ) : (
-                            "Send"
+                            t("Send")
                         )}
                     </Button>
                 </span>

@@ -1,3 +1,4 @@
+import { T } from "@/components/language/translate";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { pageMetadata } from "@/lib/seo";
@@ -23,10 +24,10 @@ const ContactPage = () => {
                 <Container className="space-y-6">
                     <div>
                         <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">
-                            Contact
+                            <T>Contact</T>
                         </h1>
                         <p className="text-muted-foreground mt-1 text-sm">
-                            Send a message and I&apos;ll get back to you.
+                            <T>{"Send a message and I'll get back to you."}</T>
                         </p>
                     </div>
                     <ContactForm />

@@ -27,7 +27,8 @@ const AthletePage = () => {
     return (
         <>
             <JsonLd data={profileJsonLd("/athlete")} />
-            <main>
+            {/* Written in English only. Translated headings carry their own mark. */}
+            <main lang="en">
                 <AthleteHero />
 
                 <TitledSection title="At a glance">

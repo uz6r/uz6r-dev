@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslate } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
 import { BookOpen, FileText, FolderOpen, Home, Mail, Medal, User } from "lucide-react";
 import {
@@ -28,6 +29,7 @@ interface CommandPaletteDialogProps {
 
 export const CommandPaletteDialog = ({ open, onOpenChange }: CommandPaletteDialogProps) => {
     const router = useRouter();
+    const { t } = useTranslate();
 
     const run = (href: string) => {
         router.push(href);
@@ -38,17 +40,23 @@ export const CommandPaletteDialog = ({ open, onOpenChange }: CommandPaletteDialo
         <CommandDialog
             open={open}
             onOpenChange={onOpenChange}
-            title="Go to page"
+            title={t("Go to page")}
             className="glass-card page-command-palette"
         >
-            <CommandInput placeholder="Search pages…" />
+            <CommandInput placeholder={t("Search pages…")} />
             <CommandList>
-                <CommandEmpty>No page found.</CommandEmpty>
-                <CommandGroup heading="Pages">
+                <CommandEmpty>{t("No page found.")}</CommandEmpty>
+                <CommandGroup heading={t("Pages")}>
                     {PAGE_LINKS.map(({ href, label, icon: Icon }) => (
-                        <CommandItem key={href} value={label} onSelect={() => run(href)}>
+                        <CommandItem
+                            key={href}
+                            value={t(label)}
+                            // English names keep working in Malay.
+                            keywords={[label]}
+                            onSelect={() => run(href)}
+                        >
                             <Icon className="size-4" aria-hidden />
-                            {label}
+                            {t(label)}
                         </CommandItem>
                     ))}
                 </CommandGroup>
