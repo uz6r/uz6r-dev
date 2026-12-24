@@ -53,7 +53,7 @@ export const resume = {
     },
 
     // Contracting employer, shown before the client it placed me with. PDFs only.
-    employers: { gxbank: "Myvaliant" } as Record<string, string>,
+    employers: { gxbank: "My Valiant" } as Record<string, string>,
 
     // Shown after the company name.
     locations: {

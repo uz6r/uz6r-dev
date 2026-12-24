@@ -36,8 +36,13 @@ const chrome = process.env.CHROME_PATH ?? "/usr/bin/google-chrome";
 
 const esc = (text) =>
     text.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const list = (items) => `<ul>${items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
-const section = (title, body) => `<section><h2>${title}</h2>${body}</section>`;
+// Stops short hyphenated words such as "e-invoicing" from splitting across lines.
+const keepHyphens = (html) => html.replace(/[\w.]+(?:-[\w.]+)+/g, '<span class="nb">$&</span>');
+const list = (items) =>
+    `<ul>${items.map((item) => `<li>${keepHyphens(esc(item))}</li>`).join("")}</ul>`;
+// Sections stay on one page, except experience, which breaks between jobs.
+const section = (title, body, flow = false) =>
+    `<section${flow ? ' class="flow"' : ""}><h2>${title}</h2>${body}</section>`;
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 // "Apr 2023 – May 2026" becomes "04/2023 - 05/2026".
@@ -50,7 +55,7 @@ const numericDate = (text) =>
         .replace("–", "-");
 
 const entry = ({ employer, name, place, date, role, body }) =>
-    `<div class="entry"><div class="row"><h3>${employer ? `<i>${esc(employer)}, contract for </i>` : ""}${esc(name)}${place ? ` - <span>${esc(place)}</span>` : ""}</h3><p>${numericDate(date)}</p></div><p class="role">${esc(role)}</p>${body}</div>`;
+    `<div class="entry"><div class="row"><h3>${employer ? `<i>${esc(employer)} - Client: </i>` : ""}${esc(name)}${place ? ` - <span>${esc(place)}</span>` : ""}</h3><p>${numericDate(date)}</p></div><p class="role">${esc(role)}</p>${body}</div>`;
 
 const { onePage, fullCv } = resume;
 
@@ -99,12 +104,15 @@ h3 i { font-weight: 400; font-style: normal; }
 h3 span { font-weight: 400; font-style: italic; }
 .role { font-weight: 700; font-style: italic; break-after: avoid; }
 ul { padding-left: 14pt; }
-li, .entry { break-inside: avoid; }
+p, li { text-wrap: pretty; }
+li, .entry, section { break-inside: avoid; }
+.flow { break-inside: auto; }
+.nb { white-space: nowrap; }
 li::marker { content: "▪  "; }
 </style></head><body>
 <header><h1>${site.name}</h1><p>${contacts.join(" | ")}</p></header>
 ${section("Professional Summary", `<p>${esc(isCv ? resume.summary : onePage.summary)}</p>`)}
-${section("Professional Experience", jobs(isCv))}
+${section("Professional Experience", jobs(isCv), true)}
 ${isCv ? section("Projects", `<div class="entry"><p><b>${project.name}</b> (<a href="${project.url}">${project.url.replace("https://", "")}</a>)</p><p>${esc(project.text)}</p>${list(fullCv.project)}</div>`) : ""}
 ${section(
     "Education",
