@@ -1,4 +1,5 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@repo/ui/accordion";
+import { Badge } from "@repo/ui/badge";
 import { Separator } from "@repo/ui/separator";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
@@ -50,6 +51,19 @@ export const Experience = ({ items, title = "Experience" }: ExperienceProps) => 
                                             ))}
                                         </ul>
                                     </>
+                                ) : null}
+                                {item.skills?.length ? (
+                                    <div className="mt-3 flex flex-wrap gap-1.5">
+                                        {item.skills.map((skill) => (
+                                            <Badge
+                                                key={skill}
+                                                variant="secondary"
+                                                className="text-xs font-normal"
+                                            >
+                                                {skill}
+                                            </Badge>
+                                        ))}
+                                    </div>
                                 ) : null}
                             </AccordionContent>
                         </AccordionItem>

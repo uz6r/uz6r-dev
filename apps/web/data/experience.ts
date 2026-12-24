@@ -5,19 +5,57 @@ export interface ExperienceItem {
     period: string;
     summary?: string;
     highlights?: string[];
+    skills?: string[];
 }
 
 export const experience: ExperienceItem[] = [
     {
         id: "gxbank",
-        company: "GXBank",
+        company: "GX Bank (via Myvaliant)",
         role: "Software Engineer, Fullstack",
         period: "Jun 2026 – Present",
         summary:
-            "Contracted via MyValiant. GXBank is Malaysia's first and leading digital bank, backed by Grab and Singtel.",
+            "GX Bank is Malaysia's first and leading digital bank, backed by Grab and Singtel.",
         highlights: [
-            "Contributing to the internal operations applications supporting regional banking workflows across ASEAN.",
-            "Delivering incremental improvements to operational tooling for the Operations team, supporting day-to-day banking processes.",
+            "Built and shipped full-stack features for the bank's internal operations platform, with Go and gRPC backend services and a web frontend that Operations and Treasury teams rely on to serve customers day to day",
+            "Led end-to-end delivery of a customer refund workflow, from design diagrams and role-based approvals through QA and UAT",
+            "Enhanced customer servicing tools with email verification, customer profile updates and improved account and deposit search",
+            "Delivered LHDN e-Invoice support, providing tax-compliant e-invoice details for customers in line with Malaysia's national e-invoicing rollout",
+            "Strengthened security across backend services and APIs by remediating vulnerabilities and CVEs, hardening endpoint authorization and improving how secrets are handled",
+            "Implemented data masking to protect customers' personal information across services and data pipelines",
+            "Drove Go version upgrades and dependency modernisation across multiple backend services, keeping the platform current and secure",
+            "Reinforced platform resilience through disaster recovery planning and testing, automated backups, certificate renewals and deployment automation",
+            "Built end-to-end and UI test coverage to raise release confidence on customer and payment features",
+            "Piloted LLM agent orchestration and AI-assisted developer tooling within the engineering team",
+            "Collaborated with engineers and business stakeholders through sprint planning, code reviews, clear specs and operational runbooks",
+        ],
+        skills: [
+            "Go",
+            "gRPC",
+            "TypeScript",
+            "React.js",
+            "Redis",
+            "Apache Kafka",
+            "Amazon S3",
+            "Amazon SES",
+            "Datadog",
+            "Git",
+            "Microservices",
+            "REST APIs",
+            "Full-Stack Development",
+            "Application Security",
+            "Vulnerability Management",
+            "Role-Based Access Control (RBAC)",
+            "Data Privacy",
+            "Disaster Recovery",
+            "CI/CD",
+            "End-to-End Testing",
+            "Test Automation",
+            "User Acceptance Testing (UAT)",
+            "Fintech",
+            "Agile Methodologies",
+            "Large Language Models (LLM)",
+            "Appian",
         ],
     },
     {
