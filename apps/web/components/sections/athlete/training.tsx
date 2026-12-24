@@ -14,13 +14,13 @@ export const Training = () => {
                 <TabsTrigger value="strength">Strength</TabsTrigger>
                 <TabsTrigger value="research">Research</TabsTrigger>
             </TabsList>
-            <TabsContent value="training" keepMounted className="space-y-6">
+            <TabsContent value="training" className="space-y-6">
                 <Body>{training.intro}</Body>
                 <RowList
                     rows={training.parts.map(({ title, text }) => ({ title, detail: text }))}
                 />
             </TabsContent>
-            <TabsContent value="strength" keepMounted className="space-y-6">
+            <TabsContent value="strength" className="space-y-6">
                 <Body>{strength.intro}</Body>
                 <div className="space-y-2">
                     <Label>Current block</Label>
@@ -40,7 +40,7 @@ export const Training = () => {
                     <Body>{strength.body}</Body>
                 </div>
             </TabsContent>
-            <TabsContent value="research" keepMounted>
+            <TabsContent value="research">
                 <Research />
             </TabsContent>
         </Tabs>

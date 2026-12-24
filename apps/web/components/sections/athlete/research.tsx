@@ -13,7 +13,7 @@ export const Research = () => {
                 {references.map(({ name, knownFor, took }) => (
                     <AccordionItem key={name} value={name}>
                         <AccordionTrigger>{name}</AccordionTrigger>
-                        <AccordionContent keepMounted className="space-y-4">
+                        <AccordionContent className="space-y-4">
                             <div className="space-y-1">
                                 <Label>Known for</Label>
                                 <Body>{knownFor}</Body>

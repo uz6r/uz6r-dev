@@ -120,7 +120,7 @@
         --popover: oklch(0.22 0.008 0);
         --popover-foreground: oklch(0.88 0.005 0);
         /* Primary: muted salmon — softer than before */
-        --primary: oklch(0.62 0.08 35);
+        --primary: oklch(0.56 0.08 35);
         --primary-foreground: oklch(0.98 0.005 0);
         /* Secondary: dark gray — #4F4F51 */
         --secondary: oklch(0.32 0.006 0);
@@ -129,10 +129,10 @@
         --tertiary: oklch(0.35 0.006 0);
         --tertiary-foreground: oklch(0.88 0.002 0);
         --muted: oklch(0.28 0.006 0);
-        --muted-foreground: oklch(0.6 0.005 0);
+        --muted-foreground: oklch(0.625 0.005 0);
         --accent: oklch(0.32 0.015 35);
         --accent-foreground: oklch(0.9 0.01 35);
-        --destructive: oklch(0.55 0.12 25);
+        --destructive: oklch(0.64 0.12 25);
         --destructive-foreground: oklch(0.98 0 0);
         --warning: oklch(0.68 0.08 85);
         --warning-foreground: oklch(0.15 0.03 85);
@@ -561,6 +561,89 @@ body:has(.page-shell[data-menu="open"]) .a2hs-card {
 
 .page-command-palette [data-slot="command-item"][data-selected="true"] {
     background: var(--glass-fill);
+}
+
+/* First stop for keyboard users. Hidden until it has focus. */
+.skip-link {
+    position: fixed;
+    top: calc(env(safe-area-inset-top, 0px) + 0.75rem);
+    left: 0.75rem;
+    z-index: 60;
+    border-radius: 9999px;
+    background: var(--foreground);
+    color: var(--background);
+    padding: 0.6rem 1.1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    translate: 0 -200%;
+}
+
+.skip-link:focus {
+    translate: 0 0;
+}
+
+/* Stronger text and lines for people whose device asks for more contrast. */
+@media (prefers-contrast: more) {
+    :root {
+        --muted-foreground: oklch(0.32 0.005 0);
+        --border: oklch(0.55 0.002 0);
+        --input: oklch(0.88 0.002 0);
+        --destructive: oklch(0.4 0.12 25);
+    }
+
+    .dark {
+        --foreground: oklch(0.97 0.005 0);
+        --card-foreground: oklch(0.97 0.005 0);
+        --popover-foreground: oklch(0.97 0.005 0);
+        --muted-foreground: oklch(0.84 0.005 0);
+        --border: oklch(0.6 0.006 0);
+        --primary: oklch(0.8 0.08 35);
+        --primary-foreground: oklch(0.15 0.005 0);
+        --ring: oklch(0.8 0.08 35);
+        --destructive: oklch(0.8 0.1 25);
+    }
+
+    .site-header,
+    .glass-card {
+        --glass-tint: var(--card) !important;
+        --glass-edge: var(--border) !important;
+    }
+}
+
+/* Windows high contrast replaces colors and drops shadows, so shapes need real borders. */
+@media (forced-colors: active) {
+    .glass-card,
+    .menu-fill,
+    .glass-fill,
+    .menu-link[aria-current="page"],
+    .site-header[data-scrolled="true"] .site-header-bar::before,
+    .skip-link {
+        border: 1px solid;
+    }
+
+    .page-shell[data-menu] {
+        outline: 1px solid;
+    }
+
+    .menu-button span {
+        background: ButtonText;
+    }
+}
+
+/* Paper has no use for navigation, and content must not wait for its fade. */
+@media print {
+    .site-header,
+    .skip-link,
+    .menu-panel,
+    .a2hs-card,
+    footer {
+        display: none !important;
+    }
+
+    .animate-fade-in-up {
+        animation: none;
+        opacity: 1;
+    }
 }
 
 /* Content starts at opacity 0 and fades in, so finish animations at once instead of removing them. */

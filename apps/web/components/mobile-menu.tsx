@@ -18,6 +18,7 @@ import {
 import { useCommandPalette } from "@/components/command-palette-context";
 import { useTheme } from "@/components/theme-toggle";
 import { isActiveLink, navLinks } from "@/data/navigation";
+import { scrollToTop } from "@/lib/scroll";
 
 const icons: Record<(typeof navLinks)[number]["href"], LucideIcon> = {
     "/": House,
@@ -45,7 +46,7 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
         onClose();
         // A link to the current page goes back to the top, once the page is back in place.
         if (href === pathname) {
-            setTimeout(() => window.scrollTo({ top: 0, behavior: "smooth" }), closeDelay);
+            setTimeout(scrollToTop, closeDelay);
         }
     };
 
@@ -67,7 +68,10 @@ export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
             <p className="border-border mx-2 border-b pt-2 pb-4 text-xl font-semibold tracking-tight">
                 Uzair Zahari
             </p>
-            <nav className="-mx-1 flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto overscroll-contain px-1 py-3">
+            <nav
+                aria-label="Main"
+                className="-mx-1 flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto overscroll-contain px-1 py-3"
+            >
                 {navLinks.map(({ href, label, hint }) => {
                     const Icon = icons[href];
                     const active = isActiveLink(href, pathname);

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import type { Entry } from "@/types/entry";
@@ -44,6 +45,7 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
                         >
                             Visit {new URL(entry.url).hostname}
                             <ArrowUpRight className="size-4" aria-hidden />
+                            <NewTabHint />
                         </a>
                     )}
                 </div>

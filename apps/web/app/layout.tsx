@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
 import { CommandPaletteProvider } from "@/components/command-palette-context";
@@ -21,6 +21,9 @@ export const metadata: Metadata = {
         icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
         apple: [{ url: "/icon.svg", type: "image/svg+xml" }],
     },
+};
+
+export const viewport: Viewport = {
     // themeColor keeps mobile browser chrome and status bar consistent with light/dark theme. avoids mismatched top bar.
     themeColor: [
         { media: "(prefers-color-scheme: light)", color: "oklch(0.98 0.002 0)" },
@@ -49,7 +52,9 @@ const RootLayout = ({
                         <MenuShell>
                             {/* Shared by every page, so it keeps its state between navigations. */}
                             <Navbar />
-                            <div className="min-h-0 flex-1">{children}</div>
+                            <div id="content" tabIndex={-1} className="min-h-0 flex-1 outline-none">
+                                {children}
+                            </div>
                             <Footer />
                         </MenuShell>
                         <PageCommandPalette />

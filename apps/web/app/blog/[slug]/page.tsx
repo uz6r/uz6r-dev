@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { PostBody } from "@/components/content/post-body";
 import { Body } from "@/components/content/typography";
 import { Container } from "@/components/layout/container";
@@ -68,6 +69,7 @@ const PostPage = async ({ params }: PostPageProps) => {
                                         className="hover:text-foreground underline underline-offset-2 transition-colors"
                                     >
                                         Also on Medium
+                                        <NewTabHint />
                                     </a>
                                 </Body>
                             </div>

@@ -1,44 +1,35 @@
 "use server";
 
 import { Resend } from "resend";
+import { contactFormSchema, SEND_FAILED } from "@/app/contact/schema";
+import { captureMessage } from "@/lib/sentry";
 
 // Contact form intentionally lightweight.
-// Resend errors are passed through with statusCode so the client can show real HTTP handling.
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+export type SubmitState = { ok: true } | { ok: false; error: string };
 
-export type SubmitState = { ok: true } | { ok: false; error: string; statusCode?: number | null };
-
-const err = (message: string, statusCode?: number | null): Extract<SubmitState, { ok: false }> => {
-    return { ok: false, error: message, statusCode: statusCode ?? null };
+// The reason goes to the logs. Visitors get a message they can act on.
+const failed = (reason: string): SubmitState => {
+    console.error(`Contact form: ${reason}`);
+    captureMessage(`Contact form: ${reason}`, "error");
+    return { ok: false, error: SEND_FAILED };
 };
 
 export const submitContactForm = async (
     _prevState: SubmitState | null,
     formData: FormData
 ): Promise<SubmitState> => {
-    const name = (formData.get("name") as string)?.trim();
-    const email = (formData.get("email") as string)?.trim();
-    const message = (formData.get("message") as string)?.trim();
-
-    if (!name || !email || !message) {
-        return err("Name, email, and message are required.", 400);
+    const parsed = contactFormSchema.safeParse(Object.fromEntries(formData));
+    if (!parsed.success) {
+        return { ok: false, error: parsed.error.issues[0]?.message ?? "Please check the form." };
     }
 
-    const from = process.env.RESEND_FROM;
-    const to = process.env.CONTACT_TO_EMAIL;
-
-    if (!to || !from) {
-        return err(
-            `Contact form is not configured. Missing ${!to ? "CONTACT_TO_EMAIL" : ""} ${!to && !from ? "and" : ""} ${!from ? "RESEND_FROM" : "."}`
-                .trim()
-                .replace(/\s+/g, " "),
-            503
-        );
-    }
+    const { name, email, message } = parsed.data;
+    const { RESEND_API_KEY: key, RESEND_FROM: from, CONTACT_TO_EMAIL: to } = process.env;
+    if (!key || !from || !to) return failed("email settings are missing");
 
     try {
-        const { data, error } = await resend.emails.send({
+        const { data, error } = await new Resend(key).emails.send({
             from,
             to,
             replyTo: email,
@@ -46,18 +37,10 @@ export const submitContactForm = async (
             text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
         });
 
-        if (error) {
-            const code =
-                "statusCode" in error && typeof error.statusCode === "number"
-                    ? error.statusCode
-                    : null;
-            return err(error.message ?? "Failed to send.", code);
-        }
-
-        if (!data?.id) return err("Failed to send.", 502);
+        if (error) return failed(error.message);
+        if (!data?.id) return failed("Resend returned no message id");
         return { ok: true };
     } catch (e) {
-        const message = e instanceof Error ? e.message : "Failed to send.";
-        return err(message, null);
+        return failed(e instanceof Error ? e.message : "unknown error");
     }
 };

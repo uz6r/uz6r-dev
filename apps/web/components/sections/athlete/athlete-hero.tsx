@@ -1,4 +1,5 @@
 import { Badge } from "@repo/ui/badge";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { athlete } from "@/data/athlete";
@@ -47,6 +48,7 @@ export const AthleteHero = () => {
                                 >
                                     {platform} {handle}
                                 </Badge>
+                                <NewTabHint />
                             </a>
                         ))}
                     </div>

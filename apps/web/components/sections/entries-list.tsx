@@ -1,5 +1,6 @@
 import { Badge } from "@repo/ui/badge";
 import { Separator } from "@repo/ui/separator";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import type { Entry } from "@/types/entry";
@@ -31,6 +32,7 @@ export const EntriesList = ({ entries, title = "Writing & talks" }: EntriesListP
                                                 target="_blank"
                                             >
                                                 {entry.title}
+                                                <NewTabHint />
                                             </a>
                                         ) : (
                                             <span className="font-medium">{entry.title}</span>

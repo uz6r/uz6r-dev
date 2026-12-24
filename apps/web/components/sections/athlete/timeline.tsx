@@ -11,12 +11,12 @@ export const Timeline = () => {
     return (
         <Collapsible>
             <RowList rows={rows.slice(0, LATEST)} />
-            <CollapsibleContent keepMounted>
+            <CollapsibleContent>
                 <div className="mt-4 border-t pt-4">
                     <RowList rows={rows.slice(LATEST)} />
                 </div>
             </CollapsibleContent>
-            <CollapsibleTrigger className="text-muted-foreground hover:text-foreground group mt-6 inline-flex items-center gap-1.5 text-sm font-medium transition-colors">
+            <CollapsibleTrigger className="-mb-1 mt-5 py-1 text-muted-foreground hover:text-foreground group inline-flex items-center gap-1.5 text-sm font-medium transition-colors">
                 Earlier races
                 <ChevronRightIcon
                     className="size-4 transition-transform group-data-[panel-open]:rotate-90"

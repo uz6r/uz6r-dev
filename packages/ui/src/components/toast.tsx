@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Toast } from "@base-ui/react/toast";
-import { CircleAlert, CircleCheck, Info, Loader, TriangleAlert } from "lucide-react";
+import { CircleAlert, CircleCheck, Info, Loader, TriangleAlert, X } from "lucide-react";
 
 import { buttonVariants } from "./button";
 import { cn } from "../lib/utils";
@@ -43,7 +43,7 @@ const ToastList = () => {
     return (
         <Toast.Portal data-slot="toast-portal">
             <Toast.Viewport
-                className="fixed top-auto right-4 bottom-4 mx-auto flex w-[calc(100%_-_2rem)] sm:right-8 sm:bottom-8 sm:w-[356px]"
+                className="fixed z-50 top-auto right-4 bottom-4 mx-auto flex w-[calc(100%_-_2rem)] sm:right-8 sm:bottom-8 sm:w-[356px]"
                 data-slot="toast-viewport"
             >
                 {toasts.map((toast) => (
@@ -56,7 +56,7 @@ const ToastList = () => {
                             // CSS variables for stacking calculations
                             "[--gap:0.8rem] [--height:var(--toast-frontmost-height,var(--toast-height))] [--offset-y:calc(var(--toast-offset-y)*-1+(var(--toast-index)*var(--gap)*-1)+var(--toast-swipe-movement-y))] [--peek:0.75rem] [--scale:calc(max(0,1-(var(--toast-index)*0.1)))] [--shrink:calc(1-var(--scale))]",
                             // Base styles
-                            "bg-popover absolute right-0 bottom-0 left-auto z-[calc(1000-var(--toast-index))] mr-0 flex w-full origin-bottom items-center justify-between gap-1.5 rounded-lg border border-border bg-clip-padding p-4 shadow-lg select-none opacity-100",
+                            "glass-card absolute right-0 bottom-0 left-auto z-[calc(1000-var(--toast-index))] mr-0 flex w-full origin-bottom items-center justify-between gap-1.5 rounded-3xl! p-4 pl-5 select-none opacity-100",
                             // Height based on frontmost toast
                             "h-[var(--height)]",
                             // Transitions
@@ -72,18 +72,7 @@ const ToastList = () => {
                             // Right swipe animation
                             "data-ending-style:data-[swipe-direction=right]:[transform:translateX(calc(var(--toast-swipe-movement-x)+150%))_translateY(var(--offset-y))] data-expanded:data-ending-style:data-[swipe-direction=right]:[transform:translateX(calc(var(--toast-swipe-movement-x)+150%))_translateY(var(--offset-y))]",
                             // Down swipe animation
-                            "data-ending-style:data-[swipe-direction=down]:[transform:translateY(calc(var(--toast-swipe-movement-y)+150%))] data-expanded:data-ending-style:data-[swipe-direction=down]:[transform:translateY(calc(var(--toast-swipe-movement-y)+150%))]",
-                            // Type-specific styles
-                            toast.type === "success" &&
-                                "!bg-success border-success-border text-success-foreground opacity-100",
-                            toast.type === "primary" &&
-                                "!bg-primary border-primary text-primary-foreground opacity-100",
-                            toast.type === "error" &&
-                                "!bg-danger border-danger-border text-danger-foreground opacity-100",
-                            toast.type === "info" &&
-                                "!bg-info border-info-border text-info-foreground opacity-100",
-                            toast.type === "warning" &&
-                                "!bg-warning border-warning-border text-warning-foreground opacity-100"
+                            "data-ending-style:data-[swipe-direction=down]:[transform:translateY(calc(var(--toast-swipe-movement-y)+150%))] data-expanded:data-ending-style:data-[swipe-direction=down]:[transform:translateY(calc(var(--toast-swipe-movement-y)+150%))]"
                         )}
                     >
                         <Toast.Content
@@ -93,7 +82,7 @@ const ToastList = () => {
                             <div className="flex items-center gap-2">
                                 {toast.type && TOAST_ICONS[toast.type] && (
                                     <div
-                                        className="shrink-0 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-3.5"
+                                        className="text-muted-foreground shrink-0 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4"
                                         data-slot="toast-icon"
                                     >
                                         {TOAST_ICONS[toast.type]}
@@ -122,6 +111,13 @@ const ToastList = () => {
                                     {toast.actionProps.children}
                                 </Toast.Action>
                             )}
+                            <Toast.Close
+                                aria-label="Close message"
+                                className="glass-fill focus-visible:ring-ring/50 grid size-8 shrink-0 place-items-center rounded-full outline-none focus-visible:ring-[3px]"
+                                data-slot="toast-close"
+                            >
+                                <X className="size-4" aria-hidden />
+                            </Toast.Close>
                         </Toast.Content>
                     </Toast.Root>
                 ))}

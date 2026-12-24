@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { Badge } from "@repo/ui/badge";
+import { NewTabHint } from "@/components/content/new-tab-hint";
+import { TagList } from "@/components/content/tag-list";
 import { RowList } from "@/components/content/row-list";
 import { StatGrid } from "@/components/content/stat-grid";
 import { TitledSection } from "@/components/content/titled-section";
@@ -40,12 +41,8 @@ const TracePacePage = () => {
                         <Body>{tracepace.intro}</Body>
                         <Body>{tracepace.meta}</Body>
                     </div>
-                    <div className="mt-4 flex flex-wrap gap-1.5">
-                        {tracepace.stack.map((tech) => (
-                            <Badge key={tech} variant="secondary" className="text-xs font-normal">
-                                {tech}
-                            </Badge>
-                        ))}
+                    <div className="mt-4">
+                        <TagList tags={tracepace.stack} label="Built with" />
                     </div>
                     <a
                         href={tracepace.url}
@@ -55,6 +52,7 @@ const TracePacePage = () => {
                     >
                         Visit {new URL(tracepace.url).hostname}
                         <ArrowUpRight className="size-4" aria-hidden />
+                        <NewTabHint />
                     </a>
                     <div className="mt-4 max-w-xl">
                         <Body>{tracepace.status}</Body>

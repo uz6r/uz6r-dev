@@ -101,6 +101,9 @@ export const MenuShell = ({ children }: { children: ReactNode }) => {
 
     return (
         <MenuContext.Provider value={{ isOpen, openMenu }}>
+            <a href="#content" className="skip-link" inert={isOpen}>
+                Skip to content
+            </a>
             <MobileMenu open={isOpen} onClose={closeMenu} closeDelay={SLIDE_MS} />
             <div
                 ref={pageRef}

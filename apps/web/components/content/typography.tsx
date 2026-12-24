@@ -14,8 +14,15 @@ export const ItemTitle = ({ children }: TextProps) => (
     <h3 className="text-sm leading-relaxed font-medium">{children}</h3>
 );
 
-export const Label = ({ children }: TextProps) => (
-    <p className="text-muted-foreground text-xs font-medium uppercase tracking-wider">{children}</p>
+interface LabelProps extends TextProps {
+    /** Use a heading level where the label starts its own part of the page. */
+    as?: "p" | "h3" | "h4";
+}
+
+export const Label = ({ children, as: Tag = "p" }: LabelProps) => (
+    <Tag className="text-muted-foreground text-xs font-medium uppercase tracking-wider">
+        {children}
+    </Tag>
 );
 
 export const Quote = ({ children }: TextProps) => (

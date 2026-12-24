@@ -34,7 +34,11 @@ export const useTheme = () => {
         const el = document.documentElement;
         if (dark) el.classList.add("dark");
         else el.classList.remove("dark");
-        localStorage.setItem("theme", dark ? "dark" : "light");
+        try {
+            localStorage.setItem("theme", dark ? "dark" : "light");
+        } catch {
+            // Storage can be blocked. The choice then lasts until the page is reloaded.
+        }
         window.dispatchEvent(new Event(THEME_CHANGE_EVENT));
         setIsDark(dark);
     }, []);
@@ -59,13 +63,13 @@ export const ThemeToggle = () => {
                 checked={isDark}
                 onCheckedChange={setTheme}
                 className="data-unchecked:bg-amber-400/90 data-unchecked:border-amber-500/60 data-unchecked:hover:bg-amber-400 data-checked:bg-secondary data-checked:border-secondary transition-colors duration-200"
-                aria-label="Toggle dark mode"
+                aria-label="Dark mode"
             />
             <span
                 className={`transition-all duration-200 ease-out ${isDark ? "scale-110 opacity-100" : "scale-95 opacity-40"}`}
                 aria-hidden
             >
-                <Moon className="size-3.5 text-primary" aria-hidden />
+                <Moon className="size-3.5 text-primary dark:text-ring" aria-hidden />
             </span>
         </div>
     );

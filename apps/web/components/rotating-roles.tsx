@@ -28,6 +28,8 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
     const [charIndex, setCharIndex] = useState(FIRST_ROLE.length);
     const [phase, setPhase] = useState<Phase>("pausing");
     const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+    const [paused, setPaused] = useState(false);
+    const still = prefersReducedMotion || paused;
 
     useEffect(() => {
         queueMicrotask(() => setMounted(true));
@@ -46,7 +48,7 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
 
     // Typewriter: type → pause → delete → next role
     useEffect(() => {
-        if (!mounted || prefersReducedMotion) return;
+        if (!mounted || still) return;
 
         if (phase === "typing") {
             if (charIndex < role.length) {
@@ -73,13 +75,13 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
             });
             return;
         }
-    }, [mounted, prefersReducedMotion, roleIndex, role.length, charIndex, phase]);
+    }, [mounted, still, roleIndex, role.length, charIndex, phase]);
 
     // Server and first client render: same static text so hydration matches.
-    const displayText = mounted && !prefersReducedMotion ? role.slice(0, charIndex) : FIRST_ROLE;
+    const displayText = !mounted ? FIRST_ROLE : still ? role : role.slice(0, charIndex);
     const showCursor =
         mounted &&
-        !prefersReducedMotion &&
+        !still &&
         (phase === "typing" || phase === "pausing" || (phase === "deleting" && charIndex > 0));
 
     // Cursor always in DOM with same structure to avoid hydration mismatch.
@@ -88,14 +90,38 @@ export const RotatingRoles = ({ className }: { className?: string }) => {
         ? "w-0.5 animate-cursor-blink opacity-100"
         : "w-0 overflow-hidden opacity-0";
 
-    return (
-        <span className={className ?? undefined} aria-live="polite">
+    const text = (
+        <>
             {displayText}
             <span
-                className={`inline-block h-[1em] shrink-0 align-middle bg-current ${cursorVisibleClass}`}
+                className={`inline-block h-[1em] shrink-0 bg-current align-middle ${cursorVisibleClass}`}
                 style={{ marginLeft: "2px" }}
-                aria-hidden
             />
+        </>
+    );
+
+    // Screen readers get the whole list at once, rather than hearing it typed letter by letter.
+    if (prefersReducedMotion) {
+        return (
+            <span className={className}>
+                <span className="sr-only">{ROLES.join(", ")}</span>
+                <span aria-hidden>{text}</span>
+            </span>
+        );
+    }
+
+    // Pressing the text pauses the animation.
+    return (
+        <span className={className}>
+            <button
+                type="button"
+                onClick={() => setPaused((current) => !current)}
+                aria-label={`${ROLES.join(", ")}. Pause animation`}
+                aria-pressed={paused}
+                className="rounded-sm text-left"
+            >
+                {text}
+            </button>
         </span>
     );
 };

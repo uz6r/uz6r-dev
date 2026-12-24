@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Separator } from "@repo/ui/separator";
 import { site } from "@/data/site";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import {
     GithubIcon,
@@ -37,9 +38,10 @@ export const Footer = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-muted-foreground transition-colors hover:text-foreground"
-                            aria-label={label}
                         >
                             <Icon className="size-[18px]" aria-hidden />
+                            <span className="sr-only">{label}</span>
+                            <NewTabHint />
                         </Link>
                     ))}
                     <Link
@@ -49,6 +51,7 @@ export const Footer = () => {
                         className="font-medium text-foreground underline-offset-2 hover:underline"
                     >
                         Buy Me A Coffee
+                        <NewTabHint />
                     </Link>
                 </div>
             </Container>

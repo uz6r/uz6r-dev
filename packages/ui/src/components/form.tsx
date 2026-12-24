@@ -96,19 +96,22 @@ export const FormLabel = ({ className, ...props }: React.ComponentProps<typeof L
     );
 };
 
-export const FormControl = ({ ...props }: React.ComponentProps<"div">) => {
-    const { error, formItemId, formDescriptionId, formMessageId } = useFormField();
+interface FormControlProps {
+    /** The input itself. It receives the id and ARIA state, so the label and error belong to it. */
+    children: React.ReactElement<React.AriaAttributes & { id?: string }>;
+}
+
+export const FormControl = ({ children }: FormControlProps) => {
+    const { error, formItemId, formMessageId } = useFormField();
 
     return (
-        <div
-            data-slot="form-control"
-            id={formItemId}
-            aria-describedby={
-                !error ? `${formDescriptionId}` : `${formDescriptionId} ${formMessageId}`
-            }
-            aria-invalid={!!error}
-            {...props}
-        />
+        <div data-slot="form-control">
+            {React.cloneElement(children, {
+                id: formItemId,
+                "aria-describedby": error ? formMessageId : undefined,
+                "aria-invalid": !!error,
+            })}
+        </div>
     );
 };
 
@@ -136,6 +139,7 @@ export const FormMessage = ({ className, ...props }: React.ComponentProps<"p">) 
     return (
         <p
             data-slot="form-message"
+            role="alert"
             id={formMessageId}
             className={cn("text-destructive text-sm", className)}
             {...props}

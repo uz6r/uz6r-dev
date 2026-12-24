@@ -6,7 +6,8 @@ import { Container } from "@/components/layout/container";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { CommandPaletteTrigger } from "@/components/command-palette-trigger";
 import { useMenu } from "@/components/menu-shell";
-import { navLinks } from "@/data/navigation";
+import { isActiveLink, navLinks } from "@/data/navigation";
+import { scrollToTop } from "@/lib/scroll";
 import { useEffect, useState } from "react";
 
 // Far enough that a small bounce at the top does not flip the header.
@@ -26,7 +27,7 @@ export const Navbar = () => {
 
     // A link to the page you are already on goes back to the top.
     const scrollToTopIfCurrent = (href: string) => {
-        if (href === pathname) window.scrollTo({ top: 0, behavior: "smooth" });
+        if (href === pathname) scrollToTop();
     };
 
     return (
@@ -50,18 +51,22 @@ export const Navbar = () => {
                     href="/"
                     onClick={() => scrollToTopIfCurrent("/")}
                     className="text-foreground md:hidden shrink-0 text-lg font-semibold tracking-tight transition-colors hover:opacity-80"
-                    aria-label="Home"
+                    aria-label="Uzair Zahari, home"
                 >
                     Uzair Zahari
                 </Link>
 
                 {/* Desktop: horizontal nav + command palette */}
-                <nav className="hidden min-w-0 flex-1 items-center gap-4 text-sm md:flex lg:gap-5">
+                <nav
+                    aria-label="Main"
+                    className="hidden min-w-0 flex-1 items-center gap-4 text-sm md:flex lg:gap-5"
+                >
                     {navLinks.map(({ href, label }) => (
                         <Link
                             key={href}
                             href={href}
                             onClick={() => scrollToTopIfCurrent(href)}
+                            aria-current={isActiveLink(href, pathname) ? "page" : undefined}
                             className="text-muted-foreground transition-colors duration-200 hover:text-foreground"
                         >
                             {label}

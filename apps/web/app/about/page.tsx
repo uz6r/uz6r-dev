@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/card";
-import { Badge } from "@repo/ui/badge";
+import { TagList } from "@/components/content/tag-list";
 import { RowList } from "@/components/content/row-list";
 import { TitledSection } from "@/components/content/titled-section";
 import { Body } from "@/components/content/typography";
@@ -48,24 +48,16 @@ const AboutPage = () => {
                                             <dt className="text-muted-foreground shrink-0 text-xs sm:w-20">
                                                 {group}
                                             </dt>
-                                            <dd className="flex flex-wrap gap-1.5">
-                                                {items.map((tech) => (
-                                                    <Badge
-                                                        key={tech}
-                                                        variant="secondary"
-                                                        className="text-xs font-normal"
-                                                    >
-                                                        {tech}
-                                                    </Badge>
-                                                ))}
+                                            <dd>
+                                                <TagList tags={items} />
                                             </dd>
                                         </div>
                                     ))}
                                 </dl>
                                 <div className="space-y-2 pt-2">
-                                    <span className="text-muted-foreground text-xs font-medium uppercase tracking-wider">
+                                    <h2 className="inline text-muted-foreground text-xs font-medium uppercase tracking-wider">
                                         Personal
-                                    </span>
+                                    </h2>
                                     <p className="text-muted-foreground text-sm leading-relaxed">
                                         {aboutData.personal.athletics}{" "}
                                         {aboutData.personal.interests}

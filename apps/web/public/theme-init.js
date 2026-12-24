@@ -17,7 +17,12 @@
     }
 })();
 (function () {
-    var v = localStorage.getItem("theme");
+    var v = null;
+    try {
+        v = localStorage.getItem("theme");
+    } catch {
+        // Storage can be blocked. The device setting still applies.
+    }
     var m = window.matchMedia("(prefers-color-scheme: dark)").matches;
     var dark = v === "dark" || (!v && m);
     if (dark) document.documentElement.classList.add("dark");

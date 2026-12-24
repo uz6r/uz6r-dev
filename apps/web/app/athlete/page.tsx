@@ -73,7 +73,7 @@ const AthletePage = () => {
                         {philosophy.values.map(({ title, text }) => (
                             <AccordionItem key={title} value={title}>
                                 <AccordionTrigger>{title}</AccordionTrigger>
-                                <AccordionContent keepMounted>
+                                <AccordionContent>
                                     <Body>{text}</Body>
                                 </AccordionContent>
                             </AccordionItem>

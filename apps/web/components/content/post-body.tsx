@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import type { Post, PostBlock, TextSpan } from "@/types/post";
 
 const Spans = ({ spans }: { spans: TextSpan[] }) =>
@@ -15,6 +16,7 @@ const Spans = ({ spans }: { spans: TextSpan[] }) =>
                     className="hover:text-foreground underline underline-offset-2 transition-colors"
                 >
                     {node}
+                    <NewTabHint />
                 </a>
             );
         }

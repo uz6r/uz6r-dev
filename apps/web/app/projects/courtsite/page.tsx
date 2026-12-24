@@ -48,7 +48,7 @@ const CourtsitePage = () => {
                             ["How I thought about it", thinking],
                         ].map(([label, text]) => (
                             <div key={label} className="space-y-1">
-                                <Label>{label}</Label>
+                                <Label as="h3">{label}</Label>
                                 <Body>{text}</Body>
                             </div>
                         ))}

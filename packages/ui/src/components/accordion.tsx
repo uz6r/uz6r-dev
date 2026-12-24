@@ -4,8 +4,9 @@ import { ChevronRightIcon } from "lucide-react";
 
 import { cn } from "../lib/utils";
 
+// Closed panels stay in the page, so "find in page" and search engines can reach their text.
 export const Accordion = ({ ...props }: React.ComponentProps<typeof BaseAccordion.Root>) => {
-    return <BaseAccordion.Root data-slot="accordion" {...props} />;
+    return <BaseAccordion.Root data-slot="accordion" hiddenUntilFound {...props} />;
 };
 
 export const AccordionItem = ({
@@ -39,6 +40,7 @@ export const AccordionTrigger = ({
                 {children}
                 <ChevronRightIcon
                     data-slot="accordion-icon"
+                    aria-hidden
                     className={cn(
                         "text-muted-foreground size-4 shrink-0 transition-transform duration-200",
                         "rotate-0 group-data-[panel-open]:rotate-90"

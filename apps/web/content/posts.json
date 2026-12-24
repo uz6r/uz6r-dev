@@ -10,6 +10,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*hDploog9xqGT0XNc",
+                "alt": "A man standing in a foggy green field, bent over with his hands on his knees",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -25,8 +26,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -87,6 +87,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*ZnR0-BcOr6kN2v-2",
+                "alt": "A video editing timeline on a screen, packed with coloured clips",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -102,8 +103,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -172,6 +172,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*_ZaUszY2iwI_Ds9T",
+                "alt": "A blood glucose meter with a reading on its display",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -187,8 +188,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -265,6 +265,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*L9v3qGnnY694MUoc",
+                "alt": "A handwritten goal review sheet on a wooden table, with pens beside it",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -280,8 +281,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -350,6 +350,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*ggx9QpohQlzF1D44",
+                "alt": "The legs of two runners mid-stride in a race, in black and white",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -365,8 +366,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -411,6 +411,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*JvIdv0LC3tWp_mJV",
+                "alt": "Glowing blue strands branching out like nerve cells",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -426,8 +427,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -532,6 +532,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*007tKRPu9y9xMAh3",
+                "alt": "A long straight road running through the desert towards the mountains",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -547,8 +548,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -636,6 +636,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*wunkF388pd0i-gCOvVNbyw@2x.jpeg",
+                "alt": "A man lifting a loaded barbell outdoors in the sun",
                 "caption": [
                     {
                         "text": "Photo by joe mcferrin on "
@@ -644,8 +645,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -722,6 +722,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*XYtgRVAG9cyJBGi0T0jvdw@2x.jpeg",
+                "alt": "An open journal, a pen and a postcard on an unmade bed",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -737,8 +738,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -855,6 +855,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*FTLalY4M6KnnGFk1G0XRSQ@2x.jpeg",
+                "alt": "The silhouette of a person walking by the sea as the sun sits low",
                 "caption": [
                     {
                         "text": "Photo by Ilker Ozmen on "
@@ -863,8 +864,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -917,6 +917,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*W-4mPAWmJ4w48QMeASbr5A@2x.jpeg",
+                "alt": "A dark, empty gym with dumbbells, a bench and treadmills lit by white strips",
                 "caption": [
                     {
                         "text": "Photo by sati on "
@@ -925,8 +926,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -1173,6 +1173,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*rPb6gjKxW0cldcEl",
+                "alt": "A lone figure walking across wet sand under a grey sky",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -1188,8 +1189,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -1275,6 +1275,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*VWKTXSwdxmNFt5vk",
+                "alt": "A hand reaching for a laptop keyboard in the dark",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -1290,8 +1291,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -1368,6 +1368,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*PVzv0v0F-zdQz8vJ",
+                "alt": "A laptop and a mug on a table by a window lined with potted plants",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -1383,8 +1384,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -1648,6 +1648,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*DxsrzGohD6IO2lis",
+                "alt": "Two trail runners climbing a rocky forest path",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -1663,8 +1664,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -1735,6 +1735,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*lx_r88SfIKRNPRH3EBB4-g@2x.jpeg",
+                "alt": "A wrecked white car wedged between two concrete walls",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -1750,8 +1751,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2030,6 +2030,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*CtRZ18sf3eH3Eq4D",
+                "alt": "A person balancing on one leg on a railing above a beach",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2045,8 +2046,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2075,6 +2075,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*VMxIdRVOYiekT5rN",
+                "alt": "A man with headphones and a backpack juggling in a city street",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2090,8 +2091,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2136,6 +2136,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*VvoP25fiieloragI",
+                "alt": "A man working on a laptop on his sofa, with a cluttered coffee table in front of him",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2151,8 +2152,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2197,6 +2197,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*mktYBFg99Me5IXjF",
+                "alt": "A candle that has just gone out, with smoke drifting away",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2212,8 +2213,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2250,6 +2250,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*oL83mCu4Ah4AVrGa",
+                "alt": "Sunlight and leaves reflected in rippling water",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2265,8 +2266,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -2353,6 +2353,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*TcN6phHkfeMoosqJc92dyw@2x.jpeg",
+                "alt": "A dim bedroom lit by one small lamp on the bedside table",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2368,8 +2369,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com/"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2568,6 +2568,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*YBrBOlYnvfEuGTJx",
+                "alt": "A shirtless man straining on a cable machine in a busy gym",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2583,8 +2584,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2605,6 +2605,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*UnGRPHmCyy9yXJeB",
+                "alt": "A row of empty treadmills in a dark gym",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2620,8 +2621,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2642,6 +2642,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*32qPoElq5b_TFdt6",
+                "alt": "Red running track lanes numbered one to six",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2657,8 +2658,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2679,6 +2679,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*pnIkjP1yxglR2e7Z",
+                "alt": "A laptop, a mug of black coffee and a closed notebook on a wooden desk",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2694,8 +2695,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2807,6 +2807,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*l-ysTXk_7S4qH3W3",
+                "alt": "The silhouette of a mosque and a bird in flight against an orange sunset",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2822,8 +2823,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2852,6 +2852,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*xGNYMwa8olRUhA6p",
+                "alt": "A city of skyscrapers and lit-up highways seen from above at dusk",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2867,8 +2868,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -2976,6 +2976,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*Inzrk8K_k50Y22Zp",
+                "alt": "A person walking through a dark brick tunnel towards the light",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -2991,8 +2992,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "heading",
@@ -3047,12 +3047,12 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/1*XqeB6lc0zT0CCBXx_YShtw@2x.jpeg",
+                "alt": "A laptop screen showing lines of PHP code",
                 "caption": [
                     {
                         "text": "Photo by Luca Bravo on Unsplash"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3130,6 +3130,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*pOTe4fPjmz5rBD0A",
+                "alt": "The YouTube home page open in a web browser",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3145,8 +3146,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3208,6 +3208,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*3J8DCXKqGv6S33O-",
+                "alt": "Graphics programming code on a dark screen",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3223,8 +3224,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3335,6 +3335,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*JLvX8kYgPHgEkMYd",
+                "alt": "A woman at a laptop with her head in her hands",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3350,8 +3351,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3413,6 +3413,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*nvAiYujPbwU5Db7t",
+                "alt": "A code editor with errors listed at the bottom of the screen",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3428,8 +3429,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3491,6 +3491,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*2KrTS2UHkb8vV0Xe",
+                "alt": "A small figure of the GitHub mascot, half cat and half octopus",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3506,8 +3507,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3578,6 +3578,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*uFdN-PYQ4k_QfqOY",
+                "alt": "A web page template open in a code editor",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3593,8 +3594,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3656,6 +3656,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*cbTaTWuI7lnSMSEr",
+                "alt": "A man drawing a database diagram on a glass wall",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3671,8 +3672,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",
@@ -3725,6 +3725,7 @@
             {
                 "type": "image",
                 "src": "https://cdn-images-1.medium.com/max/1024/0*XEfLk04hxCfDRS-1",
+                "alt": "Four birds flying across a pink and purple sky",
                 "caption": [
                     {
                         "text": "Photo by "
@@ -3740,8 +3741,7 @@
                         "text": "Unsplash",
                         "href": "https://unsplash.com"
                     }
-                ],
-                "alt": ""
+                ]
             },
             {
                 "type": "paragraph",

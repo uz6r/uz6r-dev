@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@repo/ui/card";
+import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import type { PostPreview } from "@/lib/posts";
@@ -55,7 +56,7 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                                 )}
                                 <CardHeader className="pb-1 pr-10">
                                     <CardTitle className="text-base leading-snug">
-                                        {post.title}
+                                        <h3>{post.title}</h3>
                                     </CardTitle>
                                     {post.pubDate && (
                                         <span className="text-muted-foreground mt-1 block text-xs">
@@ -70,7 +71,9 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                                         </p>
                                     ) : null}
                                     <span className="text-muted-foreground mt-2 inline-block text-xs">
-                                        {post.external ? "Read on Medium →" : "Read →"}
+                                        {post.external ? "Read on Medium" : "Read"}{" "}
+                                        <span aria-hidden>→</span>
+                                        {post.external && <NewTabHint />}
                                     </span>
                                 </CardContent>
                             </Card>
