@@ -16,6 +16,7 @@ const nextConfig: NextConfig = {
     transpilePackages: ["@repo/ui"],
     outputFileTracingRoot: path.join(process.cwd(), "../.."),
     devIndicators: false,
+    redirects: async () => [{ source: "/running", destination: "/athlete", permanent: true }],
     images: {
         remotePatterns: [
             { protocol: "https", hostname: "cdn-images-1.medium.com" },

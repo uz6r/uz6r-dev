@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { BookOpen, FolderOpen, Home, Mail, User } from "lucide-react";
+import { BookOpen, FolderOpen, Home, Mail, Medal, User } from "lucide-react";
 import {
     CommandDialog,
     CommandInput,
@@ -16,6 +16,7 @@ import { useCommandPalette } from "@/components/command-palette-context";
 const PAGE_LINKS = [
     { href: "/", label: "Home", icon: Home },
     { href: "/projects", label: "Projects", icon: FolderOpen },
+    { href: "/athlete", label: "Athlete", icon: Medal },
     { href: "/blog", label: "Blog", icon: BookOpen },
     { href: "/about", label: "About", icon: User },
     { href: "/contact", label: "Contact", icon: Mail },

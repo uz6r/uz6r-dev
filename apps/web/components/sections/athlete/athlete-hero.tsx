@@ -1,0 +1,51 @@
+import { Badge } from "@repo/ui/badge";
+import { Container } from "@/components/layout/container";
+import { Section } from "@/components/layout/section";
+import { athlete } from "@/data/athlete";
+
+export const AthleteHero = () => {
+    return (
+        <Section className="border-b">
+            <Container>
+                <div className="flex flex-col gap-2">
+                    <p className="animate-fade-in-up text-muted-foreground text-sm opacity-0">
+                        {athlete.kicker}
+                    </p>
+                    <h1
+                        className="animate-fade-in-up text-2xl font-semibold tracking-tight opacity-0 md:text-3xl"
+                        style={{ animationDelay: "100ms" }}
+                    >
+                        {athlete.name}
+                    </h1>
+                    <p
+                        className="animate-fade-in-up text-muted-foreground text-lg opacity-0"
+                        style={{ animationDelay: "200ms" }}
+                    >
+                        {athlete.tagline}
+                    </p>
+                    <div
+                        className="animate-fade-in-up mt-2 flex flex-wrap gap-1.5 opacity-0"
+                        style={{ animationDelay: "300ms" }}
+                    >
+                        <Badge variant="secondary" className="font-normal">
+                            {athlete.location}
+                        </Badge>
+                        <Badge variant="secondary" className="font-normal">
+                            {athlete.clubs}
+                        </Badge>
+                        {athlete.socials.map(({ platform, handle, href }) => (
+                            <a key={platform} href={href} target="_blank" rel="noopener noreferrer">
+                                <Badge
+                                    variant="outline"
+                                    className="font-normal transition-colors hover:bg-accent"
+                                >
+                                    {platform} {handle}
+                                </Badge>
+                            </a>
+                        ))}
+                    </div>
+                </div>
+            </Container>
+        </Section>
+    );
+};

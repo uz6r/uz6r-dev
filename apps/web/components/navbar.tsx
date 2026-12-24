@@ -11,6 +11,7 @@ import { useState } from "react";
 const links = [
     { href: "/", label: "Home" },
     { href: "/projects", label: "Projects" },
+    { href: "/athlete", label: "Athlete" },
     { href: "/blog", label: "Blog" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -32,7 +33,7 @@ export const Navbar = () => {
                 </Link>
 
                 {/* Desktop: horizontal nav + command palette */}
-                <nav className="hidden flex-1 items-center gap-6 text-sm md:flex">
+                <nav className="hidden flex-1 items-center gap-4 text-sm md:flex lg:gap-6">
                     {links.map(({ href, label }) => (
                         <Link
                             key={href}

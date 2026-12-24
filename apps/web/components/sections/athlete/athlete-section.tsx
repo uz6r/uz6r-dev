@@ -1,0 +1,27 @@
+import type { ReactNode } from "react";
+import { Container } from "@/components/layout/container";
+import { Section } from "@/components/layout/section";
+
+interface AthleteSectionProps {
+    title: string;
+    children: ReactNode;
+}
+
+// Same heading treatment as the home page sections.
+export const AthleteSection = ({ title, children }: AthleteSectionProps) => {
+    return (
+        <Section className="py-8 md:py-10">
+            <Container>
+                <h2
+                    className="animate-fade-in-up text-muted-foreground mb-8 text-sm font-medium uppercase tracking-wider opacity-0"
+                    style={{ animationDelay: "100ms" }}
+                >
+                    {title}
+                </h2>
+                <div className="animate-fade-in-up opacity-0" style={{ animationDelay: "180ms" }}>
+                    {children}
+                </div>
+            </Container>
+        </Section>
+    );
+};
