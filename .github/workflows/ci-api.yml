@@ -29,8 +29,8 @@ jobs:
             run:
                 working-directory: apps/api
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-go@v6
+            - uses: actions/checkout@v7
+            - uses: actions/setup-go@v7
               with:
                   go-version-file: apps/api/go.mod
                   cache-dependency-path: apps/api/go.sum
@@ -42,3 +42,8 @@ jobs:
               run: make build
             - name: Test
               run: make test
+
+            # Reported, not blocking: a new advisory should not stop an unrelated fix going out.
+            - name: security check
+              continue-on-error: true
+              run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...

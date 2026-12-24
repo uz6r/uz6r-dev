@@ -5,7 +5,7 @@
 [![deploy-development](https://github.com/uz6r/uz6r-dev/actions/workflows/deploy-development.yml/badge.svg)](https://github.com/uz6r/uz6r-dev/actions/workflows/deploy-development.yml)
 [![deploy-production](https://github.com/uz6r/uz6r-dev/actions/workflows/deploy-production.yml/badge.svg)](https://github.com/uz6r/uz6r-dev/actions/workflows/deploy-production.yml)
 [![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js)](https://nodejs.org/)
-[![pnpm](https://img.shields.io/badge/pnpm-10.29.3-F69220?logo=pnpm)](https://pnpm.io/)
+[![pnpm](https://img.shields.io/badge/pnpm-10.34.10-F69220?logo=pnpm)](https://pnpm.io/)
 
 Portfolio repo. Feel free to dive in to see how it operates.
 
@@ -65,6 +65,7 @@ pnpm lint          # Turbo lint
 pnpm fmt           # Format all (markdown, JS/TS, Go)
 pnpm fmt:check     # Check formatting
 pnpm lint:md       # Markdown lint
+pnpm --filter web test:e2e  # Browser and accessibility tests (build first)
 ```
 
 ## Environment

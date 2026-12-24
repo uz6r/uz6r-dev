@@ -46,11 +46,11 @@ jobs:
             run:
                 working-directory: .
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
-            - uses: pnpm/action-setup@v4
+            - uses: pnpm/action-setup@v6
 
-            - uses: actions/setup-node@v4
+            - uses: actions/setup-node@v7
               with:
                   node-version: "22"
                   cache: "pnpm"
@@ -59,7 +59,7 @@ jobs:
             - name: install
               run: pnpm install --frozen-lockfile
 
-            - uses: actions/setup-go@v5
+            - uses: actions/setup-go@v7
               with:
                   go-version-file: apps/api/go.mod
                   cache-dependency-path: apps/api/go.sum
@@ -78,3 +78,23 @@ jobs:
 
             - name: build
               run: pnpm build
+
+            # Reported, not blocking: a new advisory should not stop an unrelated fix going out.
+            - name: security check
+              continue-on-error: true
+              run: pnpm audit --audit-level=moderate
+
+            # Uses the build from the step above. Deploys only start when this whole job passes.
+            - name: install test browser
+              run: pnpm --filter web exec playwright install --with-deps chromium
+
+            - name: end-to-end and accessibility tests
+              run: pnpm --filter web test:e2e
+
+            - name: keep test report
+              if: failure()
+              uses: actions/upload-artifact@v7
+              with:
+                  name: test-results
+                  path: apps/web/test-results
+                  retention-days: 7
