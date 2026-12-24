@@ -6,7 +6,6 @@ import { TitledSection } from "@/components/content/titled-section";
 import { Body } from "@/components/content/typography";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
-import { Navbar } from "@/components/navbar";
 import { pageMetadata, profileJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { site } from "@/data/site";
@@ -23,7 +22,6 @@ const AboutPage = () => {
     return (
         <>
             <JsonLd data={profileJsonLd("/about")} />
-            <Navbar />
             <main>
                 <Section>
                     <Container>

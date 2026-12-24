@@ -1,6 +1,6 @@
 export const aboutData = {
     intro: "Full stack engineer with 5 years of production experience building systems that scale and survive real-world load. My stack is Next.js, TypeScript, Python, Go, GraphQL, PostgreSQL, and Temporal.",
-    role: "I've built and scaled high-traffic web platforms across frontend architecture, backend services, distributed workflows, and infrastructure — now doing it at GX Bank, Malaysia's first and leading digital bank.",
+    role: "I've built and scaled high-traffic web platforms across frontend architecture, backend services, distributed workflows, and infrastructure — now doing it at GXBank, Malaysia's first and leading digital bank.",
     stack: [
         { group: "Languages", items: ["TypeScript", "Python", "Go"] },
         { group: "Frontend", items: ["Next.js", "React.js"] },
@@ -17,7 +17,7 @@ export const aboutData = {
         items: [
             {
                 title: "Building",
-                detail: "Full-stack features for the internal operations platform at GX Bank.",
+                detail: "Full-stack features for the internal operations platform at GXBank.",
             },
             {
                 title: "Going all in on AI",

@@ -7,7 +7,6 @@ import { PostBody } from "@/components/content/post-body";
 import { Body } from "@/components/content/typography";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
-import { Navbar } from "@/components/navbar";
 import { fmtLocalDt } from "@/lib/date";
 import { getPost, posts, postSummary } from "@/lib/posts";
 import { pageMetadata, postJsonLd } from "@/lib/seo";
@@ -37,7 +36,6 @@ const PostPage = async ({ params }: PostPageProps) => {
     return (
         <>
             <JsonLd data={postJsonLd(post, postSummary(post))} />
-            <Navbar />
             <main>
                 <Section>
                     <Container>

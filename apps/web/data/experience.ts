@@ -11,11 +11,10 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
     {
         id: "gxbank",
-        company: "GX Bank",
+        company: "GXBank",
         role: "Software Engineer, Fullstack",
         period: "Jun 2026 – Present",
-        summary:
-            "GX Bank is Malaysia's first and leading digital bank, backed by Grab and Singtel.",
+        summary: "GXBank is Malaysia's first and leading digital bank, backed by Grab and Singtel.",
         highlights: [
             "Built and shipped full-stack features for the bank's internal operations platform, with Go and gRPC backend services and a web frontend that Operations and Treasury teams rely on to serve customers day to day",
             "Led end-to-end delivery of a customer refund workflow, from design diagrams and role-based approvals through QA and UAT",

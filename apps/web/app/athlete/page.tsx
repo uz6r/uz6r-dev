@@ -1,7 +1,6 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@repo/ui/accordion";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
-import { Navbar } from "@/components/navbar";
 import { AthleteHero } from "@/components/sections/athlete/athlete-hero";
 import { TitledSection } from "@/components/content/titled-section";
 import { RowList } from "@/components/content/row-list";
@@ -28,7 +27,6 @@ const AthletePage = () => {
     return (
         <>
             <JsonLd data={profileJsonLd("/athlete")} />
-            <Navbar />
             <main>
                 <AthleteHero />
 

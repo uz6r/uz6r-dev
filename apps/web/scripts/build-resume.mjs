@@ -49,8 +49,8 @@ const numericDate = (text) =>
         )
         .replace("–", "-");
 
-const entry = ({ name, place, date, role, body }) =>
-    `<div class="entry"><div class="row"><h3>${esc(name)}${place ? ` - <span>${esc(place)}</span>` : ""}</h3><p>${numericDate(date)}</p></div><p class="role">${esc(role)}</p>${body}</div>`;
+const entry = ({ employer, name, place, date, role, body }) =>
+    `<div class="entry"><div class="row"><h3>${employer ? `<i>${esc(employer)}, contract for </i>` : ""}${esc(name)}${place ? ` - <span>${esc(place)}</span>` : ""}</h3><p>${numericDate(date)}</p></div><p class="role">${esc(role)}</p>${body}</div>`;
 
 const { onePage, fullCv } = resume;
 
@@ -59,6 +59,7 @@ const jobs = (isCv) =>
         .filter(({ id }) => isCv || onePage.highlights[id])
         .map(({ id, role, company, period, summary, highlights = [], skills }) =>
             entry({
+                employer: resume.employers[id],
                 name: company.toUpperCase(),
                 place: resume.locations[id],
                 date: period,
@@ -94,6 +95,7 @@ h2 { font-size: 10.5pt; text-transform: uppercase; border-bottom: 0.75pt solid #
 .entry + .entry { margin-top: ${isCv ? "8pt" : "5pt"}; }
 .row { display: flex; justify-content: space-between; gap: 12pt; break-after: avoid; }
 h3 { font-size: inherit; }
+h3 i { font-weight: 400; font-style: normal; }
 h3 span { font-weight: 400; font-style: italic; }
 .role { font-weight: 700; font-style: italic; break-after: avoid; }
 ul { padding-left: 14pt; }

@@ -2,7 +2,6 @@ import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
 import { Experience } from "@/components/sections/experience";
 import { BlogSection } from "@/components/sections/blog-section";
-import { Navbar } from "@/components/navbar";
 import { heroData } from "@/data/hero";
 import { entries } from "@/data/entries";
 import { experience } from "@/data/experience";
@@ -19,7 +18,6 @@ const HomePage = async () => {
     return (
         <>
             <JsonLd data={profileJsonLd("/")} />
-            <Navbar />
             <main>
                 <Hero title={heroData.title} bio={heroData.bio} />
                 <Experience items={experience} />

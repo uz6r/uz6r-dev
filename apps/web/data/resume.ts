@@ -4,14 +4,14 @@ import { site } from "@/data/site";
 export const resume = {
     title: "Software Engineer, Full Stack",
     summary:
-        "Full-stack software engineer with 5 years of experience building production systems with Go, Python, TypeScript, Next.js, GraphQL and PostgreSQL. Now building internal platform features at GX Bank. Before that, worked on the backend at Courtsite as it grew from 97,000 to 800,000+ users.",
+        "Full-stack software engineer with 5 years of experience building production systems with Go, Python, TypeScript, Next.js, GraphQL and PostgreSQL. Now building internal platform features for GXBank. Before that, worked on the backend at Courtsite as it grew from 97,000 to 800,000+ users.",
     location: "Petaling Jaya, Malaysia",
 
     // The one-page resume leads with the current role. Older roles keep only the work that
     // supports it, as positions in data/experience.ts. Roles missing here are on the CV only.
     onePage: {
         summary:
-            "Full-stack software engineer with 5 years of experience, now at GX Bank building Go and gRPC backend services and a web frontend for the bank's internal operations platform. Work covers customer refunds, e-invoicing, application security and platform resilience. Previously built payments, refunds and e-invoicing at Courtsite as it grew from 97,000 to 800,000+ users.",
+            "Full-stack software engineer with 5 years of experience, now building Go and gRPC backend services and a web frontend for GXBank's internal operations platform. Work covers customer refunds, e-invoicing, application security and platform resilience. Previously built payments, refunds and e-invoicing at Courtsite as it grew from 97,000 to 800,000+ users.",
         highlights: {
             gxbank: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
             courtsite: [0, 3, 4, 5, 1, 9],
@@ -51,6 +51,9 @@ export const resume = {
             "10K 52:53, XTEP 10K, May 2026",
         ],
     },
+
+    // Contracting employer, shown before the client it placed me with. PDFs only.
+    employers: { gxbank: "Myvaliant" } as Record<string, string>,
 
     // Shown after the company name.
     locations: {

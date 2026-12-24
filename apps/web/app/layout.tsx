@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { CommandPaletteProvider } from "@/components/command-palette-context";
 import { ToastProvider } from "@repo/ui/toast";
 import { Footer } from "@/components/layout/footer";
+import { Navbar } from "@/components/navbar";
 import { A2HSBanner } from "@/components/a2hs-banner";
 import { PageCommandPalette } from "@/components/page-command-palette";
 import { site } from "@/data/site";
@@ -32,7 +33,7 @@ const RootLayout = ({
     children: React.ReactNode;
 }>) => {
     return (
-        <html lang="en" suppressHydrationWarning>
+        <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
             <head>
                 {/* External script: same output on server and client, no dangerouslySetInnerHTML hydration mismatch. */}
                 <Script src="/theme-init.js" strategy="beforeInteractive" />
@@ -45,6 +46,8 @@ const RootLayout = ({
                 <div className="bg-background flex min-h-dvh flex-col">
                     <CommandPaletteProvider>
                         <ToastProvider>
+                            {/* Shared by every page, so it keeps its state between navigations. */}
+                            <Navbar />
                             <div className="min-h-0 flex-1">{children}</div>
                             <Footer />
                             <PageCommandPalette />

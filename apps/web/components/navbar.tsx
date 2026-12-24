@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { Container } from "@/components/layout/container";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -27,6 +28,7 @@ const links = [
 ] as const;
 
 export const Navbar = () => {
+    const pathname = usePathname();
     const [menuOpen, setMenuOpen] = useState(false);
     const [menuLoaded, setMenuLoaded] = useState(false);
 
@@ -39,6 +41,11 @@ export const Navbar = () => {
         return () => window.removeEventListener("scroll", onScroll);
     }, []);
 
+    // A link to the page you are already on goes back to the top.
+    const scrollToTopIfCurrent = (href: string) => {
+        if (href === pathname) window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
     const openMenu = () => {
         setMenuLoaded(true);
         setMenuOpen(true);
@@ -50,6 +57,7 @@ export const Navbar = () => {
                 {/* Site name (top left, mobile only) */}
                 <Link
                     href="/"
+                    onClick={() => scrollToTopIfCurrent("/")}
                     className="text-foreground md:hidden shrink-0 text-lg font-semibold tracking-tight transition-colors hover:opacity-80"
                     aria-label="Home"
                 >
@@ -62,6 +70,7 @@ export const Navbar = () => {
                         <Link
                             key={href}
                             href={href}
+                            onClick={() => scrollToTopIfCurrent(href)}
                             className="text-muted-foreground transition-colors duration-200 hover:text-foreground"
                         >
                             {label}
