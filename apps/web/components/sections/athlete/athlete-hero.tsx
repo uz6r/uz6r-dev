@@ -34,7 +34,13 @@ export const AthleteHero = () => {
                             {athlete.clubs}
                         </Badge>
                         {athlete.socials.map(({ platform, handle, href }) => (
-                            <a key={platform} href={href} target="_blank" rel="noopener noreferrer">
+                            <a
+                                key={platform}
+                                href={href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex"
+                            >
                                 <Badge
                                     variant="outline"
                                     className="font-normal transition-colors hover:bg-accent"

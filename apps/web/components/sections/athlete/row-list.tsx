@@ -1,3 +1,5 @@
+import { Body, ItemTitle } from "@/components/sections/athlete/typography";
+
 interface Row {
     title: string;
     detail?: string;
@@ -7,17 +9,19 @@ interface Row {
 // Static counterpart of the Experience accordion rows.
 export const RowList = ({ rows }: { rows: Row[] }) => {
     return (
-        <ul className="text-sm">
+        <ul>
             {rows.map(({ title, detail, value }) => (
                 <li
                     key={`${title}-${detail}`}
-                    className="flex items-center justify-between gap-4 border-b py-4 last:border-b-0"
+                    className="flex items-center justify-between gap-4 border-b py-4 first:pt-0 last:border-b-0 last:pb-0"
                 >
-                    <div className="flex flex-col gap-1">
-                        <span className="font-medium">{title}</span>
-                        {detail && <span className="text-muted-foreground">{detail}</span>}
+                    <div className="space-y-1">
+                        <ItemTitle>{title}</ItemTitle>
+                        {detail && <Body>{detail}</Body>}
                     </div>
-                    {value && <span className="shrink-0 font-medium tabular-nums">{value}</span>}
+                    {value && (
+                        <span className="shrink-0 text-sm font-medium tabular-nums">{value}</span>
+                    )}
                 </li>
             ))}
         </ul>

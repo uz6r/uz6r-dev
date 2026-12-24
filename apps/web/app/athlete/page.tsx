@@ -1,4 +1,4 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/card";
+import { Card, CardContent } from "@repo/ui/card";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Navbar } from "@/components/navbar";
@@ -7,16 +7,15 @@ import { AthleteSection } from "@/components/sections/athlete/athlete-section";
 import { Research } from "@/components/sections/athlete/research";
 import { RowList } from "@/components/sections/athlete/row-list";
 import { Season } from "@/components/sections/athlete/season";
+import { StatGrid } from "@/components/sections/athlete/stat-grid";
 import { Story } from "@/components/sections/athlete/story";
+import { Body, ItemTitle, Label, Quote } from "@/components/sections/athlete/typography";
 import { athlete } from "@/data/athlete";
 
 export const metadata = {
     title: "Athlete",
     description: athlete.tagline,
 };
-
-const LABEL = "text-muted-foreground text-xs font-medium uppercase tracking-wider";
-const BODY = "text-muted-foreground text-sm leading-relaxed";
 
 const AthletePage = () => {
     const { strength, philosophy } = athlete;
@@ -28,18 +27,12 @@ const AthletePage = () => {
                 <AthleteHero />
 
                 <AthleteSection title="At a glance">
-                    <div className="grid gap-4 sm:grid-cols-2">
-                        {athlete.stats.map(({ value, unit, label }) => (
-                            <Card key={label} className="h-full">
-                                <CardHeader>
-                                    <CardTitle className="text-2xl tracking-tight">
-                                        {value} {unit}
-                                    </CardTitle>
-                                    <CardDescription>{label}</CardDescription>
-                                </CardHeader>
-                            </Card>
-                        ))}
-                    </div>
+                    <StatGrid
+                        stats={athlete.stats.map(({ value, unit, label }) => ({
+                            value: [value, unit].filter(Boolean).join(" "),
+                            label,
+                        }))}
+                    />
                 </AthleteSection>
 
                 <AthleteSection title="Personal bests">
@@ -72,13 +65,13 @@ const AthletePage = () => {
                 <AthleteSection title="Strength: where it started">
                     <Card>
                         <CardContent className="space-y-6">
-                            <p className={BODY}>{strength.intro}</p>
+                            <Body>{strength.intro}</Body>
                             <div className="space-y-2">
-                                <h3 className={LABEL}>Current block</h3>
-                                <p className={BODY}>{strength.currentBlock}</p>
+                                <Label>Current block</Label>
+                                <Body>{strength.currentBlock}</Body>
                             </div>
-                            <div>
-                                <h3 className={LABEL}>Best working sets, not 1-rep maxes</h3>
+                            <div className="space-y-4">
+                                <Label>Best working sets, not 1-rep maxes</Label>
                                 <RowList
                                     rows={strength.lifts.map(({ lift, best }) => ({
                                         title: lift,
@@ -87,16 +80,16 @@ const AthletePage = () => {
                                 />
                             </div>
                             <div className="space-y-2">
-                                <h3 className={LABEL}>Body</h3>
-                                <p className={BODY}>{strength.body}</p>
+                                <Label>Body</Label>
+                                <Body>{strength.body}</Body>
                             </div>
                         </CardContent>
                     </Card>
                 </AthleteSection>
 
                 <AthleteSection title={athlete.training.title}>
-                    <p className={BODY}>{athlete.training.intro}</p>
-                    <div className="mt-2">
+                    <Body>{athlete.training.intro}</Body>
+                    <div className="mt-6">
                         <RowList
                             rows={athlete.training.parts.map(({ title, text }) => ({
                                 title,
@@ -111,16 +104,16 @@ const AthletePage = () => {
                 </AthleteSection>
 
                 <AthleteSection title="Training philosophy">
-                    <blockquote className="mb-8 text-lg">“{philosophy.quote}”</blockquote>
+                    <div className="mb-6">
+                        <Quote>{philosophy.quote}</Quote>
+                    </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                         {philosophy.values.map(({ title, text }) => (
                             <Card key={title} className="h-full">
-                                <CardHeader>
-                                    <CardTitle className="text-base">{title}</CardTitle>
-                                    <CardDescription className="leading-relaxed">
-                                        {text}
-                                    </CardDescription>
-                                </CardHeader>
+                                <CardContent className="space-y-1">
+                                    <ItemTitle>{title}</ItemTitle>
+                                    <Body>{text}</Body>
+                                </CardContent>
                             </Card>
                         ))}
                     </div>
@@ -133,12 +126,12 @@ const AthletePage = () => {
                 </AthleteSection>
 
                 <AthleteSection title="Gear">
-                    <p className={BODY}>{athlete.gear}</p>
+                    <Body>{athlete.gear}</Body>
                 </AthleteSection>
 
                 <Section>
                     <Container>
-                        <blockquote className="text-lg">“{athlete.closing}”</blockquote>
+                        <Quote>{athlete.closing}</Quote>
                     </Container>
                 </Section>
             </main>
