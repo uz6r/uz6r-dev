@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
-import { ProjectsGrid } from "@/components/sections/projects-grid";
+import { Projects } from "@/components/sections/projects";
 import { Navbar } from "@/components/navbar";
 import { entries } from "@/data/entries";
 
@@ -21,7 +21,7 @@ const ProjectsPage = () => {
                         </p>
                     </Container>
                 </Section>
-                <ProjectsGrid entries={entries} />
+                <Projects entries={entries} title={null} />
             </main>
         </>
     );

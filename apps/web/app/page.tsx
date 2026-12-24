@@ -1,5 +1,5 @@
 import { Hero } from "@/components/sections/hero";
-import { ProjectsGrid } from "@/components/sections/projects-grid";
+import { Projects } from "@/components/sections/projects";
 import { Experience } from "@/components/sections/experience";
 import { BlogSection } from "@/components/sections/blog-section";
 import { Navbar } from "@/components/navbar";
@@ -17,7 +17,7 @@ const HomePage = async () => {
             <main>
                 <Hero title={heroData.title} bio={heroData.bio} />
                 <Experience items={experience} />
-                <ProjectsGrid entries={entries} />
+                <Projects entries={entries} />
                 <BlogSection
                     posts={latestPosts}
                     showAllLink={{ href: "/blog", label: "View all posts" }}

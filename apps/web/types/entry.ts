@@ -10,11 +10,10 @@ export interface Entry {
     updated?: string;
     published?: string;
     archived?: boolean;
-    metadata?: Record<string, unknown>;
+    metadata?: ProjectMetadata;
 }
 
 export interface ProjectMetadata {
+    tagline?: string;
     stack?: string[];
-    state?:
-        "PUBLISHED" | "READONLY" | "ARCHIVED" | "WIP" | "EXPERIMENTAL" | "MAINTENANCE" | "PROPOSED";
 }
