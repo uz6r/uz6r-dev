@@ -1,6 +1,6 @@
 {
     "name": "web",
-    "version": "0.0.0",
+    "version": "1.0.0",
     "private": true,
     "scripts": {
         "dev": "next dev --turbopack",
@@ -12,12 +12,12 @@
     },
     "dependencies": {
         "@ducanh2912/next-pwa": "^10.2.9",
-        "@hookform/resolvers": "^5.9.2",
+        "@hookform/resolvers": "^7.0.27",
         "@repo/ui": "workspace:*",
-        "@sentry/nextjs": "^10.78.2",
+        "@sentry/nextjs": "^11.29.0",
         "@vercel/analytics": "^2.0.1",
         "date-fns": "^4.4.0",
-        "lucide-react": "^0.577.0",
+        "lucide-react": "^1.96.0",
         "next": "^16.5.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -30,14 +30,14 @@
         "@eslint/eslintrc": "^3.3.7",
         "@repo/config-typescript": "workspace:*",
         "@tailwindcss/postcss": "^4.3.5",
-        "@types/node": "^25.9.13",
+        "@types/node": "^26.6.12",
         "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "autoprefixer": "^10.7.1",
-        "eslint": "^9.39.5",
+        "eslint": "^10.17.0",
         "eslint-config-next": "^16.5.3",
         "postcss": "^8.5.35",
         "tailwindcss": "^4.3.5",
-        "typescript": "^5.9.3"
+        "typescript": "~6.0.3"
     }
 }
