@@ -16,8 +16,8 @@ const HomePage = async () => {
             <Navbar />
             <main>
                 <Hero title={heroData.title} bio={heroData.bio} />
-                <ProjectsGrid entries={entries} />
                 <Experience items={experience} />
+                <ProjectsGrid entries={entries} />
                 <BlogSection
                     posts={latestPosts}
                     showAllLink={{ href: "/blog", label: "View all posts" }}
