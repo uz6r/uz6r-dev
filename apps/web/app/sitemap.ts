@@ -7,6 +7,7 @@ const PATHS = [
     "/athlete",
     "/about",
     "/projects",
+    "/projects/courtsite",
     "/projects/tracepace",
     "/resume",
     "/blog",

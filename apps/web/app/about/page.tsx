@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/card";
 import { Badge } from "@repo/ui/badge";
+import { RowList } from "@/components/content/row-list";
+import { TitledSection } from "@/components/content/titled-section";
+import { Body } from "@/components/content/typography";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { Navbar } from "@/components/navbar";
@@ -86,6 +89,12 @@ const AboutPage = () => {
                         </Card>
                     </Container>
                 </Section>
+                <TitledSection title="Now">
+                    <div className="space-y-6">
+                        <RowList rows={aboutData.now.items} />
+                        <Body>Last updated {aboutData.now.updated}.</Body>
+                    </div>
+                </TitledSection>
             </main>
         </>
     );

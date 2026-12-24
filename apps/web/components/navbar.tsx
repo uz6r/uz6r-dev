@@ -6,12 +6,15 @@ import { Menu } from "lucide-react";
 import { Container } from "@/components/layout/container";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { CommandPaletteTrigger } from "@/components/command-palette-trigger";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 // Loaded on first open, so pages do not ship the drawer up front.
 const MobileMenu = dynamic(() => import("@/components/mobile-menu").then((m) => m.MobileMenu), {
     ssr: false,
 });
+
+// Far enough that a small bounce at the top does not flip the header.
+const SCROLL_THRESHOLD = 8;
 
 const links = [
     { href: "/", label: "Home" },
@@ -27,14 +30,23 @@ export const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
     const [menuLoaded, setMenuLoaded] = useState(false);
 
+    const [scrolled, setScrolled] = useState(false);
+
+    useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > SCROLL_THRESHOLD);
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => window.removeEventListener("scroll", onScroll);
+    }, []);
+
     const openMenu = () => {
         setMenuLoaded(true);
         setMenuOpen(true);
     };
 
     return (
-        <header className="animate-fade-in border-b opacity-0">
-            <Container className="flex items-center justify-between gap-4 py-3">
+        <header className="site-header" data-scrolled={scrolled}>
+            <Container className="site-header-bar flex items-center justify-between gap-4 py-3">
                 {/* Site name (top left, mobile only) */}
                 <Link
                     href="/"

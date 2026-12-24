@@ -1,5 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
+import { CaseStudyLink } from "@/components/sections/case-study-link";
 import { Projects } from "@/components/sections/projects";
 import { Navbar } from "@/components/navbar";
 import { pageMetadata } from "@/lib/seo";
@@ -9,7 +10,7 @@ export const metadata = pageMetadata({
     path: "/projects",
     title: "Projects",
     description:
-        "Projects by Uzair Zahari, including TracePace, which turns .fit and .gpx run files into race posters.",
+        "Projects by Uzair Zahari: owning products at Courtsite, and TracePace, which turns .fit and .gpx run files into race posters.",
 });
 
 const ProjectsPage = () => {
@@ -25,7 +26,8 @@ const ProjectsPage = () => {
                         </p>
                     </Container>
                 </Section>
-                <Projects entries={entries} title={null} />
+                <CaseStudyLink />
+                <Projects entries={entries} title="Side project" />
             </main>
         </>
     );
