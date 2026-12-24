@@ -1,37 +1,20 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu } from "lucide-react";
 import { Container } from "@/components/layout/container";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { CommandPaletteTrigger } from "@/components/command-palette-trigger";
+import { useMenu } from "@/components/menu-shell";
+import { navLinks } from "@/data/navigation";
 import { useEffect, useState } from "react";
-
-// Loaded on first open, so pages do not ship the drawer up front.
-const MobileMenu = dynamic(() => import("@/components/mobile-menu").then((m) => m.MobileMenu), {
-    ssr: false,
-});
 
 // Far enough that a small bounce at the top does not flip the header.
 const SCROLL_THRESHOLD = 8;
 
-const links = [
-    { href: "/", label: "Home" },
-    { href: "/projects", label: "Projects" },
-    { href: "/athlete", label: "Athlete" },
-    { href: "/blog", label: "Blog" },
-    { href: "/about", label: "About" },
-    { href: "/resume", label: "Resume" },
-    { href: "/contact", label: "Contact" },
-] as const;
-
 export const Navbar = () => {
     const pathname = usePathname();
-    const [menuOpen, setMenuOpen] = useState(false);
-    const [menuLoaded, setMenuLoaded] = useState(false);
-
+    const { isOpen, openMenu } = useMenu();
     const [scrolled, setScrolled] = useState(false);
 
     useEffect(() => {
@@ -46,14 +29,22 @@ export const Navbar = () => {
         if (href === pathname) window.scrollTo({ top: 0, behavior: "smooth" });
     };
 
-    const openMenu = () => {
-        setMenuLoaded(true);
-        setMenuOpen(true);
-    };
-
     return (
         <header className="site-header" data-scrolled={scrolled}>
-            <Container className="site-header-bar flex items-center justify-between gap-4 py-3">
+            <Container className="site-header-bar flex items-center gap-2 py-3 md:justify-between md:gap-4">
+                {/* Mobile: menu button, on the side that stays visible while the menu is open */}
+                <button
+                    type="button"
+                    onClick={openMenu}
+                    className="menu-button -ml-2"
+                    aria-label="Open menu"
+                    aria-expanded={isOpen}
+                    aria-controls="mobile-menu"
+                >
+                    <span />
+                    <span />
+                </button>
+
                 {/* Site name (top left, mobile only) */}
                 <Link
                     href="/"
@@ -66,7 +57,7 @@ export const Navbar = () => {
 
                 {/* Desktop: horizontal nav + command palette */}
                 <nav className="hidden flex-1 items-center gap-4 text-sm md:flex lg:gap-6">
-                    {links.map(({ href, label }) => (
+                    {navLinks.map(({ href, label }) => (
                         <Link
                             key={href}
                             href={href}
@@ -80,26 +71,11 @@ export const Navbar = () => {
                     <CommandPaletteTrigger />
                 </nav>
 
-                {/* Mobile: hamburger + theme toggle */}
-                <div className="flex flex-1 items-center justify-end gap-2 md:hidden">
-                    <button
-                        type="button"
-                        onClick={openMenu}
-                        className="text-muted-foreground hover:text-foreground inline-flex size-9 items-center justify-center rounded-md transition-colors"
-                        aria-label="Open menu"
-                    >
-                        <Menu className="size-5" aria-hidden />
-                    </button>
-                    <ThemeToggle />
-                </div>
-
                 {/* Desktop: theme toggle (right) */}
                 <div className="hidden md:block">
                     <ThemeToggle />
                 </div>
             </Container>
-
-            {menuLoaded && <MobileMenu links={links} open={menuOpen} onOpenChange={setMenuOpen} />}
         </header>
     );
 };

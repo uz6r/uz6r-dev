@@ -2,56 +2,118 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CommandPaletteTrigger } from "@/components/command-palette-trigger";
-import { Drawer, DrawerClose, DrawerContent, DrawerHeader, DrawerTitle } from "@repo/ui/drawer";
+import {
+    Activity,
+    BookOpen,
+    FileText,
+    House,
+    Layers,
+    Mail,
+    Moon,
+    Search,
+    Sun,
+    User,
+    type LucideIcon,
+} from "lucide-react";
+import { useCommandPalette } from "@/components/command-palette-context";
+import { useTheme } from "@/components/theme-toggle";
+import { isActiveLink, navLinks } from "@/data/navigation";
 
-// Matches the drawer's own close animation.
-const DRAWER_CLOSE_MS = 500;
+const icons: Record<(typeof navLinks)[number]["href"], LucideIcon> = {
+    "/": House,
+    "/projects": Layers,
+    "/athlete": Activity,
+    "/blog": BookOpen,
+    "/about": User,
+    "/resume": FileText,
+    "/contact": Mail,
+};
 
 interface MobileMenuProps {
-    links: readonly { href: string; label: string }[];
     open: boolean;
-    onOpenChange: (open: boolean) => void;
+    onClose: () => void;
+    /** How long the page takes to slide back, in ms. */
+    closeDelay: number;
 }
 
-export const MobileMenu = ({ links, open, onOpenChange }: MobileMenuProps) => {
+export const MobileMenu = ({ open, onClose, closeDelay }: MobileMenuProps) => {
     const pathname = usePathname();
+    const palette = useCommandPalette();
+    const { isDark, setTheme } = useTheme();
 
     const handleLinkClick = (href: string) => {
-        onOpenChange(false);
-        // A link to the current page goes back to the top, once the drawer has unlocked scrolling.
+        onClose();
+        // A link to the current page goes back to the top, once the page is back in place.
         if (href === pathname) {
-            setTimeout(() => window.scrollTo({ top: 0, behavior: "smooth" }), DRAWER_CLOSE_MS);
+            setTimeout(() => window.scrollTo({ top: 0, behavior: "smooth" }), closeDelay);
         }
     };
 
+    const handleSearch = () => {
+        onClose();
+        setTimeout(() => palette?.openPalette(), closeDelay);
+    };
+
     return (
-        <Drawer open={open} onOpenChange={onOpenChange} direction="left">
-            <DrawerContent className="max-h-full w-[min(100vw-2rem,280px)]">
-                <DrawerHeader>
-                    <DrawerTitle>Menu</DrawerTitle>
-                </DrawerHeader>
-                <nav className="flex flex-col gap-1 px-4 pb-6">
-                    {links.map(({ href, label }) => (
+        <div
+            id="mobile-menu"
+            role="dialog"
+            aria-label="Menu"
+            tabIndex={-1}
+            className="menu-panel"
+            data-open={open}
+            inert={!open}
+        >
+            <p className="border-border mx-2 border-b pt-2 pb-4 text-xl font-semibold tracking-tight">
+                Uzair Zahari
+            </p>
+            <nav className="-mx-1 flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto overscroll-contain px-1 py-3">
+                {navLinks.map(({ href, label, hint }) => {
+                    const Icon = icons[href];
+                    const active = isActiveLink(href, pathname);
+                    return (
                         <Link
                             key={href}
                             href={href}
                             onClick={() => handleLinkClick(href)}
-                            className="text-muted-foreground hover:text-foreground hover:bg-accent rounded-md px-3 py-2 text-sm font-medium transition-colors"
+                            aria-current={active ? "page" : undefined}
+                            className="menu-link"
                         >
-                            {label}
+                            <span className="menu-fill grid size-10 shrink-0 place-items-center rounded-xl">
+                                <Icon className="size-5" strokeWidth={1.8} aria-hidden />
+                            </span>
+                            <span className="min-w-0">
+                                <span className="block font-semibold tracking-tight">{label}</span>
+                                <span className="text-muted-foreground block truncate text-xs">
+                                    {hint}
+                                </span>
+                            </span>
                         </Link>
-                    ))}
-                    <div className="mt-4 border-t border-border pt-4">
-                        <CommandPaletteTrigger />
-                    </div>
-                </nav>
-                <div className="mt-auto border-t border-border p-4">
-                    <DrawerClose className="text-muted-foreground hover:text-foreground w-full rounded-md border border-input bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent">
-                        Close
-                    </DrawerClose>
-                </div>
-            </DrawerContent>
-        </Drawer>
+                    );
+                })}
+            </nav>
+            <div className="flex shrink-0 items-center gap-2.5 pt-2">
+                <button
+                    type="button"
+                    onClick={handleSearch}
+                    className="menu-fill text-muted-foreground flex h-12 flex-1 items-center gap-2.5 rounded-full px-4 text-sm"
+                >
+                    <Search className="size-5" strokeWidth={1.8} aria-hidden />
+                    Search
+                </button>
+                <button
+                    type="button"
+                    onClick={() => setTheme(!isDark)}
+                    className="menu-fill grid size-12 place-items-center rounded-full"
+                    aria-label={isDark ? "Use light mode" : "Use dark mode"}
+                >
+                    {isDark ? (
+                        <Sun className="size-5" strokeWidth={1.8} aria-hidden />
+                    ) : (
+                        <Moon className="size-5" strokeWidth={1.8} aria-hidden />
+                    )}
+                </button>
+            </div>
+        </div>
     );
 };

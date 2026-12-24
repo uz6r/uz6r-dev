@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { CommandPaletteProvider } from "@/components/command-palette-context";
 import { ToastProvider } from "@repo/ui/toast";
 import { Footer } from "@/components/layout/footer";
+import { MenuShell } from "@/components/menu-shell";
 import { Navbar } from "@/components/navbar";
 import { A2HSBanner } from "@/components/a2hs-banner";
 import { PageCommandPalette } from "@/components/page-command-palette";
@@ -43,19 +44,19 @@ const RootLayout = ({
                 className="root antialiased safe-area-insets bg-background text-foreground"
                 suppressHydrationWarning
             >
-                <div className="bg-background flex min-h-dvh flex-col">
-                    <CommandPaletteProvider>
-                        <ToastProvider>
+                <CommandPaletteProvider>
+                    <ToastProvider>
+                        <MenuShell>
                             {/* Shared by every page, so it keeps its state between navigations. */}
                             <Navbar />
                             <div className="min-h-0 flex-1">{children}</div>
                             <Footer />
-                            <PageCommandPalette />
-                            <A2HSBanner />
-                            <Analytics />
-                        </ToastProvider>
-                    </CommandPaletteProvider>
-                </div>
+                        </MenuShell>
+                        <PageCommandPalette />
+                        <A2HSBanner />
+                        <Analytics />
+                    </ToastProvider>
+                </CommandPaletteProvider>
             </body>
         </html>
     );

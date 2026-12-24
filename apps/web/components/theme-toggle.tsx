@@ -11,7 +11,7 @@ const readIsDark = (): boolean => {
     return document.documentElement.classList.contains("dark");
 };
 
-export const ThemeToggle = () => {
+export const useTheme = () => {
     const [ready, setReady] = useState(false);
     const [isDark, setIsDark] = useState(false);
 
@@ -38,6 +38,12 @@ export const ThemeToggle = () => {
         window.dispatchEvent(new Event(THEME_CHANGE_EVENT));
         setIsDark(dark);
     }, []);
+
+    return { ready, isDark, setTheme };
+};
+
+export const ThemeToggle = () => {
+    const { ready, isDark, setTheme } = useTheme();
 
     if (!ready) return null;
 
