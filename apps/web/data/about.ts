@@ -1,5 +1,5 @@
 export const aboutData = {
-    intro: "Full stack engineer with 4 years of production experience building systems that scale and survive real-world load. My stack is Next.js, TypeScript, Python, Go, GraphQL, PostgreSQL, and Temporal.",
+    intro: "Full stack engineer with 5 years of production experience building systems that scale and survive real-world load. My stack is Next.js, TypeScript, Python, Go, GraphQL, PostgreSQL, and Temporal.",
     role: "I've built and scaled high-traffic web platforms across frontend architecture, backend services, distributed workflows, and infrastructure — now doing it at GX Bank, Malaysia's first and leading digital bank.",
     stack: [
         "Next.js",

@@ -80,7 +80,7 @@ export const experience: ExperienceItem[] = [
         id: "dwebly",
         company: "Dwebly",
         role: "Frontend Developer",
-        period: "2022 – 2023",
+        period: "Apr 2022 – Mar 2023",
         highlights: [
             "Vue.js and Nuxt.js headless ecommerce platform.",
             "REST API integrations.",
@@ -91,7 +91,7 @@ export const experience: ExperienceItem[] = [
         id: "thc",
         company: "The Hacker Collective",
         role: "Junior Software Developer",
-        period: "2021 – 2022",
+        period: "Jul 2021 – Feb 2022",
         highlights: [
             "Shipped UI components and production features.",
             "Code reviews and deployments.",
