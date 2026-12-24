@@ -61,7 +61,8 @@ jobs:
 
             - uses: actions/setup-go@v5
               with:
-                  go-version: "stable"
+                  go-version-file: apps/api/go.mod
+                  cache-dependency-path: apps/api/go.sum
 
             - name: lint
               run: pnpm lint

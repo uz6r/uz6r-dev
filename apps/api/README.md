@@ -31,7 +31,7 @@ apps/api/
 
 ### Prerequisites
 
-- Go 1.25.6 or later
+- Go 1.27.5 or later
 - make
 - GraphQL schema files in `internal/graph/schema/`
 

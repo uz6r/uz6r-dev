@@ -16,11 +16,5 @@ export interface Entry {
 export interface ProjectMetadata {
     stack?: string[];
     state?:
-        | "PUBLISHED"
-        | "READONLY"
-        | "ARCHIVED"
-        | "WIP"
-        | "EXPERIMENTAL"
-        | "MAINTENANCE"
-        | "PROPOSED";
+        "PUBLISHED" | "READONLY" | "ARCHIVED" | "WIP" | "EXPERIMENTAL" | "MAINTENANCE" | "PROPOSED";
 }
