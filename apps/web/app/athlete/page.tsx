@@ -4,6 +4,7 @@ import { Section } from "@/components/layout/section";
 import { Navbar } from "@/components/navbar";
 import { AthleteHero } from "@/components/sections/athlete/athlete-hero";
 import { AthleteSection } from "@/components/sections/athlete/athlete-section";
+import { Research } from "@/components/sections/athlete/research";
 import { RowList } from "@/components/sections/athlete/row-list";
 import { Season } from "@/components/sections/athlete/season";
 import { Story } from "@/components/sections/athlete/story";
@@ -91,6 +92,22 @@ const AthletePage = () => {
                             </div>
                         </CardContent>
                     </Card>
+                </AthleteSection>
+
+                <AthleteSection title={athlete.training.title}>
+                    <p className={BODY}>{athlete.training.intro}</p>
+                    <div className="mt-2">
+                        <RowList
+                            rows={athlete.training.parts.map(({ title, text }) => ({
+                                title,
+                                detail: text,
+                            }))}
+                        />
+                    </div>
+                </AthleteSection>
+
+                <AthleteSection title={athlete.research.title}>
+                    <Research />
                 </AthleteSection>
 
                 <AthleteSection title="Training philosophy">

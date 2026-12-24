@@ -48,7 +48,7 @@ export const athlete = {
     timeline: [
         {
             date: "Dec 2026",
-            text: "Started HB27, a 24-week hypertrophy and aerobic base block",
+            text: "Started a 24-week hypertrophy and aerobic base block",
         },
         {
             date: "Dec 2026",
@@ -76,10 +76,6 @@ export const athlete = {
         {
             title: "Running around a real life",
             text: "I train around office hours, early mornings, late nights, and on a treadmill in haze season. Setbacks taught me to back off, rebuild, and come back.",
-        },
-        {
-            title: "How I train now",
-            text: "Norwegian singles. Controlled sub-threshold sessions a few times a week, everything else truly easy with heart rate capped at 136 bpm, plus strength work in a hybrid running and gym block.",
         },
         {
             title: "What's next",
@@ -124,7 +120,7 @@ export const athlete = {
     strength: {
         intro: "Lifting came before running, and it still sits alongside it. I've trained as a hybrid athlete for about two years, with an anterior/posterior hypertrophy split built around my running.",
         currentBlock:
-            "HB27, a 24-week hypertrophy and aerobic base block, Dec 2026 to Jun 2027. Lifts logged in Hevy.",
+            "A 24-week hypertrophy and aerobic base block, Dec 2026 to Jun 2027. Lifts logged in Hevy.",
         // Working sets, not 1-rep maxes.
         lifts: [
             { lift: "Hack squat (machine)", best: "85.8 kg × 12" },
@@ -138,6 +134,62 @@ export const athlete = {
             { lift: "Shoulder press (machine)", best: "46 kg × 9" },
         ],
         body: "175 cm, 73 kg.",
+    },
+
+    training: {
+        title: "How I train",
+        intro: "Norwegian singles, plus strength work in a hybrid running and gym block.",
+        parts: [
+            {
+                title: "Sub-threshold runs",
+                text: "Controlled sessions a few times a week, with paces set from a recent 5K and adjusted for heat and treadmill running.",
+            },
+            {
+                title: "Easy runs",
+                text: "Everything else is truly easy, with heart rate capped at 136 bpm.",
+            },
+            {
+                title: "Lifting",
+                text: "An anterior/posterior hypertrophy split built around my running. Every lift is programmed by reps in reserve (RIR) with planned progression.",
+            },
+            {
+                title: "Putting them together",
+                text: "I run first and lift after, so the two work together.",
+            },
+        ],
+    },
+
+    research: {
+        title: "Built on the research",
+        intro: "I'm self-taught in training the same way I'm self-taught in software: I go to the source. My training is built on the work of four people whose ideas I've read, tested on myself and kept.",
+        references: [
+            {
+                name: "Marius Bakken — the Norwegian model",
+                knownFor:
+                    "Norwegian runner whose threshold-based training, built on lots of controlled work just under lactate threshold, shaped what's now called the Norwegian method.",
+                took: "Fitness comes from repeatable, controlled threshold work, not from emptying the tank. Stay just under the line, often.",
+            },
+            {
+                name: "James Copeland — Norwegian Singles Method",
+                knownFor:
+                    "Adapting the Norwegian model for everyday runners into single daily sessions (Norwegian Singles Method: Subthreshold Running Kept Simple, 2025).",
+                took: "Sub-threshold sessions a few times a week, everything else truly easy, with paces set from a recent 5K and adjusted for heat and treadmill running.",
+            },
+            {
+                name: "Bent Rønnestad — concurrent training",
+                knownFor:
+                    "Research on strength training for endurance athletes, and co-editor of Concurrent Aerobic and Strength Training (Schumann & Rønnestad, 2019).",
+                took: "Running and lifting can work together if you manage the interference effect: heavy strength work supports running economy, and session order and recovery matter. That's why I run first and lift after.",
+            },
+            {
+                name: "Eric Helms — The Muscle and Strength Pyramid",
+                knownFor:
+                    "Evidence-based lifting and nutrition, built as a pyramid from adherence up through volume, intensity, frequency and progression.",
+                took: "Every lift is programmed by reps in reserve (RIR) with planned progression, and consistency comes first. A program I can stick to beats a perfect one I can't.",
+            },
+        ],
+        closing:
+            "The method matters less than doing it consistently. The research just helps me choose what's worth repeating.",
     },
 
     philosophy: {
