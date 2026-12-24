@@ -11,7 +11,7 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
     {
         id: "gxbank",
-        company: "GX Bank (via Myvaliant)",
+        company: "GX Bank",
         role: "Software Engineer, Fullstack",
         period: "Jun 2026 – Present",
         summary:
