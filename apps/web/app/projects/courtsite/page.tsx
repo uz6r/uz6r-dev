@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { T } from "@/components/language/translate";
 import { RowList } from "@/components/content/row-list";
 import { TitledSection } from "@/components/content/titled-section";
 import { Body, Label, Quote } from "@/components/content/typography";
@@ -17,7 +18,7 @@ export const metadata = pageMetadata({
 
 const CourtsitePage = () => {
     return (
-        <main lang="en">
+        <main>
             <Section className="border-b">
                 <Container>
                     <Link
@@ -25,12 +26,14 @@ const CourtsitePage = () => {
                         className="text-muted-foreground hover:text-foreground mb-6 inline-flex items-center gap-1.5 text-sm transition-colors"
                     >
                         <ArrowLeft className="size-4" aria-hidden />
-                        Projects
+                        <T>Projects</T>
                     </Link>
                     <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">
-                        {courtsite.title}
+                        <T>{courtsite.title}</T>
                     </h1>
-                    <p className="text-muted-foreground mt-2 text-lg">{courtsite.tagline}</p>
+                    <p className="text-muted-foreground mt-2 text-lg">
+                        <T>{courtsite.tagline}</T>
+                    </p>
                     <div className="mt-4 max-w-xl space-y-4">
                         {courtsite.intro.map((text) => (
                             <Body key={text}>{text}</Body>

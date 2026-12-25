@@ -1,6 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { T } from "@/components/language/translate";
+import { TranslatedImage } from "@/components/language/translated-image";
 import { NewTabHint } from "@/components/content/new-tab-hint";
 import { TagList } from "@/components/content/tag-list";
 import { RowList } from "@/components/content/row-list";
@@ -23,7 +24,7 @@ const TracePacePage = () => {
     const { decision } = tracepace;
 
     return (
-        <main lang="en">
+        <main>
             <Section className="border-b">
                 <Container>
                     <Link
@@ -31,12 +32,14 @@ const TracePacePage = () => {
                         className="text-muted-foreground hover:text-foreground mb-6 inline-flex items-center gap-1.5 text-sm transition-colors"
                     >
                         <ArrowLeft className="size-4" aria-hidden />
-                        Projects
+                        <T>Projects</T>
                     </Link>
                     <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">
-                        {tracepace.title}
+                        <T>{tracepace.title}</T>
                     </h1>
-                    <p className="text-muted-foreground mt-2 text-lg">{tracepace.tagline}</p>
+                    <p className="text-muted-foreground mt-2 text-lg">
+                        <T>{tracepace.tagline}</T>
+                    </p>
                     <div className="mt-4 max-w-xl space-y-4">
                         <Body>{tracepace.intro}</Body>
                         <Body>{tracepace.meta}</Body>
@@ -50,7 +53,7 @@ const TracePacePage = () => {
                         rel="noopener noreferrer"
                         className="bg-foreground text-background mt-6 inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-sm font-medium transition-opacity hover:opacity-85"
                     >
-                        Visit {new URL(tracepace.url).hostname}
+                        <T values={{ site: new URL(tracepace.url).hostname }}>{"Visit {{site}}"}</T>
                         <ArrowUpRight className="size-4" aria-hidden />
                         <NewTabHint />
                     </a>
@@ -62,7 +65,7 @@ const TracePacePage = () => {
 
             <TitledSection title="The poster">
                 <figure className="mx-auto max-w-sm space-y-4">
-                    <Image
+                    <TranslatedImage
                         src={tracepace.poster.src}
                         alt={tracepace.poster.alt}
                         width={1200}

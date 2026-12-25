@@ -1,3 +1,4 @@
+import { DateText } from "@/components/language/date-text";
 import { StatGrid } from "@/components/content/stat-grid";
 import { Body, ItemTitle, Quote } from "@/components/content/typography";
 import { athlete } from "@/data/athlete";
@@ -20,7 +21,9 @@ export const Season = () => {
                             aria-hidden
                             className="bg-muted-foreground absolute top-2 -left-1 size-2 rounded-full md:-top-1 md:left-0"
                         />
-                        <Body>{period}</Body>
+                        <Body>
+                            <DateText>{period}</DateText>
+                        </Body>
                         <ItemTitle>{title}</ItemTitle>
                         <Body>{text}</Body>
                     </li>

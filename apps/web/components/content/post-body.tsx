@@ -1,10 +1,11 @@
-import Image from "next/image";
+import { T } from "@/components/language/translate";
+import { TranslatedImage } from "@/components/language/translated-image";
 import { NewTabHint } from "@/components/content/new-tab-hint";
 import type { Post, PostBlock, TextSpan } from "@/types/post";
 
 const Spans = ({ spans }: { spans: TextSpan[] }) =>
     spans.map(({ text, bold, italic, href }, i) => {
-        let node: React.ReactNode = text;
+        let node: React.ReactNode = <T>{text}</T>;
         if (italic) node = <em>{node}</em>;
         if (bold) node = <strong className="text-foreground font-medium">{node}</strong>;
         if (href) {
@@ -39,8 +40,12 @@ const Block = ({ block }: { block: PostBlock }) => {
             );
         case "code":
             return (
-                <pre className="bg-muted overflow-x-auto rounded-md p-4 font-mono text-sm leading-relaxed">
-                    <Spans spans={block.content} />
+                <pre
+                    lang="en"
+                    className="bg-muted overflow-x-auto rounded-md p-4 font-mono text-sm leading-relaxed"
+                >
+                    {/* Code is the same in every language. */}
+                    {block.content.map(({ text }) => text).join("")}
                 </pre>
             );
         case "list": {
@@ -60,7 +65,7 @@ const Block = ({ block }: { block: PostBlock }) => {
         case "image":
             return (
                 <figure className="space-y-2">
-                    <Image
+                    <TranslatedImage
                         src={block.src}
                         alt={block.alt ?? ""}
                         width={1024}

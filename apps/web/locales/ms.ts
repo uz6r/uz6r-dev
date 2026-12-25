@@ -1,6 +1,13 @@
 // Bahasa Melayu, keyed by the exact English text. Anything missing here is shown in English.
-// Work history, the case studies, the athlete story and articles are left in English on purpose.
+// This file holds the menus, labels and messages. Articles are in content/ms, one file each.
+import previews from "@/content/ms/previews.json";
+import { msContent } from "@/locales/ms-content";
+
 export const ms: Record<string, string> = {
+    ...msContent,
+    // Article titles and openings, for the lists of articles
+    ...previews,
+
     // Navigation
     Home: "Utama",
     Projects: "Projek",
@@ -141,4 +148,30 @@ export const ms: Record<string, string> = {
     Close: "Tutup",
     "Don’t show again": "Jangan tunjuk lagi",
     "Not now": "Bukan sekarang",
+
+    // Headings and labels on the athlete, case study and article pages
+    Strength: "Kekuatan",
+    Research: "Penyelidikan",
+    "Current block": "Blok semasa",
+    "Best working sets, not 1-rep maxes": "Set kerja terbaik, bukan 1-rep max",
+    Body: "Tubuh",
+    "Known for": "Dikenali kerana",
+    "What I took": "Apa yang saya ambil",
+    "Earlier races": "Perlumbaan terdahulu",
+    "What players needed": "Apa yang pemain perlukan",
+    "What made it hard": "Apa yang menyukarkannya",
+    "How I thought about it": "Cara saya memikirkannya",
+    "How I own a product": "Cara saya memiliki produk",
+    "The poster": "Poster",
+    "From file to poster": "Daripada fail kepada poster",
+    "Built with": "Dibina dengan",
+    "Also on Medium": "Juga di Medium",
+
+    // Dates, where they differ from English
+    Mar: "Mac",
+    May: "Mei",
+    Aug: "Ogos",
+    Oct: "Okt",
+    Dec: "Dis",
+    Present: "Kini",
 };

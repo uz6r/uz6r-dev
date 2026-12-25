@@ -14,6 +14,7 @@ interface TranslateProps {
  */
 export const T = ({ children, values }: TranslateProps) => {
     const { t, language, isTranslated } = useTranslate();
-    if (language === "en") return t(children, values);
+    // Numbers and signs on their own read the same in both.
+    if (language === "en" || !/\p{L}/u.test(children)) return t(children, values);
     return <span lang={isTranslated(children) ? language : "en"}>{t(children, values)}</span>;
 };

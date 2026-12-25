@@ -1,3 +1,4 @@
+import { DateText } from "@/components/language/date-text";
 import { T } from "@/components/language/translate";
 import Image from "next/image";
 import Link from "next/link";
@@ -57,21 +58,20 @@ export const BlogSection = ({ posts, title = "Blog", showAllLink }: BlogSectionP
                                 )}
                                 <CardHeader className="pb-1 pr-10">
                                     <CardTitle className="text-base leading-snug">
-                                        <h3 lang="en">{post.title}</h3>
+                                        <h3>
+                                            <T>{post.title}</T>
+                                        </h3>
                                     </CardTitle>
                                     {post.pubDate && (
                                         <span className="text-muted-foreground mt-1 block text-xs">
-                                            {post.pubDate}
+                                            <DateText>{post.pubDate}</DateText>
                                         </span>
                                     )}
                                 </CardHeader>
                                 <CardContent className="pt-0">
                                     {post.snippet ? (
-                                        <p
-                                            lang="en"
-                                            className="text-muted-foreground line-clamp-3 text-sm leading-relaxed"
-                                        >
-                                            {post.snippet}
+                                        <p className="text-muted-foreground line-clamp-3 text-sm leading-relaxed">
+                                            <T>{post.snippet}</T>
                                         </p>
                                     ) : null}
                                     <span className="text-muted-foreground mt-2 inline-block text-xs">

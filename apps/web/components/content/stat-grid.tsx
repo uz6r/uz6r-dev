@@ -1,5 +1,6 @@
 import { cn } from "@repo/ui/utils";
 import { Card, CardContent } from "@repo/ui/card";
+import { T } from "@/components/language/translate";
 import { Body } from "@/components/content/typography";
 
 interface Stat {
@@ -19,7 +20,9 @@ export const StatGrid = ({ stats, columns = 4 }: StatGridProps) => {
             {stats.map(({ value, label }) => (
                 <Card key={label} className="h-full py-4">
                     <CardContent className="space-y-1 px-4">
-                        <p className="text-lg font-semibold tracking-tight">{value}</p>
+                        <p className="text-lg font-semibold tracking-tight">
+                            <T>{value}</T>
+                        </p>
                         <Body>{label}</Body>
                     </CardContent>
                 </Card>

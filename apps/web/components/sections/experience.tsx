@@ -1,3 +1,4 @@
+import { DateText } from "@/components/language/date-text";
 import { T } from "@/components/language/translate";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@repo/ui/accordion";
 import { TagList } from "@/components/content/tag-list";
@@ -35,9 +36,8 @@ export const Experience = ({ items, title = "Experience" }: ExperienceProps) => 
                                         <T>{item.role}</T>
                                     </span>
                                     <span className="text-muted-foreground text-sm">
-                                        <span lang="en">
-                                            {item.company} · {item.period}
-                                        </span>
+                                        <span lang="en">{item.company}</span> ·{" "}
+                                        <DateText>{item.period}</DateText>
                                     </span>
                                 </div>
                             </AccordionTrigger>

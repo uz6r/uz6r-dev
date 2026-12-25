@@ -3,6 +3,8 @@ import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { AthleteHero } from "@/components/sections/athlete/athlete-hero";
 import { TitledSection } from "@/components/content/titled-section";
+import { JoinedText } from "@/components/language/joined-text";
+import { T } from "@/components/language/translate";
 import { RowList } from "@/components/content/row-list";
 import { Season } from "@/components/sections/athlete/season";
 import { StatGrid } from "@/components/content/stat-grid";
@@ -27,8 +29,7 @@ const AthletePage = () => {
     return (
         <>
             <JsonLd data={profileJsonLd("/athlete")} />
-            {/* Written in English only. Translated headings carry their own mark. */}
-            <main lang="en">
+            <main>
                 <AthleteHero />
 
                 <TitledSection title="At a glance">
@@ -44,7 +45,7 @@ const AthletePage = () => {
                     <RowList
                         rows={athlete.personalBests.map(({ distance, time, event, date }) => ({
                             title: distance,
-                            detail: `${event} · ${date}`,
+                            detail: <JoinedText texts={[event]} date={date} />,
                             value: time,
                         }))}
                     />
@@ -73,7 +74,9 @@ const AthletePage = () => {
                     <Accordion className="w-full">
                         {philosophy.values.map(({ title, text }) => (
                             <AccordionItem key={title} value={title}>
-                                <AccordionTrigger>{title}</AccordionTrigger>
+                                <AccordionTrigger>
+                                    <T>{title}</T>
+                                </AccordionTrigger>
                                 <AccordionContent>
                                     <Body>{text}</Body>
                                 </AccordionContent>

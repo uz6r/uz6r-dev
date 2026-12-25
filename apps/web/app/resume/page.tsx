@@ -1,3 +1,5 @@
+import { DateText } from "@/components/language/date-text";
+import { JoinedText } from "@/components/language/joined-text";
 import { T } from "@/components/language/translate";
 import { Download } from "lucide-react";
 import { RowList } from "@/components/content/row-list";
@@ -64,8 +66,8 @@ const ResumePage = () => {
                     rows={[
                         {
                             title: education.award,
-                            detail: `${education.school} · ${education.notes.join(" · ")}`,
-                            value: education.date,
+                            detail: <JoinedText texts={[education.school, ...education.notes]} />,
+                            value: <DateText>{education.date}</DateText>,
                         },
                     ]}
                 />

@@ -1,4 +1,5 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@repo/ui/tabs";
+import { T } from "@/components/language/translate";
 import { RowList } from "@/components/content/row-list";
 import { Body, Label } from "@/components/content/typography";
 import { Research } from "@/components/sections/athlete/research";
@@ -10,9 +11,15 @@ export const Training = () => {
     return (
         <Tabs defaultValue="training" className="gap-6">
             <TabsList className="w-full sm:w-fit">
-                <TabsTrigger value="training">{training.title}</TabsTrigger>
-                <TabsTrigger value="strength">Strength</TabsTrigger>
-                <TabsTrigger value="research">Research</TabsTrigger>
+                <TabsTrigger value="training">
+                    <T>{training.title}</T>
+                </TabsTrigger>
+                <TabsTrigger value="strength">
+                    <T>Strength</T>
+                </TabsTrigger>
+                <TabsTrigger value="research">
+                    <T>Research</T>
+                </TabsTrigger>
             </TabsList>
             <TabsContent value="training" className="space-y-6">
                 <Body>{training.intro}</Body>
