@@ -20,8 +20,8 @@ const HomePage = async () => {
             <JsonLd data={profileJsonLd("/")} />
             <main>
                 <Hero title={heroData.title} bio={heroData.bio} />
-                <Experience items={experience} />
                 <Projects entries={entries} />
+                <Experience items={experience} />
                 <BlogSection
                     posts={latestPosts}
                     showAllLink={{ href: "/blog", label: "View all posts" }}
