@@ -1,12 +1,9 @@
 // Bahasa Melayu, keyed by the exact English text. Anything missing here is shown in English.
-// This file holds the menus, labels and messages. Articles are in content/ms, one file each.
-import previews from "@/content/ms/previews.json";
+// This file holds the menus, labels and messages. Articles stay in English, as on Medium.
 import { msContent } from "@/locales/ms-content";
 
 export const ms: Record<string, string> = {
     ...msContent,
-    // Article titles and openings, for the lists of articles
-    ...previews,
 
     // Navigation
     Home: "Utama",

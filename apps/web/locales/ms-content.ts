@@ -1,4 +1,4 @@
-// Bahasa Melayu for the text in data/, keyed by the exact English text. Articles are in content/ms.
+// Bahasa Melayu for the text in data/, keyed by the exact English text.
 export const msContent: Record<string, string> = {
     // Work history, on the home, about and resume pages
     "Full-stack engineer at GXBank, with 5 years of building production systems. Before that I worked on the backend at Courtsite as it grew from 97,000 to 800,000+ users. Mostly Go, Python, TypeScript and PostgreSQL.":

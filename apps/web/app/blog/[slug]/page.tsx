@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { DateText } from "@/components/language/date-text";
-import { ArticleLoader } from "@/components/language/article-loader";
 import { T } from "@/components/language/translate";
 import { NewTabHint } from "@/components/content/new-tab-hint";
 import { PostBody } from "@/components/content/post-body";
@@ -43,8 +42,7 @@ const PostPage = async ({ params }: PostPageProps) => {
             <main>
                 <Section>
                     <Container>
-                        <article>
-                            <ArticleLoader slug={post.slug} />
+                        <article lang="en">
                             <Link
                                 href="/blog"
                                 className="text-muted-foreground hover:text-foreground mb-6 inline-flex items-center gap-1.5 text-sm transition-colors"
@@ -53,11 +51,11 @@ const PostPage = async ({ params }: PostPageProps) => {
                                 <T>Blog</T>
                             </Link>
                             <h1 className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">
-                                <T>{post.title}</T>
+                                {post.title}
                             </h1>
                             {post.subtitle && (
                                 <p className="text-muted-foreground mt-2 text-lg">
-                                    <T>{post.subtitle}</T>
+                                    {post.subtitle}
                                 </p>
                             )}
                             <div className="mt-4 mb-8">

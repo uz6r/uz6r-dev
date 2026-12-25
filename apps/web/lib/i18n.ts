@@ -31,23 +31,10 @@ const readSaved = (): string | null => {
     }
 };
 
-let siteLoaded = false;
-const addMalay = (texts: Record<string, string>) =>
-    i18n.addResourceBundle("ms", "translation", texts, true, true);
-
-/** Adds the Malay text of one article. Each has its own file, loaded only by its readers. */
-export const loadArticle = async (slug: string) => {
-    const { default: texts } = (await import(`@/content/ms/${slug}.json`)) as {
-        default: Record<string, string>;
-    };
-    addMalay(texts);
-};
-
 const show = async (language: Language) => {
-    if (language === "ms" && !siteLoaded) {
+    if (language === "ms" && !i18n.hasResourceBundle("ms", "translation")) {
         const { ms } = await import("@/locales/ms");
-        addMalay(ms);
-        siteLoaded = true;
+        i18n.addResourceBundle("ms", "translation", ms);
     }
     await i18n.changeLanguage(language);
     document.documentElement.lang = language;
@@ -68,31 +55,18 @@ export const chooseLanguage = async (language: Language) => {
     }
 };
 
-// Counts changes of language and newly loaded text. Nothing has changed yet at 0, so it is English.
-let revision = 0;
-const listeners = new Set<() => void>();
-const notify = () => {
-    revision += 1;
-    listeners.forEach((listener) => listener());
-};
-i18n.on("languageChanged", notify);
-i18n.store.on("added", notify);
-
 const subscribe = (onChange: () => void) => {
-    listeners.add(onChange);
-    return () => {
-        listeners.delete(onChange);
-    };
+    i18n.on("languageChanged", onChange);
+    return () => i18n.off("languageChanged", onChange);
 };
 
 export const useTranslate = () => {
     // English while React takes over the page, so it always matches the server's HTML.
-    const current = useSyncExternalStore(
+    const language = useSyncExternalStore<Language>(
         subscribe,
-        () => revision,
-        () => 0
+        () => (i18n.language === "ms" ? "ms" : "en"),
+        () => DEFAULT_LANGUAGE
     );
-    const language: Language = current > 0 && i18n.language === "ms" ? "ms" : DEFAULT_LANGUAGE;
     const t = useCallback(
         (text: string, values?: Record<string, string>): string =>
             i18n.t(text, { ...values, lng: language }),
