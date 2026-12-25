@@ -162,6 +162,7 @@ export const ms: Record<string, string> = {
     "The poster": "Poster",
     "From file to poster": "Daripada fail kepada poster",
     "Built with": "Dibina dengan",
+    "Try a sample run": "Cuba contoh larian",
     "Also on Medium": "Juga di Medium",
 
     // Dates, where they differ from English

@@ -193,8 +193,8 @@ export const msContent: Record<string, string> = {
     "A watch records thousands of data points on every run, and most of them never leave an app. TracePace turns that file into a poster: one clean line for the route, and the numbers that matter around it.":
         "Jam merekodkan ribuan titik data pada setiap larian, dan kebanyakannya tidak pernah keluar daripada aplikasi. TracePace menukar fail itu menjadi poster: satu garisan kemas untuk laluan, dan angka yang penting di sekelilingnya.",
     "Solo project · First deployed March 2026": "Projek solo · Mula dilancarkan Mac 2026",
-    "The home page and gallery are live. Uploads are paused while the service that reads the files is offline.":
-        "Laman utama dan galeri masih boleh dilawati. Muat naik dihentikan sementara selagi servis yang membaca fail berada di luar talian.",
+    "The sample run needs no account. Sign up to use your own .fit or .gpx file.":
+        "Contoh larian tidak memerlukan akaun. Daftar untuk menggunakan fail .fit atau .gpx anda sendiri.",
     "TracePace poster of a 10.6 km night race in Kuala Lumpur, with the route, pace, splits and conditions":
         "Poster TracePace bagi perlumbaan malam sejauh 10.6 km di Kuala Lumpur, dengan laluan, pace, split dan keadaan cuaca",
     "A poster exported from TracePace, made from a friend's run.":

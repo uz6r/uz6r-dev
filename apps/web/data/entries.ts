@@ -13,7 +13,7 @@ export const entries: Entry[] = [
         published: "2026",
         metadata: {
             tagline: "Momentum turned into modern art.",
-            stack: ["Next.js", "TypeScript", "Go", "Mapbox"],
+            stack: ["Next.js", "TypeScript", "Go"],
         },
     },
 ];

@@ -5,8 +5,9 @@ export const tracepace = {
     intro: "A watch records thousands of data points on every run, and most of them never leave an app. TracePace turns that file into a poster: one clean line for the route, and the numbers that matter around it.",
     meta: "Solo project · First deployed March 2026",
     url: "https://tracepace.app",
-    status: "The home page and gallery are live. Uploads are paused while the service that reads the files is offline.",
-    stack: ["Next.js", "TypeScript", "Go", "GraphQL", "Supabase", "PostgreSQL", "Mapbox", "Vercel"],
+    sampleUrl: "https://tracepace.app/en/try",
+    status: "The sample run needs no account. Sign up to use your own .fit or .gpx file.",
+    stack: ["Next.js", "TypeScript", "Go", "GraphQL", "Supabase", "PostgreSQL", "Vercel"],
 
     poster: {
         src: "/projects/tracepace-poster.webp",

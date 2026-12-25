@@ -47,16 +47,30 @@ const TracePacePage = () => {
                     <div className="mt-4">
                         <TagList tags={tracepace.stack} label="Built with" />
                     </div>
-                    <a
-                        href={tracepace.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="bg-foreground text-background mt-6 inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-sm font-medium transition-opacity hover:opacity-85"
-                    >
-                        <T values={{ site: new URL(tracepace.url).hostname }}>{"Visit {{site}}"}</T>
-                        <ArrowUpRight className="size-4" aria-hidden />
-                        <NewTabHint />
-                    </a>
+                    <div className="mt-6 flex flex-wrap gap-3">
+                        <a
+                            href={tracepace.sampleUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="bg-foreground text-background inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-sm font-medium transition-opacity hover:opacity-85"
+                        >
+                            <T>Try a sample run</T>
+                            <ArrowUpRight className="size-4" aria-hidden />
+                            <NewTabHint />
+                        </a>
+                        <a
+                            href={tracepace.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:bg-accent inline-flex items-center gap-1.5 rounded-md border px-4 py-2 text-sm font-medium transition-colors"
+                        >
+                            <T values={{ site: new URL(tracepace.url).hostname }}>
+                                {"Visit {{site}}"}
+                            </T>
+                            <ArrowUpRight className="size-4" aria-hidden />
+                            <NewTabHint />
+                        </a>
+                    </div>
                     <div className="mt-4 max-w-xl">
                         <Body>{tracepace.status}</Body>
                     </div>
