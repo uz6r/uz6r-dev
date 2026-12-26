@@ -77,25 +77,35 @@ const TracePacePage = () => {
                 </Container>
             </Section>
 
-            <TitledSection title="The poster">
-                <figure className="mx-auto max-w-sm space-y-4">
-                    <TranslatedImage
-                        src={tracepace.poster.src}
-                        alt={tracepace.poster.alt}
-                        width={1200}
-                        height={1600}
-                        sizes="(min-width: 432px) 384px, 90vw"
-                        className="h-auto w-full rounded-lg border"
-                    />
-                    <figcaption>
-                        <Body>{tracepace.poster.caption}</Body>
-                    </figcaption>
-                </figure>
+            <TitledSection title="The posters">
+                <div className="grid items-start gap-8 sm:grid-cols-2">
+                    {tracepace.posters.map(({ src, alt, caption, height }) => (
+                        <figure key={src} className="space-y-4">
+                            <TranslatedImage
+                                src={src}
+                                alt={alt}
+                                width={1200}
+                                height={height}
+                                sizes="(min-width: 768px) 344px, (min-width: 640px) 46vw, 90vw"
+                                className="h-auto w-full rounded-lg border"
+                            />
+                            <figcaption>
+                                <Body>{caption}</Body>
+                            </figcaption>
+                        </figure>
+                    ))}
+                </div>
             </TitledSection>
 
             <TitledSection title="From file to poster">
                 <RowList
                     rows={tracepace.steps.map(({ title, text }) => ({ title, detail: text }))}
+                />
+            </TitledSection>
+
+            <TitledSection title="What it does now">
+                <RowList
+                    rows={tracepace.features.map(({ title, text }) => ({ title, detail: text }))}
                 />
             </TitledSection>
 

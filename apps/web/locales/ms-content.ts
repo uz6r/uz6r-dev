@@ -197,11 +197,15 @@ export const msContent: Record<string, string> = {
         "Contoh larian tidak memerlukan akaun. Daftar untuk menggunakan fail .fit atau .gpx anda sendiri.",
     "TracePace poster of a 10.6 km night race in Kuala Lumpur, with the route, pace, splits and conditions":
         "Poster TracePace bagi perlumbaan malam sejauh 10.6 km di Kuala Lumpur, dengan laluan, pace, split dan keadaan cuaca",
-    "A poster exported from TracePace, made from a friend's run.":
-        "Poster yang dieksport daripada TracePace, dibuat daripada larian seorang kawan.",
+    "An early poster, made from a friend's run.":
+        "Poster awal, dibuat daripada larian seorang kawan.",
+    "TracePace poster of a made-up 10 km run, with a map of streets, parks and water behind the route":
+        "Poster TracePace bagi larian contoh sejauh 10 km, dengan peta jalan, taman dan kawasan air di belakang laluan",
+    "A made-up sample run in today's editor, with the map switched on.":
+        "Larian contoh dalam editor hari ini, dengan peta dihidupkan.",
     "1. Read the file": "1. Baca fail",
-    "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Watch brands store the same metric differently, so COROS, Garmin and Amazfit each have their own reader.":
-        "Servis Go menyahkod fail .fit, iaitu fail binari, dan fail .gpx, iaitu XML. Jenama jam menyimpan metrik yang sama dengan cara berbeza, jadi COROS, Garmin dan Amazfit masing-masing mempunyai pembaca sendiri.",
+    "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Not every watch saves the same details, so a missing total is worked out from the points it recorded.":
+        "Servis Go menyahkod fail .fit, iaitu fail binari, dan fail .gpx, iaitu XML. Tidak semua jam menyimpan butiran yang sama, jadi jumlah yang tiada dikira daripada titik yang direkodkan.",
     "2. Clean the route": "2. Kemaskan laluan",
     "The Ramer-Douglas-Peucker algorithm drops every point that doesn't change the shape of the line. My 2025 marathon file goes from 17,894 records to 919 route points.":
         "Algoritma Ramer-Douglas-Peucker membuang setiap titik yang tidak mengubah bentuk garisan. Fail maraton 2025 saya berkurang daripada 17,894 rekod kepada 919 titik laluan.",
@@ -209,8 +213,23 @@ export const msContent: Record<string, string> = {
     "The start time and place are used to look up the weather and the local time zone. If one weather provider fails, the next one is tried.":
         "Masa dan tempat mula digunakan untuk mencari cuaca dan zon waktu tempatan. Kalau satu penyedia cuaca gagal, penyedia seterusnya akan dicuba.",
     "4. Draw and export": "4. Lukis dan eksport",
-    "The route is scaled to fit and drawn as a single SVG path. The browser then exports the poster as an image, 1,200 pixels wide, in 3:4, 1:1 or 9:16.":
-        "Laluan diskalakan supaya muat dan dilukis sebagai satu path SVG. Pelayar kemudian mengeksport poster sebagai imej selebar 1,200 piksel, dalam nisbah 3:4, 1:1 atau 9:16.",
+    "The route is scaled to fit and drawn as a single SVG path. The poster is drawn on the server, so the preview and the saved file look the same on every device. It saves at A3, 3,394 × 4,800 pixels, or as a PDF for print shops.":
+        "Laluan diskalakan supaya muat dan dilukis sebagai satu path SVG. Poster dilukis di pelayan, jadi pratonton dan fail yang disimpan kelihatan sama pada setiap peranti. Ia disimpan pada saiz A3, 3,394 × 4,800 piksel, atau sebagai PDF untuk kedai cetak.",
+    "A map behind the route": "Peta di belakang laluan",
+    "Streets, parks and water around the run, in the colors of the poster or in green and blue.":
+        "Jalan, taman dan kawasan air di sekitar larian, dalam warna poster atau hijau dan biru.",
+    "Your own look": "Gaya anda sendiri",
+    "Twelve themes, or your own colors for the background, route and text.":
+        "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks.",
+    "Privacy near home": "Privasi berhampiran rumah",
+    "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.":
+        "Poster digantung di dinding untuk dilihat semua orang, jadi permulaan dan penamat laluan boleh disembunyikan.",
+    "Indoor runs": "Larian dalam bangunan",
+    "A treadmill run has no route to draw, so the poster shows a runner instead, with a different figure for each type of run.":
+        "Larian treadmill tiada laluan untuk dilukis, jadi poster memaparkan seorang pelari, dengan figura berbeza bagi setiap jenis larian.",
+    "English and Malay": "Bahasa Inggeris dan Melayu",
+    "The whole site and the posters work in both languages.":
+        "Seluruh laman dan poster tersedia dalam kedua-dua bahasa.",
     "The hard part: how much did you climb?": "Bahagian yang sukar: berapa banyak anda mendaki?",
     "Altitude readings are noisy. Add up every small rise and a flat run starts to look like a hill session.":
         "Bacaan altitud banyak hingarnya. Kalau setiap kenaikan kecil dijumlahkan, larian yang rata pun mula kelihatan seperti sesi berbukit.",

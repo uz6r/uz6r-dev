@@ -9,16 +9,25 @@ export const tracepace = {
     status: "The sample run needs no account. Sign up to use your own .fit or .gpx file.",
     stack: ["Next.js", "TypeScript", "Go", "GraphQL", "Supabase", "PostgreSQL", "Vercel"],
 
-    poster: {
-        src: "/projects/tracepace-poster.webp",
-        alt: "TracePace poster of a 10.6 km night race in Kuala Lumpur, with the route, pace, splits and conditions",
-        caption: "A poster exported from TracePace, made from a friend's run.",
-    },
+    posters: [
+        {
+            src: "/projects/tracepace-poster.webp",
+            alt: "TracePace poster of a 10.6 km night race in Kuala Lumpur, with the route, pace, splits and conditions",
+            caption: "An early poster, made from a friend's run.",
+            height: 1600,
+        },
+        {
+            src: "/projects/tracepace-map-poster.webp",
+            alt: "TracePace poster of a made-up 10 km run, with a map of streets, parks and water behind the route",
+            caption: "A made-up sample run in today's editor, with the map switched on.",
+            height: 1697,
+        },
+    ],
 
     steps: [
         {
             title: "1. Read the file",
-            text: "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Watch brands store the same metric differently, so COROS, Garmin and Amazfit each have their own reader.",
+            text: "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Not every watch saves the same details, so a missing total is worked out from the points it recorded.",
         },
         {
             title: "2. Clean the route",
@@ -30,7 +39,30 @@ export const tracepace = {
         },
         {
             title: "4. Draw and export",
-            text: "The route is scaled to fit and drawn as a single SVG path. The browser then exports the poster as an image, 1,200 pixels wide, in 3:4, 1:1 or 9:16.",
+            text: "The route is scaled to fit and drawn as a single SVG path. The poster is drawn on the server, so the preview and the saved file look the same on every device. It saves at A3, 3,394 × 4,800 pixels, or as a PDF for print shops.",
+        },
+    ],
+
+    features: [
+        {
+            title: "A map behind the route",
+            text: "Streets, parks and water around the run, in the colors of the poster or in green and blue.",
+        },
+        {
+            title: "Your own look",
+            text: "Twelve themes, or your own colors for the background, route and text.",
+        },
+        {
+            title: "Privacy near home",
+            text: "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.",
+        },
+        {
+            title: "Indoor runs",
+            text: "A treadmill run has no route to draw, so the poster shows a runner instead, with a different figure for each type of run.",
+        },
+        {
+            title: "English and Malay",
+            text: "The whole site and the posters work in both languages.",
         },
     ],
 
