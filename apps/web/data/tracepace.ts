@@ -17,9 +17,9 @@ export const tracepace = {
             height: 1600,
         },
         {
-            src: "/projects/tracepace-map-poster.webp",
-            alt: "TracePace poster of a made-up 10 km run, with a map of streets, parks and water behind the route",
-            caption: "A made-up sample run in today's editor, with the map switched on.",
+            src: "/projects/tracepace-3d-poster.webp",
+            alt: "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route",
+            caption: "A made-up sample run in today's editor, on a 3D map.",
             height: 1697,
         },
     ],
@@ -45,8 +45,12 @@ export const tracepace = {
 
     features: [
         {
-            title: "A map behind the route",
-            text: "Streets, parks and water around the run, in the colors of the poster or in green and blue.",
+            title: "Maps, flat or in 3D",
+            text: "Streets, parks and water behind the route, or the real hills around it in 3D: as satellite pictures, as a small model with buildings, or covered in snow.",
+        },
+        {
+            title: "Numbers that suit the sport",
+            text: "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100.",
         },
         {
             title: "Your own look",
@@ -57,13 +61,14 @@ export const tracepace = {
             text: "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.",
         },
         {
-            title: "Indoor runs",
-            text: "A treadmill run has no route to draw, so the poster shows a runner instead, with a different figure for each type of run.",
+            title: "No route, no problem",
+            text: "A treadmill run or a pool swim has no route to draw, so the poster shows a runner or a swimmer instead.",
         },
         {
             title: "English and Malay",
             text: "The whole site and the posters work in both languages.",
         },
+        { title: "Free to use", text: "Every feature and the full-size file, with no watermark." },
     ],
 
     decision: {

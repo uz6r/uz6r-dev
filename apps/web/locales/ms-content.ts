@@ -199,10 +199,10 @@ export const msContent: Record<string, string> = {
         "Poster TracePace bagi perlumbaan malam sejauh 10.6 km di Kuala Lumpur, dengan laluan, pace, split dan keadaan cuaca",
     "An early poster, made from a friend's run.":
         "Poster awal, dibuat daripada larian seorang kawan.",
-    "TracePace poster of a made-up 10 km run, with a map of streets, parks and water behind the route":
-        "Poster TracePace bagi larian contoh sejauh 10 km, dengan peta jalan, taman dan kawasan air di belakang laluan",
-    "A made-up sample run in today's editor, with the map switched on.":
-        "Larian contoh dalam editor hari ini, dengan peta dihidupkan.",
+    "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route":
+        "Poster TracePace bagi larian contoh sejauh 10 km, dengan model 3D bukit dan bangunan di sekitar laluan",
+    "A made-up sample run in today's editor, on a 3D map.":
+        "Larian contoh dalam editor hari ini, di atas peta 3D.",
     "1. Read the file": "1. Baca fail",
     "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Not every watch saves the same details, so a missing total is worked out from the points it recorded.":
         "Servis Go menyahkod fail .fit, iaitu fail binari, dan fail .gpx, iaitu XML. Tidak semua jam menyimpan butiran yang sama, jadi jumlah yang tiada dikira daripada titik yang direkodkan.",
@@ -215,21 +215,27 @@ export const msContent: Record<string, string> = {
     "4. Draw and export": "4. Lukis dan eksport",
     "The route is scaled to fit and drawn as a single SVG path. The poster is drawn on the server, so the preview and the saved file look the same on every device. It saves at A3, 3,394 × 4,800 pixels, or as a PDF for print shops.":
         "Laluan diskalakan supaya muat dan dilukis sebagai satu path SVG. Poster dilukis di pelayan, jadi pratonton dan fail yang disimpan kelihatan sama pada setiap peranti. Ia disimpan pada saiz A3, 3,394 × 4,800 piksel, atau sebagai PDF untuk kedai cetak.",
-    "A map behind the route": "Peta di belakang laluan",
-    "Streets, parks and water around the run, in the colors of the poster or in green and blue.":
-        "Jalan, taman dan kawasan air di sekitar larian, dalam warna poster atau hijau dan biru.",
+    "Maps, flat or in 3D": "Peta, rata atau 3D",
+    "Streets, parks and water behind the route, or the real hills around it in 3D: as satellite pictures, as a small model with buildings, or covered in snow.":
+        "Jalan, taman dan kawasan air di belakang laluan, atau bukit sebenar di sekitarnya dalam 3D: sebagai gambar satelit, model kecil dengan bangunan, atau diliputi salji.",
     "Your own look": "Gaya anda sendiri",
     "Twelve themes, or your own colors for the background, route and text.":
         "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks.",
     "Privacy near home": "Privasi berhampiran rumah",
     "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.":
         "Poster digantung di dinding untuk dilihat semua orang, jadi permulaan dan penamat laluan boleh disembunyikan.",
-    "Indoor runs": "Larian dalam bangunan",
-    "A treadmill run has no route to draw, so the poster shows a runner instead, with a different figure for each type of run.":
-        "Larian treadmill tiada laluan untuk dilukis, jadi poster memaparkan seorang pelari, dengan figura berbeza bagi setiap jenis larian.",
+    "No route, no problem": "Tiada laluan pun boleh",
+    "A treadmill run or a pool swim has no route to draw, so the poster shows a runner or a swimmer instead.":
+        "Larian treadmill atau renangan di kolam tiada laluan untuk dilukis, jadi poster memaparkan seorang pelari atau perenang.",
     "English and Malay": "Bahasa Inggeris dan Melayu",
     "The whole site and the posters work in both languages.":
         "Seluruh laman dan poster tersedia dalam kedua-dua bahasa.",
+    "Numbers that suit the sport": "Angka yang sesuai dengan sukan",
+    "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100.":
+        "Kayuhan memaparkan kelajuan purata. Larian denai mendahulukan pace yang dilaraskan mengikut cerun dan ketinggian, hiking memaparkan pendakian, dan renangan di kolam memaparkan pace setiap 100.",
+    "Free to use": "Percuma",
+    "Every feature and the full-size file, with no watermark.":
+        "Semua ciri dan fail bersaiz penuh, tanpa tera air.",
     "The hard part: how much did you climb?": "Bahagian yang sukar: berapa banyak anda mendaki?",
     "Altitude readings are noisy. Add up every small rise and a flat run starts to look like a hill session.":
         "Bacaan altitud banyak hingarnya. Kalau setiap kenaikan kecil dijumlahkan, larian yang rata pun mula kelihatan seperti sesi berbukit.",
