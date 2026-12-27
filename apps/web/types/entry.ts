@@ -5,6 +5,7 @@ export interface Entry {
     slug?: string;
     description?: string;
     url?: string;
+    /** The picture for light mode, then the one for dark mode. A single one is used for both. */
     image_urls?: string[];
     created?: string;
     updated?: string;

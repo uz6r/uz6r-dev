@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { NewTabHint } from "@/components/content/new-tab-hint";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
+import { cn } from "@/lib/utils";
 import type { Entry } from "@/types/entry";
 
 const PROJECT_TYPE = "project";
@@ -16,7 +17,11 @@ interface ProjectsProps {
 
 const ProjectShowcase = ({ entry }: { entry: Entry }) => {
     const { tagline, stack = [] } = entry.metadata ?? {};
-    const image = entry.image_urls?.[0];
+    const [light, dark] = entry.image_urls ?? [];
+    const images = [
+        { src: light, mode: dark && "dark:hidden" },
+        { src: dark, mode: "hidden dark:block" },
+    ];
 
     return (
         <article className="overflow-hidden rounded-2xl border bg-card text-card-foreground shadow-sm">
@@ -58,15 +63,22 @@ const ProjectShowcase = ({ entry }: { entry: Entry }) => {
                     <p className="mt-6 text-xs text-muted-foreground">{stack.join(" · ")}</p>
                 )}
             </div>
-            {image && (
-                <Image
-                    src={image}
-                    alt={`${entry.title} home page`}
-                    width={746}
-                    height={444}
-                    sizes="(min-width: 768px) 624px, 90vw"
-                    className="mx-auto mt-10 h-auto w-[calc(100%-3rem)] rounded-t-xl shadow-2xl ring-1 ring-black/10 sm:w-[calc(100%-6rem)] dark:ring-white/15"
-                />
+            {images.map(
+                ({ src, mode }) =>
+                    src && (
+                        <Image
+                            key={src}
+                            src={src}
+                            alt={`${entry.title} home page`}
+                            width={746}
+                            height={444}
+                            sizes="(min-width: 768px) 624px, 90vw"
+                            className={cn(
+                                "mx-auto mt-10 h-auto w-[calc(100%-3rem)] rounded-t-xl shadow-2xl ring-1 ring-black/10 sm:w-[calc(100%-6rem)] dark:ring-white/15",
+                                mode
+                            )}
+                        />
+                    )
             )}
         </article>
     );
