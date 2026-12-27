@@ -12,7 +12,7 @@ for (const path of ["/", "/projects"]) {
             await expect(picture).toHaveCount(1);
             await picture.scrollIntoViewIfNeeded();
             await expect(picture).toHaveJSProperty("complete", true);
-            const file = theme === "light" ? /home-poster-light\.webp/ : /home-poster\.webp/;
+            const file = theme === "light" ? /home-search-light\.webp/ : /home-search\.webp/;
             await expect(picture).toHaveAttribute("src", file);
         });
     }

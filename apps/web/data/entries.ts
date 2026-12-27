@@ -10,8 +10,8 @@ export const entries: Entry[] = [
             "High-performance race data visualizer that transforms fitness activity files (.fit and .gpx) into minimalist, gallery-quality race posters.",
         url: "https://tracepace.app",
         image_urls: [
-            "/projects/tracepace-home-poster-light.webp",
-            "/projects/tracepace-home-poster.webp",
+            "/projects/tracepace-home-search-light.webp",
+            "/projects/tracepace-home-search.webp",
         ],
         published: "2026",
         metadata: {
