@@ -7,7 +7,7 @@ export const entries: Entry[] = [
         slug: "tracepace",
         title: "TracePace",
         description:
-            "High-performance race data visualizer that transforms fitness activity files (.fit and .gpx) into minimalist, gallery-quality race posters.",
+            "Race data visualizer that turns runs, rides, hikes and swims into minimalist, gallery-quality posters, from a .fit or .gpx file or straight from COROS. It also has a training pace calculator that adjusts for today's heat.",
         url: "https://tracepace.app",
         image_urls: [
             "/projects/tracepace-home-search-light.webp",

@@ -62,8 +62,8 @@ export const ms: Record<string, string> = {
     "Read the case study": "Baca kajian kes",
     "Visit {{site}}": "Lawati {{site}}",
     "Momentum turned into modern art.": "Momentum yang menjadi seni moden.",
-    "High-performance race data visualizer that transforms fitness activity files (.fit and .gpx) into minimalist, gallery-quality race posters.":
-        "Alat visualisasi data larian berprestasi tinggi yang menukar fail aktiviti kecergasan (.fit dan .gpx) menjadi poster larian minimalis bertaraf galeri.",
+    "Race data visualizer that turns runs, rides, hikes and swims into minimalist, gallery-quality posters, from a .fit or .gpx file or straight from COROS. It also has a training pace calculator that adjusts for today's heat.":
+        "Alat visualisasi data larian yang menukar larian, kayuhan, hiking dan renangan menjadi poster minimalis bertaraf galeri, daripada fail .fit atau .gpx atau terus dari COROS. Ada juga kalkulator pace latihan yang disesuaikan dengan haba hari ini.",
 
     // About
     Personal: "Peribadi",

@@ -3,10 +3,10 @@ export const tracepace = {
     title: "TracePace",
     tagline: "Momentum turned into modern art.",
     intro: "A watch records thousands of data points on every run, and most of them never leave an app. TracePace turns that file into a poster: one clean line for the route, and the numbers that matter around it.",
-    meta: "Solo project · First deployed March 2026",
+    meta: "Solo project · First deployed March 2026 · Version 1.0.0 in January 2027",
     url: "https://tracepace.app",
     sampleUrl: "https://tracepace.app/en/try",
-    status: "The sample run needs no account. Sign up to use your own .fit or .gpx file.",
+    status: "The sample run and the pace calculator need no account. Sign up to connect COROS or use your own .fit or .gpx file.",
     stack: ["Next.js", "TypeScript", "Go", "GraphQL", "Supabase", "PostgreSQL", "Vercel"],
 
     posters: [
@@ -45,6 +45,10 @@ export const tracepace = {
 
     features: [
         {
+            title: "Straight from the watch",
+            text: "Connect COROS, pick an activity, and it arrives with its original .fit file. There is a Strava connection too, but Strava limits how many people can use it for now.",
+        },
+        {
             title: "Maps, flat or in 3D",
             text: "Streets, parks and water behind the route, or the real hills around it in 3D: as satellite pictures, as a small model with buildings, or covered in snow.",
         },
@@ -54,15 +58,27 @@ export const tracepace = {
         },
         {
             title: "Your own look",
-            text: "Twelve themes, or your own colors for the background, route and text.",
+            text: "Twelve themes, or your own colors for the background, route and text. Each poster remembers its settings, so it looks the same on every device.",
         },
         {
-            title: "Privacy near home",
-            text: "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.",
+            title: "Race day, in print",
+            text: "The official time, finishing place, course and World Athletics label can go on the poster, with a PB tag. You choose what is printed.",
+        },
+        {
+            title: "Ready to share",
+            text: "The same poster can be saved as a story, a post or a square, in front of its own route drawn very large.",
+        },
+        {
+            title: "Your privacy",
+            text: "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden. Heart rate and calories are only saved if you say yes.",
         },
         {
             title: "No route, no problem",
-            text: "A treadmill run or a pool swim has no route to draw, so the poster shows a runner or a swimmer instead.",
+            text: "A treadmill run, an indoor ride or a pool swim has no route to draw, so the poster shows a runner, a cyclist or a swimmer instead.",
+        },
+        {
+            title: "A pace for the next run",
+            text: "A free calculator turns one race into Norwegian singles training paces, adjusted for today's heat and altitude. It can plan the week too.",
         },
         {
             title: "English and Malay",

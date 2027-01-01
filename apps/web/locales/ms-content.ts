@@ -192,9 +192,10 @@ export const msContent: Record<string, string> = {
         "Saya masih memikirkan produk dengan cara ini. Ada seseorang di sebelah sana, dan mereka cuma mahu bermain.",
     "A watch records thousands of data points on every run, and most of them never leave an app. TracePace turns that file into a poster: one clean line for the route, and the numbers that matter around it.":
         "Jam merekodkan ribuan titik data pada setiap larian, dan kebanyakannya tidak pernah keluar daripada aplikasi. TracePace menukar fail itu menjadi poster: satu garisan kemas untuk laluan, dan angka yang penting di sekelilingnya.",
-    "Solo project · First deployed March 2026": "Projek solo · Mula dilancarkan Mac 2026",
-    "The sample run needs no account. Sign up to use your own .fit or .gpx file.":
-        "Contoh larian tidak memerlukan akaun. Daftar untuk menggunakan fail .fit atau .gpx anda sendiri.",
+    "Solo project · First deployed March 2026 · Version 1.0.0 in January 2027":
+        "Projek solo · Mula dilancarkan Mac 2026 · Versi 1.0.0 pada Januari 2027",
+    "The sample run and the pace calculator need no account. Sign up to connect COROS or use your own .fit or .gpx file.":
+        "Contoh larian dan kalkulator pace tidak memerlukan akaun. Daftar untuk menyambungkan COROS atau menggunakan fail .fit atau .gpx anda sendiri.",
     "TracePace poster of a 10.6 km night race in Kuala Lumpur, with the route, pace, splits and conditions":
         "Poster TracePace bagi perlumbaan malam sejauh 10.6 km di Kuala Lumpur, dengan laluan, pace, split dan keadaan cuaca",
     "An early poster, made from a friend's run.":
@@ -215,18 +216,30 @@ export const msContent: Record<string, string> = {
     "4. Draw and export": "4. Lukis dan eksport",
     "The route is scaled to fit and drawn as a single SVG path. The poster is drawn on the server, so the preview and the saved file look the same on every device. It saves at A3, 3,394 × 4,800 pixels, or as a PDF for print shops.":
         "Laluan diskalakan supaya muat dan dilukis sebagai satu path SVG. Poster dilukis di pelayan, jadi pratonton dan fail yang disimpan kelihatan sama pada setiap peranti. Ia disimpan pada saiz A3, 3,394 × 4,800 piksel, atau sebagai PDF untuk kedai cetak.",
+    "Straight from the watch": "Terus dari jam",
+    "Connect COROS, pick an activity, and it arrives with its original .fit file. There is a Strava connection too, but Strava limits how many people can use it for now.":
+        "Sambungkan COROS, pilih satu aktiviti, dan ia tiba bersama fail .fit asalnya. Ada juga sambungan Strava, tetapi Strava mengehadkan bilangan orang yang boleh menggunakannya buat masa ini.",
+    "Race day, in print": "Hari perlumbaan, dalam cetakan",
+    "The official time, finishing place, course and World Athletics label can go on the poster, with a PB tag. You choose what is printed.":
+        "Masa rasmi, kedudukan akhir, laluan dan label World Athletics boleh dimasukkan ke dalam poster, dengan tanda PB. Anda memilih apa yang dicetak.",
+    "Ready to share": "Sedia untuk dikongsi",
+    "The same poster can be saved as a story, a post or a square, in front of its own route drawn very large.":
+        "Poster yang sama boleh disimpan sebagai story, pos atau petak, di hadapan laluannya sendiri yang dilukis sangat besar.",
+    "A pace for the next run": "Pace untuk larian seterusnya",
+    "A free calculator turns one race into Norwegian singles training paces, adjusted for today's heat and altitude. It can plan the week too.":
+        "Kalkulator percuma menukar satu perlumbaan menjadi pace latihan Norwegian singles, disesuaikan dengan haba dan altitud hari ini. Ia juga boleh merancang minggu anda.",
     "Maps, flat or in 3D": "Peta, rata atau 3D",
     "Streets, parks and water behind the route, or the real hills around it in 3D: as satellite pictures, as a small model with buildings, or covered in snow.":
         "Jalan, taman dan kawasan air di belakang laluan, atau bukit sebenar di sekitarnya dalam 3D: sebagai gambar satelit, model kecil dengan bangunan, atau diliputi salji.",
     "Your own look": "Gaya anda sendiri",
-    "Twelve themes, or your own colors for the background, route and text.":
-        "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks.",
-    "Privacy near home": "Privasi berhampiran rumah",
-    "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden.":
-        "Poster digantung di dinding untuk dilihat semua orang, jadi permulaan dan penamat laluan boleh disembunyikan.",
+    "Twelve themes, or your own colors for the background, route and text. Each poster remembers its settings, so it looks the same on every device.":
+        "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks. Setiap poster mengingati tetapannya, jadi ia kelihatan sama pada setiap peranti.",
+    "Your privacy": "Privasi anda",
+    "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden. Heart rate and calories are only saved if you say yes.":
+        "Poster digantung di dinding untuk dilihat semua orang, jadi permulaan dan penamat laluan boleh disembunyikan. Kadar denyutan jantung dan kalori hanya disimpan jika anda bersetuju.",
     "No route, no problem": "Tiada laluan pun boleh",
-    "A treadmill run or a pool swim has no route to draw, so the poster shows a runner or a swimmer instead.":
-        "Larian treadmill atau renangan di kolam tiada laluan untuk dilukis, jadi poster memaparkan seorang pelari atau perenang.",
+    "A treadmill run, an indoor ride or a pool swim has no route to draw, so the poster shows a runner, a cyclist or a swimmer instead.":
+        "Larian treadmill, kayuhan dalam rumah atau renangan di kolam tiada laluan untuk dilukis, jadi poster memaparkan seorang pelari, penunggang basikal atau perenang.",
     "English and Malay": "Bahasa Inggeris dan Melayu",
     "The whole site and the posters work in both languages.":
         "Seluruh laman dan poster tersedia dalam kedua-dua bahasa.",
