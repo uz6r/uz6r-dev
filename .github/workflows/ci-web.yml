@@ -42,6 +42,8 @@ concurrency:
 jobs:
     ci:
         runs-on: ubuntu-latest
+        permissions:
+            contents: write
         defaults:
             run:
                 working-directory: .
@@ -89,12 +91,14 @@ jobs:
               run: pnpm --filter web exec playwright install --with-deps chromium
 
             - name: end-to-end and accessibility tests
-              run: pnpm --filter web test:e2e
+              run: pnpm --filter web test:e2e preview-pictures
 
-            - name: keep test report
-              if: always()
-              uses: actions/upload-artifact@v7
-              with:
-                  name: test-results
-                  path: apps/web/test-results
-                  retention-days: 7
+            - name: keep pictures on this temporary branch
+              run: |
+                  mkdir -p preview-pictures
+                  cp apps/web/test-results/pictures/*.png preview-pictures/
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git add -f preview-pictures
+                  git commit -m "chore: temporary pictures"
+                  git push origin HEAD:${{ github.ref_name }}
