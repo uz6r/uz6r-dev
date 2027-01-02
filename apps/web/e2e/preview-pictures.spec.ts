@@ -4,11 +4,11 @@ for (const language of ["en", "ms"] as const) {
     for (const theme of ["light", "dark"] as const) {
         test(`picture of case study in ${language} ${theme}`, async ({ page }, info) => {
             await page.addInitScript(
-                ([mode, lang]) => {
+                ({ mode, lang }) => {
                     localStorage.setItem("theme", mode);
                     localStorage.setItem("language", lang);
                 },
-                [theme, language]
+                { mode: theme, lang: language }
             );
             await page.goto("/projects/tracepace");
             await expect(page.locator("html")).toHaveAttribute("lang", language);
