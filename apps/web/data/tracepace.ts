@@ -17,9 +17,10 @@ export const tracepace = {
             height: 1600,
         },
         {
-            src: "/projects/tracepace-3d-poster.webp",
-            alt: "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route",
-            caption: "A made-up sample run in today's editor, on a 3D map.",
+            src: "/projects/tracepace-3d-km-poster.webp",
+            alt: "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route and a bar for every km",
+            caption:
+                "A made-up sample run in today's editor, on a 3D map and with a bar for every km.",
             height: 1697,
         },
     ],
@@ -54,11 +55,15 @@ export const tracepace = {
         },
         {
             title: "Numbers that suit the sport",
-            text: "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100.",
+            text: "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100. The smaller numbers stand in a grid, and you choose which ones are printed.",
+        },
+        {
+            title: "Every km, drawn",
+            text: "Each km is a bar, even in a marathon, and the fastest one stands out with its pace. A workout from a .fit file shows the watch's laps instead, each as wide as the time it took.",
         },
         {
             title: "Your own look",
-            text: "Twelve themes, or your own colors for the background, route and text. Each poster remembers its settings, so it looks the same on every device.",
+            text: "Twelve themes, or your own colors for the background, route and text. The details come in the new style or in Classic, the one before it. Each poster remembers its settings, so it looks the same on every device.",
         },
         {
             title: "Race day, in print",

@@ -200,10 +200,10 @@ export const msContent: Record<string, string> = {
         "Poster TracePace bagi perlumbaan malam sejauh 10.6 km di Kuala Lumpur, dengan laluan, pace, split dan keadaan cuaca",
     "An early poster, made from a friend's run.":
         "Poster awal, dibuat daripada larian seorang kawan.",
-    "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route":
-        "Poster TracePace bagi larian contoh sejauh 10 km, dengan model 3D bukit dan bangunan di sekitar laluan",
-    "A made-up sample run in today's editor, on a 3D map.":
-        "Larian contoh dalam editor hari ini, di atas peta 3D.",
+    "TracePace poster of a made-up 10 km run, with a 3D model of the hills and buildings around the route and a bar for every km":
+        "Poster TracePace bagi larian contoh sejauh 10 km, dengan model 3D bukit dan bangunan di sekitar laluan serta satu bar bagi setiap km",
+    "A made-up sample run in today's editor, on a 3D map and with a bar for every km.":
+        "Larian contoh dalam editor hari ini, di atas peta 3D dan dengan satu bar bagi setiap km.",
     "1. Read the file": "1. Baca fail",
     "A Go service decodes .fit files, which are binary, and .gpx files, which are XML. Not every watch saves the same details, so a missing total is worked out from the points it recorded.":
         "Servis Go menyahkod fail .fit, iaitu fail binari, dan fail .gpx, iaitu XML. Tidak semua jam menyimpan butiran yang sama, jadi jumlah yang tiada dikira daripada titik yang direkodkan.",
@@ -231,9 +231,12 @@ export const msContent: Record<string, string> = {
     "Maps, flat or in 3D": "Peta, rata atau 3D",
     "Streets, parks and water behind the route, or the real hills around it in 3D: as satellite pictures, as a small model with buildings, or covered in snow.":
         "Jalan, taman dan kawasan air di belakang laluan, atau bukit sebenar di sekitarnya dalam 3D: sebagai gambar satelit, model kecil dengan bangunan, atau diliputi salji.",
+    "Every km, drawn": "Setiap km, dilukis",
+    "Each km is a bar, even in a marathon, and the fastest one stands out with its pace. A workout from a .fit file shows the watch's laps instead, each as wide as the time it took.":
+        "Setiap km ialah satu bar, termasuk dalam maraton, dan yang paling pantas ditonjolkan bersama pace-nya. Sesi latihan daripada fail .fit memaparkan lap daripada jam pula, setiap satu selebar masa yang diambil.",
     "Your own look": "Gaya anda sendiri",
-    "Twelve themes, or your own colors for the background, route and text. Each poster remembers its settings, so it looks the same on every device.":
-        "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks. Setiap poster mengingati tetapannya, jadi ia kelihatan sama pada setiap peranti.",
+    "Twelve themes, or your own colors for the background, route and text. The details come in the new style or in Classic, the one before it. Each poster remembers its settings, so it looks the same on every device.":
+        "Dua belas tema, atau warna anda sendiri untuk latar belakang, laluan dan teks. Butirannya ada dalam gaya baharu atau Klasik, iaitu gaya sebelumnya. Setiap poster mengingati tetapannya, jadi ia kelihatan sama pada setiap peranti.",
     "Your privacy": "Privasi anda",
     "A poster hangs on a wall for everyone to see, so the start and finish of the route can be hidden. Heart rate and calories are only saved if you say yes.":
         "Poster digantung di dinding untuk dilihat semua orang, jadi permulaan dan penamat laluan boleh disembunyikan. Kadar denyutan jantung dan kalori hanya disimpan jika anda bersetuju.",
@@ -244,8 +247,8 @@ export const msContent: Record<string, string> = {
     "The whole site and the posters work in both languages.":
         "Seluruh laman dan poster tersedia dalam kedua-dua bahasa.",
     "Numbers that suit the sport": "Angka yang sesuai dengan sukan",
-    "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100.":
-        "Kayuhan memaparkan kelajuan purata. Larian denai mendahulukan pace yang dilaraskan mengikut cerun dan ketinggian, hiking memaparkan pendakian, dan renangan di kolam memaparkan pace setiap 100.",
+    "Rides show average speed. Trail runs put grade adjusted pace and elevation first, hikes show the climb, and pool swims show pace per 100. The smaller numbers stand in a grid, and you choose which ones are printed.":
+        "Kayuhan memaparkan kelajuan purata. Larian denai mendahulukan pace yang dilaraskan mengikut cerun dan ketinggian, hiking memaparkan pendakian, dan renangan di kolam memaparkan pace setiap 100. Angka yang lebih kecil disusun dalam grid, dan anda memilih yang mana satu dicetak.",
     "Free to use": "Percuma",
     "Every feature and the full-size file, with no watermark.":
         "Semua ciri dan fail bersaiz penuh, tanpa tera air.",
